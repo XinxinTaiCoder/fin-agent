@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Raw source filings (large binaries, not tracked — see docs/DESIGN.md)
+data/raw/**/*.pdf
+data/raw/**/*.html
+data/raw/**/*.xml
+
+# Vector store / local DB artifacts
+*.sqlite3
+*.faiss
+.chroma/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Node (frontend, if applicable)
+node_modules/
+.next/
+dist/
+build/
