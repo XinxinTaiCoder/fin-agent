@@ -16,7 +16,7 @@
 
 ## 技术栈
 
-- **LLM**：Claude API（Anthropic）
+- **LLM**：通义千问 Qwen（阿里云国际版 Model Studio，OpenAI 兼容接口；中国大陆/香港/美国均可直连）
 - **Agent 编排**：LangChain + LangGraph
 - **后端**：FastAPI
 - **前端**：Next.js

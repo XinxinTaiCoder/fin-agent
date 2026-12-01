@@ -1,8 +1,10 @@
 # LLM / Agent orchestration
-anthropic>=0.40.0
+# Qwen (通义千问) via Alibaba Cloud international Model Studio — OpenAI-compatible endpoint.
+# Anthropic's Supported Regions Policy (effective 2026-11-12) excludes mainland China,
+# Hong Kong and Macau, so Claude is not viable for this project's CN/HK/US coverage.
 langchain>=0.3.0
 langgraph>=0.2.0
-langchain-anthropic>=0.3.0
+langchain-openai>=0.2.0
 
 # API backend
 fastapi>=0.115.0

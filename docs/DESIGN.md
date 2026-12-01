@@ -142,12 +142,12 @@ fin-agent/
 
 | 决策项 | 选择 | 理由 |
 |---|---|---|
-| LLM 提供方 | 仅用 Claude API | 原生支持工具调用，长文档/财报解析能力强，先专注单一提供方降低复杂度 |
-| Agent 编排框架 | LangChain + LangGraph | 项目需要在中国、美国、香港均可用；Anthropic API 对中国大陆的直连并不稳定，模型层解耦（而非硬绑定 Claude Agent SDK 的工具调用循环）可以在未来需要时切换/叠加大陆可用的模型而不用重写 Agent 逻辑；LangGraph 的显式状态图也更适合 Ingestion→Extraction→Metrics→Risk→QA 这种多 Agent 流水线，并带 LangSmith 可观测性 |
+| LLM 提供方 | **通义千问 Qwen**（阿里云国际版 Model Studio，OpenAI 兼容接口） | **Anthropic 的 Supported Regions Policy 已于 2026-11-12 生效，明确将中国大陆、香港、澳门排除在 Claude.ai / API / 开发者平台之外**（不仅是网络连通性问题，账号/公司主体注册地也在限制范围内），Claude 对本项目"中美港三地均可用"的要求已不可行。Qwen 国际版由阿里云新加坡主体运营，不经大陆路由，海外（新加坡/美国）可用国际信用卡开通；同时在大陆和香港也能正常直连，天然满足三地覆盖。中文财报理解能力强。DeepSeek 可作为推理类任务（风险信号识别）的辅助/备选 provider |
+| Agent 编排框架 | LangChain + LangGraph | 模型层解耦（通过 `langchain-openai` 的 OpenAI 兼容接口对接 Qwen/DeepSeek），日后更换或叠加 provider 不需要重写 Agent 逻辑；LangGraph 的显式状态图也更适合 Ingestion→Extraction→Metrics→Risk→QA 这种多 Agent 流水线，并带 LangSmith 可观测性 |
 | 前端 | Next.js 独立网页应用 | 面向长期产品化，支持对话式问答、公司对比看板、风险信号面板等更完整的交互；后端 FastAPI + 前端 Next.js 的经典分离架构 |
 | GitHub 仓库 | 公开仓库 `fin-agent`（账号 XinxinTaiCoder） | 作为作品集/Demo 对外展示 |
 
-> 部署建议：由于 Anthropic API 在中国大陆的网络访问不稳定，后端服务建议部署在香港/美国节点，大陆用户通过正常公网访问前端即可；若后续确有大陆用户直连 API 的刚性需求，可在 LangGraph 的模型层接入本地可用的模型作为兜底，无需重写 Agent 编排逻辑。
+> 历史记录：项目最初计划使用 Claude API + 后端架在香港/美国节点规避大陆直连问题；但 Anthropic 2026-11-12 新政策把香港/澳门也一并排除，这条路径不再可行，因此切换主力模型为 Qwen。这也验证了"模型层与 Agent 编排逻辑解耦"这一架构决策的价值——切换 provider 只改了 `requirements.txt` 和 `.env.example`，无需改动 Agent 设计。
 
 ## 7. 风险与注意事项
 
