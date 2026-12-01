@@ -14,9 +14,18 @@
 
 > 本项目仅用于财报信息整理与教育/研究目的，不构成任何投资建议。
 
+## 技术栈
+
+- **LLM**：Claude API（Anthropic）
+- **Agent 编排**：LangChain + LangGraph
+- **后端**：FastAPI
+- **前端**：Next.js
+- **财报解析**：PyMuPDF / pdfplumber
+- **向量检索（RAG）**：Chroma
+
 ## 开发状态
 
-项目初始化中，详见 `docs/DESIGN.md` 中的实施路线图。
+项目初始化中，详见 `docs/DESIGN.md` 中的实施路线图（M0 ~ M6）。
 
 ## 目录结构
 

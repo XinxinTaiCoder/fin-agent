@@ -115,7 +115,7 @@ fin-agent/
 │   ├── agent/                     # Orchestrator + 各子Agent 定义、工具schema
 │   ├── chatbot/                   # 问答会话管理
 │   └── api/                       # FastAPI 路由
-├── frontend/                       # 前端（技术选型待定，见第6节）
+├── frontend/                       # Next.js 应用（M5 阶段搭建）
 ├── notebooks/                       # 探索性分析
 ├── scripts/                         # 一次性脚本（如批量抽取三家公司demo数据）
 ├── tests/
@@ -138,14 +138,16 @@ fin-agent/
 
 建议按此顺序逐步执行，每个 Milestone 结束后你可以验收再进入下一步。
 
-## 6. 待确认的关键技术选型
+## 6. 技术选型（已确定）
 
-以下几项会显著影响代码结构，建议在开始 M0 编码前先确认（见对话中的提问）：
+| 决策项 | 选择 | 理由 |
+|---|---|---|
+| LLM 提供方 | 仅用 Claude API | 原生支持工具调用，长文档/财报解析能力强，先专注单一提供方降低复杂度 |
+| Agent 编排框架 | LangChain + LangGraph | 项目需要在中国、美国、香港均可用；Anthropic API 对中国大陆的直连并不稳定，模型层解耦（而非硬绑定 Claude Agent SDK 的工具调用循环）可以在未来需要时切换/叠加大陆可用的模型而不用重写 Agent 逻辑；LangGraph 的显式状态图也更适合 Ingestion→Extraction→Metrics→Risk→QA 这种多 Agent 流水线，并带 LangSmith 可观测性 |
+| 前端 | Next.js 独立网页应用 | 面向长期产品化，支持对话式问答、公司对比看板、风险信号面板等更完整的交互；后端 FastAPI + 前端 Next.js 的经典分离架构 |
+| GitHub 仓库 | 公开仓库 `fin-agent`（账号 XinxinTaiCoder） | 作为作品集/Demo 对外展示 |
 
-1. **LLM 提供方**：仅用 Claude API，还是通过网关支持多模型（Claude/GPT/Gemini 可切换）？
-2. **Agent 框架**：Claude Agent SDK（官方，原生工具调用+多Agent）/ LangChain+LangGraph（生态丰富）/ 纯 Python 自实现（最轻量、最可控）？
-3. **前端形式**：Streamlit（最快出 Demo）/ Next.js 独立网页应用（更完整、更适合长期产品化）/ 先 CLI 跑通再做前端？
-4. **GitHub 仓库**：仓库名、公开(public)还是私有(private)？（财报本身是公开信息，但建议代码仓库先设为 private，后续再决定是否公开）
+> 部署建议：由于 Anthropic API 在中国大陆的网络访问不稳定，后端服务建议部署在香港/美国节点，大陆用户通过正常公网访问前端即可；若后续确有大陆用户直连 API 的刚性需求，可在 LangGraph 的模型层接入本地可用的模型作为兜底，无需重写 Agent 编排逻辑。
 
 ## 7. 风险与注意事项
 
@@ -156,4 +158,4 @@ fin-agent/
 - **数据更新频率**：示例固定使用 2025 年报，后续若要支持"自动获取最新财报"，需处理财报发布时间差、补充数据的增量更新。
 
 ---
-下一步：请确认第 6 节的技术选型，我会据此初始化代码骨架（`requirements.txt`/`pyproject.toml`、`.gitignore`、基础 Agent/工具框架），并创建并推送 GitHub 仓库，随后从 M1 开始逐步实现。
+下一步：M0 收尾（`requirements.txt`、GitHub 仓库创建与推送），随后从 M1（财报解析与结构化抽取）开始逐步实现。
