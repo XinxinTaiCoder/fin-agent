@@ -142,7 +142,7 @@ fin-agent/
 
 | 决策项 | 选择 | 理由 |
 |---|---|---|
-| LLM 提供方 | **通义千问 Qwen**（阿里云国际版 Model Studio，OpenAI 兼容接口） | **Anthropic 的 Supported Regions Policy 已于 2026-11-12 生效，明确将中国大陆、香港、澳门排除在 Claude.ai / API / 开发者平台之外**（不仅是网络连通性问题，账号/公司主体注册地也在限制范围内），Claude 对本项目"中美港三地均可用"的要求已不可行。Qwen 国际版由阿里云新加坡主体运营，不经大陆路由，海外（新加坡/美国）可用国际信用卡开通；同时在大陆和香港也能正常直连，天然满足三地覆盖。中文财报理解能力强。DeepSeek 可作为推理类任务（风险信号识别）的辅助/备选 provider |
+| LLM 提供方 | **混合方案**：通义千问 Qwen（主力，复杂推理/抽取） + 智谱 GLM via Z.ai（轻量任务，永久免费） | **Anthropic 的 Supported Regions Policy 已于 2026-11-12 生效，明确将中国大陆、香港、澳门排除在 Claude.ai / API / 开发者平台之外**（不仅是网络连通性问题，账号/公司主体注册地也在限制范围内），Claude 对本项目"中美港三地均可用"的要求已不可行。Qwen 国际版由阿里云新加坡主体运营，不经大陆路由，海外可用国际信用卡开通，大陆/香港也能直连，天然满足三地覆盖，中文财报理解能力强，但免费额度只有90天试用。智谱的 GLM-4-Flash 系列是**永久免费**（非限时赠金，仅限速率），国际版 Z.ai 从美国/全球可直连且无需中国手机号，大陆/香港用智谱官方端点同样免费；因此把财报结构化抽取、指标计算、风险推理这类复杂任务交给 Qwen，把问答路由、准则讲解、格式化输出这类轻量任务交给 GLM-4-Flash，整体成本趋近于零又不牺牲核心分析质量。DeepSeek 可作为推理类任务的备选 provider |
 | Agent 编排框架 | LangChain + LangGraph | 模型层解耦（通过 `langchain-openai` 的 OpenAI 兼容接口对接 Qwen/DeepSeek），日后更换或叠加 provider 不需要重写 Agent 逻辑；LangGraph 的显式状态图也更适合 Ingestion→Extraction→Metrics→Risk→QA 这种多 Agent 流水线，并带 LangSmith 可观测性 |
 | 前端 | Next.js 独立网页应用 | 面向长期产品化，支持对话式问答、公司对比看板、风险信号面板等更完整的交互；后端 FastAPI + 前端 Next.js 的经典分离架构 |
 | GitHub 仓库 | 公开仓库 `fin-agent`（账号 XinxinTaiCoder） | 作为作品集/Demo 对外展示 |

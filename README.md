@@ -16,7 +16,7 @@
 
 ## 技术栈
 
-- **LLM**：通义千问 Qwen（阿里云国际版 Model Studio，OpenAI 兼容接口；中国大陆/香港/美国均可直连）
+- **LLM**：通义千问 Qwen（主力，复杂推理/抽取） + 智谱 GLM-4-Flash via Z.ai（轻量任务，永久免费）— 均为 OpenAI 兼容接口，中国大陆/香港/美国均可直连
 - **Agent 编排**：LangChain + LangGraph
 - **后端**：FastAPI
 - **前端**：Next.js
