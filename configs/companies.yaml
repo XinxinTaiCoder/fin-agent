@@ -1,0 +1,38 @@
+tesla:
+  name_en: "Tesla, Inc."
+  name_zh: "特斯拉"
+  market: us
+  ticker: "NASDAQ:TSLA"
+  standard: "US GAAP"
+  currency: "USD"
+  fiscal_year: 2025
+  report_type: "10-K"
+  language: "en"
+  raw_path: "data/raw/us/tesla/tsla-20251231-gen.pdf"
+  processed_dir: "data/processed/tesla"
+
+xiaomi:
+  name_en: "Xiaomi Corporation"
+  name_zh: "小米集团"
+  market: hk
+  ticker: "HKEX:1810"
+  standard: "HKFRS"
+  currency: "CNY"
+  fiscal_year: 2025
+  report_type: "Annual Report"
+  language: "en"
+  raw_path: "data/raw/hk/xiaomi/Xiaomi 2025 AR_EN.pdf"
+  processed_dir: "data/processed/xiaomi"
+
+byd:
+  name_en: "BYD Company Limited"
+  name_zh: "比亚迪"
+  market: cn_hk
+  ticker: "SZ:002594 / HK:1211"
+  standard: "CAS"
+  currency: "CNY"
+  fiscal_year: 2025
+  report_type: "Annual Report"
+  language: "en/zh-Hant"  # bilingual English + Traditional Chinese (HKEX H-share filing)
+  raw_path: "data/raw/cn_hk/byd/BYD2025AnnualReport.pdf"
+  processed_dir: "data/processed/byd"
