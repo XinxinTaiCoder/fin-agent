@@ -10,6 +10,11 @@ tesla:
   language: "en"
   raw_path: "data/raw/us/tesla/tsla-20251231-gen.pdf"
   processed_dir: "data/processed/tesla"
+  # 1-indexed page numbers, manually verified against this specific filing
+  statement_pages:
+    balance_sheet: [52]
+    income_statement: [53]
+    cash_flow_statement: [56]
 
 xiaomi:
   name_en: "Xiaomi Corporation"
@@ -23,6 +28,10 @@ xiaomi:
   language: "en"
   raw_path: "data/raw/hk/xiaomi/Xiaomi 2025 AR_EN.pdf"
   processed_dir: "data/processed/xiaomi"
+  statement_pages:
+    income_statement: [270, 271]  # income statement + comprehensive income
+    balance_sheet: [272, 273]
+    cash_flow_statement: [278, 279]
 
 byd:
   name_en: "BYD Company Limited"
@@ -36,3 +45,7 @@ byd:
   language: "en/zh-Hant"  # bilingual English + Traditional Chinese (HKEX H-share filing)
   raw_path: "data/raw/cn_hk/byd/BYD2025AnnualReport.pdf"
   processed_dir: "data/processed/byd"
+  statement_pages:
+    balance_sheet: [141, 142, 143]
+    income_statement: [144, 145]
+    cash_flow_statement: [148, 149, 150]
