@@ -1,0 +1,490 @@
+[
+  {
+    "label_original": "Monetary funds 貨幣資金",
+    "label_standard": "monetary_funds",
+    "values": {
+      "2025": 75424747,
+      "2024": 102738734
+    }
+  },
+  {
+    "label_original": "Financial assets held for trading 交易性金融資產",
+    "label_standard": "financial_assets_held_for_trading",
+    "values": {
+      "2025": 54532541,
+      "2024": 40511496
+    }
+  },
+  {
+    "label_original": "Derivative financial assets 衍生金融資產",
+    "label_standard": "derivative_financial_assets",
+    "values": {
+      "2025": 0,
+      "2024": 35093
+    }
+  },
+  {
+    "label_original": "Purchases of financial assets under resale agreements 買入返售金融資產",
+    "label_standard": "purchases_of_financial_assets_under_resale_agreements",
+    "values": {
+      "2025": 0,
+      "2024": 392472
+    }
+  },
+  {
+    "label_original": "Trade receivables 應收賬款",
+    "label_standard": "trade_receivables",
+    "values": {
+      "2025": 37004685,
+      "2024": 62298988
+    }
+  },
+  {
+    "label_original": "Receivables financing 應收款項融資",
+    "label_standard": "receivables_financing",
+    "values": {
+      "2025": 5484126,
+      "2024": 10449966
+    }
+  },
+  {
+    "label_original": "Prepayments 預付款項",
+    "label_standard": "prepayments",
+    "values": {
+      "2025": 5024873,
+      "2024": 3974023
+    }
+  },
+  {
+    "label_original": "Other receivables 其他應收款",
+    "label_standard": "other_receivables",
+    "values": {
+      "2025": 3153552,
+      "2024": 3616030
+    }
+  },
+  {
+    "label_original": "Inventories 存貨",
+    "label_standard": "inventories",
+    "values": {
+      "2025": 138420580,
+      "2024": 116036237
+    }
+  },
+  {
+    "label_original": "Contract assets 合同資產",
+    "label_standard": "contract_assets",
+    "values": {
+      "2025": 1165068,
+      "2024": 1410541
+    }
+  },
+  {
+    "label_original": "Non-current assets due within one year 一年内到期的非流動資產",
+    "label_standard": "non_current_assets_due_within_one_year",
+    "values": {
+      "2025": 20533911,
+      "2024": 11379480
+    }
+  },
+  {
+    "label_original": "Other current assets 其他流動資產",
+    "label_standard": "other_current_assets",
+    "values": {
+      "2025": 30723475,
+      "2024": 17729184
+    }
+  },
+  {
+    "label_original": "Total current assets 流動資產合計",
+    "label_standard": "total_current_assets",
+    "values": {
+      "2025": 371467558,
+      "2024": 370572244
+    }
+  },
+  {
+    "label_original": "Long-term receivables 長期應收款",
+    "label_standard": "long_term_receivables",
+    "values": {
+      "2025": 13056606,
+      "2024": 10206134
+    }
+  },
+  {
+    "label_original": "Long-term equity investments 長期股權投資",
+    "label_standard": "long_term_equity_investments",
+    "values": {
+      "2025": 21781418,
+      "2024": 19082496
+    }
+  },
+  {
+    "label_original": "Other equity instrument investments 其他權益工具投資",
+    "label_standard": "other_equity_instrument_investments",
+    "values": {
+      "2025": 8610322,
+      "2024": 8501093
+    }
+  },
+  {
+    "label_original": "Other non-current financial assets 其他非流動金融資產",
+    "label_standard": "other_non_current_financial_assets",
+    "values": {
+      "2025": 3079960,
+      "2024": 2655245
+    }
+  },
+  {
+    "label_original": "Investment properties 投資性房地產",
+    "label_standard": "investment_properties",
+    "values": {
+      "2025": 58520,
+      "2024": 60228
+    }
+  },
+  {
+    "label_original": "Fixed assets 固定資產",
+    "label_standard": "fixed_assets",
+    "values": {
+      "2025": 292775929,
+      "2024": 262287302
+    }
+  },
+  {
+    "label_original": "Construction in progress 在建工程",
+    "label_standard": "construction_in_progress",
+    "values": {
+      "2025": 48293781,
+      "2024": 19954343
+    }
+  },
+  {
+    "label_original": "Right-of-use assets 使用權資產",
+    "label_standard": "right_of_use_assets",
+    "values": {
+      "2025": 9082775,
+      "2024": 10575072
+    }
+  },
+  {
+    "label_original": "Intangible assets 無形資產",
+    "label_standard": "intangible_assets",
+    "values": {
+      "2025": 41485229,
+      "2024": 38423925
+    }
+  },
+  {
+    "label_original": "Development expenditures 開發支出",
+    "label_standard": "development_expenditures",
+    "values": {
+      "2025": 5971312,
+      "2024": 508038
+    }
+  },
+  {
+    "label_original": "Goodwill 商譽",
+    "label_standard": "goodwill",
+    "values": {
+      "2025": 4427571,
+      "2024": 4427571
+    }
+  },
+  {
+    "label_original": "Long-term deferred expenditures 長期待攤費用",
+    "label_standard": "long_term_deferred_expenditures",
+    "values": {
+      "2025": 4171222,
+      "2024": 5006717
+    }
+  },
+  {
+    "label_original": "Deferred tax assets 遞延所得稅資產",
+    "label_standard": "deferred_tax_assets",
+    "values": {
+      "2025": 15358088,
+      "2024": 8559492
+    }
+  },
+  {
+    "label_original": "Other non-current assets 其他非流動資產",
+    "label_standard": "other_non_current_assets",
+    "values": {
+      "2025": 44109592,
+      "2024": 22535955
+    }
+  },
+  {
+    "label_original": "Total non-current assets 非流動資產合計",
+    "label_standard": "total_non_current_assets",
+    "values": {
+      "2025": 512262325,
+      "2024": 412783611
+    }
+  },
+  {
+    "label_original": "Total assets 資產總計",
+    "label_standard": "total_assets",
+    "values": {
+      "2025": 883729883,
+      "2024": 783355855
+    }
+  },
+  {
+    "label_original": "Short-term borrowings 短期借款",
+    "label_standard": "short_term_borrowings",
+    "values": {
+      "2025": 38484710,
+      "2024": 12103272
+    }
+  },
+  {
+    "label_original": "Derivative financial liabilities 衍生金融負債",
+    "label_standard": "derivative_financial_liabilities",
+    "values": {
+      "2025": 550144,
+      "2024": 1993
+    }
+  },
+  {
+    "label_original": "Bills payables 應付票據",
+    "label_standard": "bills_payables",
+    "values": {
+      "2025": 22463883,
+      "2024": 2383996
+    }
+  },
+  {
+    "label_original": "Trade payables 應付賬款",
+    "label_standard": "trade_payables",
+    "values": {
+      "2025": 186742375,
+      "2024": 241643424
+    }
+  },
+  {
+    "label_original": "Contract liabilities 合同負債",
+    "label_standard": "contract_liabilities",
+    "values": {
+      "2025": 51471055,
+      "2024": 43729585
+    }
+  },
+  {
+    "label_original": "Employee benefits payables 應付職工薪酬",
+    "label_standard": "employee_benefits_payables",
+    "values": {
+      "2025": 16025385,
+      "2024": 21843196
+    }
+  },
+  {
+    "label_original": "Tax payables 應交稅費",
+    "label_standard": "tax_payables",
+    "values": {
+      "2025": 10716012,
+      "2024": 10096912
+    }
+  },
+  {
+    "label_original": "Other payables 其他應付款",
+    "label_standard": "other_payables",
+    "values": {
+      "2025": 119482902,
+      "2024": 144989197
+    }
+  },
+  {
+    "label_original": "Provision 預計負債",
+    "label_standard": "provision",
+    "values": {
+      "2025": 5384983,
+      "2024": 3547165
+    }
+  },
+  {
+    "label_original": "Non-current liabilities due within one year 一年内到期的非流動負債",
+    "label_standard": "non_current_liabilities_due_within_one_year",
+    "values": {
+      "2025": 6311964,
+      "2024": 10222575
+    }
+  },
+  {
+    "label_original": "Other current liabilities 其他流動負債",
+    "label_standard": "other_current_liabilities",
+    "values": {
+      "2025": 10817944,
+      "2024": 5423861
+    }
+  },
+  {
+    "label_original": "Total current liabilities 流動負債合計",
+    "label_standard": "total_current_liabilities",
+    "values": {
+      "2025": 468451357,
+      "2024": 495985176
+    }
+  },
+  {
+    "label_original": "Long-term borrowings 長期借款",
+    "label_standard": "long_term_borrowings",
+    "values": {
+      "2025": 60705569,
+      "2024": 8257786
+    }
+  },
+  {
+    "label_original": "Bond payables 應付債券",
+    "label_standard": "bond_payables",
+    "values": {
+      "2025": 4997910,
+      "2024": 0
+    }
+  },
+  {
+    "label_original": "Lease liabilities 租賃負債",
+    "label_standard": "lease_liabilities",
+    "values": {
+      "2025": 8620487,
+      "2024": 9875967
+    }
+  },
+  {
+    "label_original": "Deferred tax liabilities 遞延所得稅負債",
+    "label_standard": "deferred_tax_liabilities",
+    "values": {
+      "2025": 1617317,
+      "2024": 2787484
+    }
+  },
+  {
+    "label_original": "Other non-current liabilities 其他非流動負債",
+    "label_standard": "other_non_current_liabilities",
+    "values": {
+      "2025": 80798058,
+      "2024": 67761233
+    }
+  },
+  {
+    "label_original": "Total non-current liabilities 非流動負債合計",
+    "label_standard": "total_non_current_liabilities",
+    "values": {
+      "2025": 156739341,
+      "2024": 88682470
+    }
+  },
+  {
+    "label_original": "Total liabilities 負債合計",
+    "label_standard": "total_liabilities",
+    "values": {
+      "2025": 625190698,
+      "2024": 584667646
+    }
+  },
+  {
+    "label_original": "Share capital 股本",
+    "label_standard": "share_capital",
+    "values": {
+      "2025": 9117198,
+      "2024": 2909266
+    }
+  },
+  {
+    "label_original": "Other equity instruments 其他權益工具",
+    "label_standard": "other_equity_instruments",
+    "values": {
+      "2025": 18733984,
+      "2024": 14894442
+    }
+  },
+  {
+    "label_original": "Including: Perpetual bond 其中：永續債",
+    "label_standard": "including_perpetual_bond",
+    "values": {
+      "2025": 18733984,
+      "2024": 14894442
+    }
+  },
+  {
+    "label_original": "Capital reserve 資本公積",
+    "label_standard": "capital_reserve",
+    "values": {
+      "2025": 95276659,
+      "2024": 60679406
+    }
+  },
+  {
+    "label_original": "Less: treasury shares 減：庫存股",
+    "label_standard": "less_treasury_shares",
+    "values": {
+      "2025": 3988271,
+      "2024": 723968
+    }
+  },
+  {
+    "label_original": "Other comprehensive income 其他綜合收益",
+    "label_standard": "other_comprehensive_income",
+    "values": {
+      "2025": 3251842,
+      "2024": 1440616
+    }
+  },
+  {
+    "label_original": "Special reserve 專項儲備",
+    "label_standard": "special_reserve",
+    "values": {
+      "2025": 31078,
+      "2024": 29461
+    }
+  },
+  {
+    "label_original": "Surplus reserve 盈餘公積",
+    "label_standard": "surplus_reserve",
+    "values": {
+      "2025": 7794688,
+      "2024": 7374087
+    }
+  },
+  {
+    "label_original": "Undistributed profit 未分配利潤",
+    "label_standard": "undistributed_profit",
+    "values": {
+      "2025": 116057428,
+      "2024": 98647794
+    }
+  },
+  {
+    "label_original": "Total shareholders’ equity attributable to the parent company 歸屬於母公司股東權益合計",
+    "label_standard": "total_shareholders_equity_attributable_to_parent_company",
+    "values": {
+      "2025": 246274606,
+      "2024": 185251104
+    }
+  },
+  {
+    "label_original": "Non-controlling interests 少數股東權益",
+    "label_standard": "non_controlling_interests",
+    "values": {
+      "2025": 12264579,
+      "2024": 13437105
+    }
+  },
+  {
+    "label_original": "Total shareholders’ equity 股東權益合計",
+    "label_standard": "total_shareholders_equity",
+    "values": {
+      "2025": 258539185,
+      "2024": 198688209
+    }
+  },
+  {
+    "label_original": "Total liabilities and shareholders’ equity 負債和股東權益總計",
+    "label_standard": "total_liabilities_and_shareholders_equity",
+    "values": {
+      "2025": 883729883,
+      "2024": 783355855
+    }
+  }
+]

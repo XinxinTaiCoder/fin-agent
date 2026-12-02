@@ -1,0 +1,362 @@
+[
+  {
+    "label_original": "Cash generated from operations 35(a)",
+    "label_standard": "cash_generated_from_operations",
+    "values": {
+      "2025": 38813965,
+      "2024": 42762717
+    }
+  },
+  {
+    "label_original": "Income tax paid",
+    "label_standard": "income_tax_paid",
+    "values": {
+      "2025": -4671588,
+      "2024": -3467218
+    }
+  },
+  {
+    "label_original": "Net cash generated from operating activities",
+    "label_standard": "net_cash_generated_from_operating_activities",
+    "values": {
+      "2025": 34142377,
+      "2024": 39295499
+    }
+  },
+  {
+    "label_original": "Purchase of property, plant and equipment, land use rights and intangible assets",
+    "label_standard": "purchase_of_property_plant_and_equipment_land_use_rights_and_intangible_assets",
+    "values": {
+      "2025": -12769155,
+      "2024": -7297307
+    }
+  },
+  {
+    "label_original": "Proceeds from disposal of property, plant and equipment",
+    "label_standard": "proceeds_from_disposal_of_property_plant_and_equipment",
+    "values": {
+      "2025": 12776,
+      "2024": 358488
+    }
+  },
+  {
+    "label_original": "Proceeds from disposal of land use rights",
+    "label_standard": "proceeds_from_disposal_of_land_use_rights",
+    "values": {
+      "2025": 0,
+      "2024": 1544837
+    }
+  },
+  {
+    "label_original": "Placement of term bank deposits",
+    "label_standard": "placement_of_term_bank_deposits",
+    "values": {
+      "2025": -119200696,
+      "2024": -101062679
+    }
+  },
+  {
+    "label_original": "Proceeds from maturity/disposal of term bank deposits",
+    "label_standard": "proceeds_from_maturity_disposal_of_term_bank_deposits",
+    "values": {
+      "2025": 71259333,
+      "2024": 77615770
+    }
+  },
+  {
+    "label_original": "Purchase of short-term investments measured at fair value through profit or loss",
+    "label_standard": "purchase_of_short_term_investments_measured_at_fair_value_through_profit_or_loss",
+    "values": {
+      "2025": -58562541,
+      "2024": -104506976
+    }
+  },
+  {
+    "label_original": "Proceeds from maturity of short-term investments measured at fair value through profit or loss",
+    "label_standard": "proceeds_from_maturity_of_short_term_investments_measured_at_fair_value_through_profit_or_loss",
+    "values": {
+      "2025": 59828588,
+      "2024": 96641444
+    }
+  },
+  {
+    "label_original": "Purchase of short-term investments measured at fair value through other comprehensive income",
+    "label_standard": "purchase_of_short_term_investments_measured_at_fair_value_through_other_comprehensive_income",
+    "values": {
+      "2025": -3598541,
+      "2024": -3660615
+    }
+  },
+  {
+    "label_original": "Proceeds from maturity of short-term investments measured at fair value through other comprehensive income",
+    "label_standard": "proceeds_from_maturity_of_short_term_investments_measured_at_fair_value_through_other_comprehensive_income",
+    "values": {
+      "2025": 3477296,
+      "2024": 2565698
+    }
+  },
+  {
+    "label_original": "Purchase of long-term investments measured at amortized cost",
+    "label_standard": "purchase_of_long_term_investments_measured_at_amortized_cost",
+    "values": {
+      "2025": -10246805,
+      "2024": -2875360
+    }
+  },
+  {
+    "label_original": "Purchase of short-term investments measured at amortized cost",
+    "label_standard": "purchase_of_short_term_investments_measured_at_amortized_cost",
+    "values": {
+      "2025": -200000,
+      "2024": -1700000
+    }
+  },
+  {
+    "label_original": "Proceeds from maturity of short-term investments measured at amortized cost",
+    "label_standard": "proceeds_from_maturity_of_short_term_investments_measured_at_amortized_cost",
+    "values": {
+      "2025": 700000,
+      "2024": 1500000
+    }
+  },
+  {
+    "label_original": "Interest income received",
+    "label_standard": "interest_income_received",
+    "values": {
+      "2025": 3276391,
+      "2024": 3646092
+    }
+  },
+  {
+    "label_original": "Investment income received",
+    "label_standard": "investment_income_received",
+    "values": {
+      "2025": 301171,
+      "2024": 446830
+    }
+  },
+  {
+    "label_original": "Purchase of long-term investments measured at fair value through profit or loss",
+    "label_standard": "purchase_of_long_term_investments_measured_at_fair_value_through_profit_or_loss",
+    "values": {
+      "2025": -20230812,
+      "2024": -5509309
+    }
+  },
+  {
+    "label_original": "Proceeds from disposal of long-term investments measured at fair value through profit or loss",
+    "label_standard": "proceeds_from_disposal_of_long_term_investments_measured_at_fair_value_through_profit_or_loss",
+    "values": {
+      "2025": 13734318,
+      "2024": 6484096
+    }
+  },
+  {
+    "label_original": "Purchase of investments accounted for using the equity method",
+    "label_standard": "purchase_of_investments_accounted_for_using_the_equity_method",
+    "values": {
+      "2025": -363724,
+      "2024": -115000
+    }
+  },
+  {
+    "label_original": "Proceeds from disposal of investments accounted for using the equity method",
+    "label_standard": "proceeds_from_disposal_of_investments_accounted_for_using_the_equity_method",
+    "values": {
+      "2025": 545159,
+      "2024": 114245
+    }
+  },
+  {
+    "label_original": "Settlement of consideration payable for business combination completed in the prior year",
+    "label_standard": "settlement_of_consideration_payable_for_business_combination_completed_in_the_prior_year",
+    "values": {
+      "2025": 0,
+      "2024": -3784
+    }
+  },
+  {
+    "label_original": "Dividends received",
+    "label_standard": "dividends_received",
+    "values": {
+      "2025": 370632,
+      "2024": 427139
+    }
+  },
+  {
+    "label_original": "Net cash used in investing activities",
+    "label_standard": "net_cash_used_in_investing_activities",
+    "values": {
+      "2025": -71678727,
+      "2024": -35386391
+    }
+  },
+  {
+    "label_original": "Proceeds from borrowings",
+    "label_standard": "proceeds_from_borrowings",
+    "values": {
+      "2025": 30378289,
+      "2024": 25998066
+    }
+  },
+  {
+    "label_original": "Repayment of borrowings",
+    "label_standard": "repayment_of_borrowings",
+    "values": {
+      "2025": -25080950,
+      "2024": -19265488
+    }
+  },
+  {
+    "label_original": "Finance expenses paid",
+    "label_standard": "finance_expenses_paid",
+    "values": {
+      "2025": -774760,
+      "2024": -717223
+    }
+  },
+  {
+    "label_original": "Contribution from fund investors",
+    "label_standard": "contribution_from_fund_investors",
+    "values": {
+      "2025": 2393914,
+      "2024": 1653000
+    }
+  },
+  {
+    "label_original": "Distribution to fund investors",
+    "label_standard": "distribution_to_fund_investors",
+    "values": {
+      "2025": -3836543,
+      "2024": -1766749
+    }
+  },
+  {
+    "label_original": "Net proceeds from exercise of share options",
+    "label_standard": "net_proceeds_from_exercise_of_share_options",
+    "values": {
+      "2025": 170934,
+      "2024": 83880
+    }
+  },
+  {
+    "label_original": "Payments for shares repurchase",
+    "label_standard": "payments_for_shares_repurchase",
+    "values": {
+      "2025": -6172545,
+      "2024": -4047876
+    }
+  },
+  {
+    "label_original": "Issuance of shares upon placement",
+    "label_standard": "issuance_of_shares_upon_placement",
+    "values": {
+      "2025": 39225991,
+      "2024": 0
+    }
+  },
+  {
+    "label_original": "Payments to holders of employee fund",
+    "label_standard": "payments_to_holders_of_employee_fund",
+    "values": {
+      "2025": 0,
+      "2024": -686587
+    }
+  },
+  {
+    "label_original": "Proceeds from financial assets sold under repurchase agreements",
+    "label_standard": "proceeds_from_financial_assets_sold_under_repurchase_agreements",
+    "values": {
+      "2025": 367840,
+      "2024": 481000
+    }
+  },
+  {
+    "label_original": "Payments for buyback of financial assets sold under repurchase agreements",
+    "label_standard": "payments_for_buyback_of_financial_assets_sold_under_repurchase_agreements",
+    "values": {
+      "2025": -501925,
+      "2024": -372505
+    }
+  },
+  {
+    "label_original": "Capital injection from non-controlling interests",
+    "label_standard": "capital_injection_from_non_controlling_interests",
+    "values": {
+      "2025": 0,
+      "2024": 400079
+    }
+  },
+  {
+    "label_original": "Payment for acquisition of non-controlling interests",
+    "label_standard": "payment_for_acquisition_of_non_controlling_interests",
+    "values": {
+      "2025": 0,
+      "2024": -75809
+    }
+  },
+  {
+    "label_original": "Dividends paid to non-controlling interests",
+    "label_standard": "dividends_paid_to_non_controlling_interests",
+    "values": {
+      "2025": -1964,
+      "2024": -23286
+    }
+  },
+  {
+    "label_original": "Payments of lease liabilities",
+    "label_standard": "payments_of_lease_liabilities",
+    "values": {
+      "2025": -2902504,
+      "2024": -2476524
+    }
+  },
+  {
+    "label_original": "Payments of deferred consideration for acquisition of intangible assets",
+    "label_standard": "payments_of_deferred_consideration_for_acquisition_of_intangible_assets",
+    "values": {
+      "2025": -2499913,
+      "2024": -3182954
+    }
+  },
+  {
+    "label_original": "Net cash generated from/(used in) financing activities",
+    "label_standard": "net_cash_generated_from_used_in_financing_activities",
+    "values": {
+      "2025": 30765864,
+      "2024": -3998976
+    }
+  },
+  {
+    "label_original": "Net decrease in cash and cash equivalents",
+    "label_standard": "net_decrease_in_cash_and_cash_equivalents",
+    "values": {
+      "2025": -6770486,
+      "2024": -89868
+    }
+  },
+  {
+    "label_original": "Cash and cash equivalents at the beginning of the year 24(a)",
+    "label_standard": "cash_and_cash_equivalents_at_the_beginning_of_the_year",
+    "values": {
+      "2025": 33661442,
+      "2024": 33631313
+    }
+  },
+  {
+    "label_original": "Effects of exchange rate changes on cash and cash equivalents",
+    "label_standard": "effects_of_exchange_rate_changes_on_cash_and_cash_equivalents",
+    "values": {
+      "2025": 23421,
+      "2024": 119997
+    }
+  },
+  {
+    "label_original": "Cash and cash equivalents at the end of the year 24(a)",
+    "label_standard": "cash_and_cash_equivalents_at_the_end_of_the_year",
+    "values": {
+      "2025": 26914377,
+      "2024": 33661442
+    }
+  }
+]

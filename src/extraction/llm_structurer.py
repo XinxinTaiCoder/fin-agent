@@ -1,9 +1,13 @@
 import json
 import os
+import time
 
 from langchain_openai import ChatOpenAI
 
 from src.ingestion.loader import PROJECT_ROOT
+
+MAX_RETRIES = 4
+RETRY_BACKOFF_SECONDS = 5
 
 PROVIDER_ENV = {
     "glm": ("GLM_API_KEY", "GLM_BASE_URL", "GLM_MODEL"),
@@ -34,7 +38,18 @@ def get_llm(provider: str = "glm") -> ChatOpenAI:
     api_key = os.environ[key_var]
     base_url = os.environ[base_var]
     model = os.environ[model_var]
-    return ChatOpenAI(model=model, api_key=api_key, base_url=base_url, temperature=0)
+    return ChatOpenAI(
+        model=model, api_key=api_key, base_url=base_url, temperature=0, max_tokens=8192
+    )
+
+
+def _parse_json_array(content: str) -> list[dict]:
+    content = content.strip()
+    if content.startswith("```"):
+        content = content.strip("`")
+        if content.startswith("json"):
+            content = content[4:]
+    return json.loads(content)
 
 
 def structure_statement(company_id: str, statement: str, provider: str = "glm") -> list[dict]:
@@ -43,14 +58,25 @@ def structure_statement(company_id: str, statement: str, provider: str = "glm") 
 
     prompt = PROMPT_TEMPLATE.format(statement=statement, markdown=markdown)
     llm = get_llm(provider)
-    response = llm.invoke(prompt)
 
-    content = response.content.strip()
-    if content.startswith("```"):
-        content = content.strip("`")
-        if content.startswith("json"):
-            content = content[4:]
-    return json.loads(content)
+    last_error: Exception | None = None
+    for attempt in range(1, MAX_RETRIES + 1):
+        response = llm.invoke(prompt)
+        try:
+            return _parse_json_array(response.content)
+        except (json.JSONDecodeError, AttributeError) as exc:
+            last_error = exc
+            finish_reason = response.response_metadata.get("finish_reason")
+            print(
+                f"  [retry {attempt}/{MAX_RETRIES}] empty/invalid response "
+                f"(finish_reason={finish_reason}): {exc}",
+                flush=True,
+            )
+            if attempt < MAX_RETRIES:
+                time.sleep(RETRY_BACKOFF_SECONDS * attempt)
+    raise RuntimeError(
+        f"{provider}/{statement} for {company_id} failed after {MAX_RETRIES} attempts"
+    ) from last_error
 
 
 if __name__ == "__main__":

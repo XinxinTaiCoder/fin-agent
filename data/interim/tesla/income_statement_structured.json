@@ -1,0 +1,326 @@
+[
+  {
+    "label_original": "**Revenues**",
+    "label_standard": "revenues_section",
+    "values": {
+      "2025": null,
+      "2024": null,
+      "2023": null
+    }
+  },
+  {
+    "label_original": "Automotive sales",
+    "label_standard": "automotive_sales",
+    "values": {
+      "2025": 65821,
+      "2024": 72480,
+      "2023": 78509
+    }
+  },
+  {
+    "label_original": "Automotive regulatory credits",
+    "label_standard": "automotive_regulatory_credits",
+    "values": {
+      "2025": 1993,
+      "2024": 2763,
+      "2023": 1790
+    }
+  },
+  {
+    "label_original": "Automotive leasing",
+    "label_standard": "automotive_leasing",
+    "values": {
+      "2025": 1712,
+      "2024": 1827,
+      "2023": 2120
+    }
+  },
+  {
+    "label_original": "Total automotive revenues",
+    "label_standard": "total_automotive_revenues",
+    "values": {
+      "2025": 69526,
+      "2024": 77070,
+      "2023": 82419
+    }
+  },
+  {
+    "label_original": "Energy generation and storage",
+    "label_standard": "energy_generation_and_storage",
+    "values": {
+      "2025": 12771,
+      "2024": 10086,
+      "2023": 6035
+    }
+  },
+  {
+    "label_original": "Services and other",
+    "label_standard": "services_and_other",
+    "values": {
+      "2025": 12530,
+      "2024": 10534,
+      "2023": 8319
+    }
+  },
+  {
+    "label_original": "Total revenues",
+    "label_standard": "total_revenues",
+    "values": {
+      "2025": 94827,
+      "2024": 97690,
+      "2023": 96773
+    }
+  },
+  {
+    "label_original": "**Cost of revenues**",
+    "label_standard": "cost_of_revenues_section",
+    "values": {
+      "2025": null,
+      "2024": null,
+      "2023": null
+    }
+  },
+  {
+    "label_original": "Automotive sales",
+    "label_standard": "automotive_sales_cost",
+    "values": {
+      "2025": 56267,
+      "2024": 61870,
+      "2023": 65121
+    }
+  },
+  {
+    "label_original": "Automotive leasing",
+    "label_standard": "automotive_leasing_cost",
+    "values": {
+      "2025": 898,
+      "2024": 1003,
+      "2023": 1268
+    }
+  },
+  {
+    "label_original": "Total automotive cost of revenues",
+    "label_standard": "total_automotive_cost_of_revenues",
+    "values": {
+      "2025": 57165,
+      "2024": 62873,
+      "2023": 66389
+    }
+  },
+  {
+    "label_original": "Energy generation and storage",
+    "label_standard": "energy_generation_and_storage_cost",
+    "values": {
+      "2025": 8969,
+      "2024": 7446,
+      "2023": 4894
+    }
+  },
+  {
+    "label_original": "Services and other",
+    "label_standard": "services_and_other_cost",
+    "values": {
+      "2025": 11599,
+      "2024": 9921,
+      "2023": 7830
+    }
+  },
+  {
+    "label_original": "Total cost of revenues",
+    "label_standard": "total_cost_of_revenues",
+    "values": {
+      "2025": 77733,
+      "2024": 80240,
+      "2023": 79113
+    }
+  },
+  {
+    "label_original": "**Gross profit**",
+    "label_standard": "gross_profit",
+    "values": {
+      "2025": 17094,
+      "2024": 17450,
+      "2023": 17660
+    }
+  },
+  {
+    "label_original": "**Operating expenses**",
+    "label_standard": "operating_expenses_section",
+    "values": {
+      "2025": null,
+      "2024": null,
+      "2023": null
+    }
+  },
+  {
+    "label_original": "Research and development",
+    "label_standard": "research_and_development",
+    "values": {
+      "2025": 6411,
+      "2024": 4540,
+      "2023": 3969
+    }
+  },
+  {
+    "label_original": "Selling, general and administrative",
+    "label_standard": "selling_general_and_administrative",
+    "values": {
+      "2025": 5834,
+      "2024": 5150,
+      "2023": 4800
+    }
+  },
+  {
+    "label_original": "Restructuring and other",
+    "label_standard": "restructuring_and_other",
+    "values": {
+      "2025": 494,
+      "2024": 684,
+      "2023": null
+    }
+  },
+  {
+    "label_original": "Total operating expenses",
+    "label_standard": "total_operating_expenses",
+    "values": {
+      "2025": 12739,
+      "2024": 10374,
+      "2023": 8769
+    }
+  },
+  {
+    "label_original": "**Income from operations**",
+    "label_standard": "income_from_operations",
+    "values": {
+      "2025": 4355,
+      "2024": 7076,
+      "2023": 8891
+    }
+  },
+  {
+    "label_original": "Interest income",
+    "label_standard": "interest_income",
+    "values": {
+      "2025": 1680,
+      "2024": 1569,
+      "2023": 1066
+    }
+  },
+  {
+    "label_original": "Interest expense",
+    "label_standard": "interest_expense",
+    "values": {
+      "2025": -338,
+      "2024": -350,
+      "2023": -156
+    }
+  },
+  {
+    "label_original": "Other (expense) income, net",
+    "label_standard": "other_income_expense_net",
+    "values": {
+      "2025": -419,
+      "2024": 695,
+      "2023": 172
+    }
+  },
+  {
+    "label_original": "**Income before income taxes**",
+    "label_standard": "income_before_income_taxes",
+    "values": {
+      "2025": 5278,
+      "2024": 8990,
+      "2023": 9973
+    }
+  },
+  {
+    "label_original": "Provision for (benefit from) income taxes",
+    "label_standard": "provision_for_income_taxes",
+    "values": {
+      "2025": 1423,
+      "2024": 1837,
+      "2023": -5001
+    }
+  },
+  {
+    "label_original": "**Net income**",
+    "label_standard": "net_income",
+    "values": {
+      "2025": 3855,
+      "2024": 7153,
+      "2023": 14974
+    }
+  },
+  {
+    "label_original": "Net income (loss) attributable to noncontrolling interests and redeemable noncontrolling<br>interests in subsidiaries",
+    "label_standard": "net_income_attributable_to_noncontrolling_interests",
+    "values": {
+      "2025": 61,
+      "2024": 62,
+      "2023": -23
+    }
+  },
+  {
+    "label_original": "**Net income attributable to common stockholders**",
+    "label_standard": "net_income_attributable_to_common_stockholders",
+    "values": {
+      "2025": 3794,
+      "2024": 7091,
+      "2023": 14997
+    }
+  },
+  {
+    "label_original": "**Net income per share of common stock attributable to common stockholders**",
+    "label_standard": "net_income_per_share_common_stock",
+    "values": {
+      "2025": null,
+      "2024": null,
+      "2023": null
+    }
+  },
+  {
+    "label_original": "Basic",
+    "label_standard": "basic_eps",
+    "values": {
+      "2025": 1.18,
+      "2024": 2.23,
+      "2023": 4.73
+    }
+  },
+  {
+    "label_original": "Diluted",
+    "label_standard": "diluted_eps",
+    "values": {
+      "2025": 1.08,
+      "2024": 2.04,
+      "2023": 4.3
+    }
+  },
+  {
+    "label_original": "**Weighted average shares used in computing net income per share of common stock**",
+    "label_standard": "weighted_average_shares_common_stock",
+    "values": {
+      "2025": null,
+      "2024": null,
+      "2023": null
+    }
+  },
+  {
+    "label_original": "Basic",
+    "label_standard": "basic_eps_shares",
+    "values": {
+      "2025": 3225,
+      "2024": 3197,
+      "2023": 3174
+    }
+  },
+  {
+    "label_original": "Diluted",
+    "label_standard": "diluted_eps_shares",
+    "values": {
+      "2025": 3528,
+      "2024": 3498,
+      "2023": 3485
+    }
+  }
+]

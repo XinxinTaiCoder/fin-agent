@@ -1,0 +1,298 @@
+[
+  {
+    "label_original": "Operating revenue",
+    "label_standard": "operating_revenue",
+    "values": {
+      "2025": 803964958,
+      "2024": 777102455
+    }
+  },
+  {
+    "label_original": "Operating costs",
+    "label_standard": "operating_costs",
+    "values": {
+      "2025": 661305161,
+      "2024": 626046616
+    }
+  },
+  {
+    "label_original": "Tax and surcharge",
+    "label_standard": "tax_and_surcharge",
+    "values": {
+      "2025": 13580544,
+      "2024": 14752402
+    }
+  },
+  {
+    "label_original": "Selling expenses",
+    "label_standard": "selling_expenses",
+    "values": {
+      "2025": 26184568,
+      "2024": 24085317
+    }
+  },
+  {
+    "label_original": "Administrative expenses",
+    "label_standard": "administrative_expenses",
+    "values": {
+      "2025": 20199944,
+      "2024": 18644661
+    }
+  },
+  {
+    "label_original": "Research and development expenses",
+    "label_standard": "research_and_development_expenses",
+    "values": {
+      "2025": 57978105,
+      "2024": 53194745
+    }
+  },
+  {
+    "label_original": "Finance expenses",
+    "label_standard": "finance_expenses",
+    "values": {
+      "2025": -649350,
+      "2024": 1216206
+    }
+  },
+  {
+    "label_original": "Interest expenses",
+    "label_standard": "interest_expenses",
+    "values": {
+      "2025": 2551657,
+      "2024": 2093781
+    }
+  },
+  {
+    "label_original": "Interest income",
+    "label_standard": "interest_income",
+    "values": {
+      "2025": 2436953,
+      "2024": 2483756
+    }
+  },
+  {
+    "label_original": "Other income",
+    "label_standard": "other_income",
+    "values": {
+      "2025": 13800300,
+      "2024": 14051650
+    }
+  },
+  {
+    "label_original": "Investment income",
+    "label_standard": "investment_income",
+    "values": {
+      "2025": 2856608,
+      "2024": 2291475
+    }
+  },
+  {
+    "label_original": "Investment income in associates and joint ventures",
+    "label_standard": "investment_income_in_associates_and_joint_ventures",
+    "values": {
+      "2025": 1007213,
+      "2024": 1468954
+    }
+  },
+  {
+    "label_original": "Loss on derecognition of financial assets measured at amortised cost",
+    "label_standard": "loss_on_derecognition_of_financial_assets_measured_at_amortised_cost",
+    "values": {
+      "2025": -797013,
+      "2024": -7411
+    }
+  },
+  {
+    "label_original": "Gains from changes in fair value",
+    "label_standard": "gains_from_changes_in_fair_value",
+    "values": {
+      "2025": 364238,
+      "2024": 531933
+    }
+  },
+  {
+    "label_original": "Impairment losses on credit",
+    "label_standard": "impairment_losses_on_credit",
+    "values": {
+      "2025": -407137,
+      "2024": -1553315
+    }
+  },
+  {
+    "label_original": "Impairment losses on asset",
+    "label_standard": "impairment_losses_on_asset",
+    "values": {
+      "2025": -1823082,
+      "2024": -3871677
+    }
+  },
+  {
+    "label_original": "Gains on disposal of assets",
+    "label_standard": "gains_on_disposal_of_assets",
+    "values": {
+      "2025": 27796,
+      "2024": -126527
+    }
+  },
+  {
+    "label_original": "Operating profit",
+    "label_standard": "operating_profit",
+    "values": {
+      "2025": 40184709,
+      "2024": 50486047
+    }
+  },
+  {
+    "label_original": "Non-operating income",
+    "label_standard": "non_operating_income",
+    "values": {
+      "2025": 1132191,
+      "2024": 1251576
+    }
+  },
+  {
+    "label_original": "Non-operating expenses",
+    "label_standard": "non_operating_expenses",
+    "values": {
+      "2025": 1563851,
+      "2024": 2056946
+    }
+  },
+  {
+    "label_original": "Total profit",
+    "label_standard": "total_profit",
+    "values": {
+      "2025": 39753049,
+      "2024": 49680677
+    }
+  },
+  {
+    "label_original": "Income tax expenses",
+    "label_standard": "income_tax_expenses",
+    "values": {
+      "2025": 5992291,
+      "2024": 8092737
+    }
+  },
+  {
+    "label_original": "Net profit",
+    "label_standard": "net_profit",
+    "values": {
+      "2025": 33760758,
+      "2024": 41587940
+    }
+  },
+  {
+    "label_original": "Net profit from continuing operations",
+    "label_standard": "net_profit_from_continuing_operations",
+    "values": {
+      "2025": 33760758,
+      "2024": 41587940
+    }
+  },
+  {
+    "label_original": "Net profit attributable to shareholders of the parent company",
+    "label_standard": "net_profit_attributable_to_parent_company",
+    "values": {
+      "2025": 32619022,
+      "2024": 40254346
+    }
+  },
+  {
+    "label_original": "Non-controlling interests",
+    "label_standard": "non_controlling_interests",
+    "values": {
+      "2025": 1141736,
+      "2024": 1333594
+    }
+  },
+  {
+    "label_original": "Basic earnings per share",
+    "label_standard": "basic_earnings_per_share",
+    "values": {
+      "2025": 3.58,
+      "2024": 4.61
+    }
+  },
+  {
+    "label_original": "Diluted earnings per share",
+    "label_standard": "diluted_earnings_per_share",
+    "values": {
+      "2025": 3.58,
+      "2024": 4.61
+    }
+  },
+  {
+    "label_original": "Other comprehensive income",
+    "label_standard": "other_comprehensive_income",
+    "values": {
+      "2025": 1793151,
+      "2024": 843398
+    }
+  },
+  {
+    "label_original": "Changes in fair value of other equity instrument investments",
+    "label_standard": "changes_in_fair_value_of_other_equity_instrument_investments",
+    "values": {
+      "2025": 1628614,
+      "2024": 408375
+    }
+  },
+  {
+    "label_original": "Income tax impact",
+    "label_standard": "income_tax_impact",
+    "values": {
+      "2025": -361275,
+      "2024": -40823
+    }
+  },
+  {
+    "label_original": "Changes in fair value of receivables financing",
+    "label_standard": "changes_in_fair_value_of_receivables_financing",
+    "values": {
+      "2025": 14609,
+      "2024": -12095
+    }
+  },
+  {
+    "label_original": "Exchange difference on foreign currency translation",
+    "label_standard": "exchange_difference_on_foreign_currency_translation",
+    "values": {
+      "2025": 529278,
+      "2024": 481496
+    }
+  },
+  {
+    "label_original": "Other comprehensive income attributable to non-controlling interests, net of tax",
+    "label_standard": "other_comprehensive_income_attributable_to_non_controlling_interests_net_of_tax",
+    "values": {
+      "2025": -18075,
+      "2024": 6445
+    }
+  },
+  {
+    "label_original": "Total comprehensive income",
+    "label_standard": "total_comprehensive_income",
+    "values": {
+      "2025": 35553909,
+      "2024": 42431338
+    }
+  },
+  {
+    "label_original": "Total comprehensive income attributable to shareholders of the parent company",
+    "label_standard": "total_comprehensive_income_attributable_to_parent_company",
+    "values": {
+      "2025": 34430248,
+      "2024": 41091299
+    }
+  },
+  {
+    "label_original": "Total comprehensive income attributable to non-controlling interests",
+    "label_standard": "total_comprehensive_income_attributable_to_non_controlling_interests",
+    "values": {
+      "2025": 1123661,
+      "2024": 1340039
+    }
+  }
+]

@@ -1,0 +1,335 @@
+[
+  {
+    "label_original": "Net income",
+    "label_standard": "net_income",
+    "values": {
+      "2025": 3855,
+      "2024": 7153,
+      "2023": 14974
+    }
+  },
+  {
+    "label_original": "Depreciation, amortization and impairment",
+    "label_standard": "depreciation_amortization_and_impairment",
+    "values": {
+      "2025": 6148,
+      "2024": 5368,
+      "2023": 4667
+    }
+  },
+  {
+    "label_original": "Stock-based compensation",
+    "label_standard": "stock_based_compensation",
+    "values": {
+      "2025": 2825,
+      "2024": 1999,
+      "2023": 1812
+    }
+  },
+  {
+    "label_original": "Inventory and purchase commitments write-downs",
+    "label_standard": "inventory_and_purchase_commitments_write_downs",
+    "values": {
+      "2025": 362,
+      "2024": 335,
+      "2023": 463
+    }
+  },
+  {
+    "label_original": "Foreign currency transaction net unrealized loss (gain)",
+    "label_standard": "foreign_currency_transaction_net_unrealized_loss_gain",
+    "values": {
+      "2025": 452,
+      "2024": -73,
+      "2023": -144
+    }
+  },
+  {
+    "label_original": "Deferred income taxes",
+    "label_standard": "deferred_income_taxes",
+    "values": {
+      "2025": 123,
+      "2024": 477,
+      "2023": -6349
+    }
+  },
+  {
+    "label_original": "Non-cash interest and other operating activities",
+    "label_standard": "non_cash_interest_and_other_operating_activities",
+    "values": {
+      "2025": 272,
+      "2024": 172,
+      "2023": 81
+    }
+  },
+  {
+    "label_original": "Digital assets loss (gain), net",
+    "label_standard": "digital_assets_loss_gain_net",
+    "values": {
+      "2025": 68,
+      "2024": -589,
+      "2023": 0
+    }
+  },
+  {
+    "label_original": "Accounts receivable",
+    "label_standard": "accounts_receivable",
+    "values": {
+      "2025": -261,
+      "2024": -1083,
+      "2023": -586
+    }
+  },
+  {
+    "label_original": "Inventory",
+    "label_standard": "inventory",
+    "values": {
+      "2025": -630,
+      "2024": 937,
+      "2023": -1195
+    }
+  },
+  {
+    "label_original": "Operating lease vehicles",
+    "label_standard": "operating_lease_vehicles",
+    "values": {
+      "2025": -25,
+      "2024": -590,
+      "2023": -1952
+    }
+  },
+  {
+    "label_original": "Prepaid expenses and other assets",
+    "label_standard": "prepaid_expenses_and_other_assets",
+    "values": {
+      "2025": -3181,
+      "2024": -3273,
+      "2023": -2652
+    }
+  },
+  {
+    "label_original": "Accounts payable, accrued and other liabilities",
+    "label_standard": "accounts_payable_accrued_and_other_liabilities",
+    "values": {
+      "2025": 4376,
+      "2024": 3588,
+      "2023": 2605
+    }
+  },
+  {
+    "label_original": "Deferred revenue",
+    "label_standard": "deferred_revenue",
+    "values": {
+      "2025": 363,
+      "2024": 502,
+      "2023": 1532
+    }
+  },
+  {
+    "label_original": "Net cash provided by operating activities",
+    "label_standard": "net_cash_provided_by_operating_activities",
+    "values": {
+      "2025": 14747,
+      "2024": 14923,
+      "2023": 13256
+    }
+  },
+  {
+    "label_original": "Purchases of property and equipment excluding finance leases, net of sales",
+    "label_standard": "purchases_of_property_and_equipment_excluding_finance_leases_net_of_sales",
+    "values": {
+      "2025": -8527,
+      "2024": -11342,
+      "2023": -8899
+    }
+  },
+  {
+    "label_original": "Purchases of investments",
+    "label_standard": "purchases_of_investments",
+    "values": {
+      "2025": -37109,
+      "2024": -35955,
+      "2023": -19112
+    }
+  },
+  {
+    "label_original": "Proceeds from maturities of investments",
+    "label_standard": "proceeds_from_maturities_of_investments",
+    "values": {
+      "2025": 30158,
+      "2024": 28310,
+      "2023": 12353
+    }
+  },
+  {
+    "label_original": "Proceeds from sales of investments",
+    "label_standard": "proceeds_from_sales_of_investments",
+    "values": {
+      "2025": 0,
+      "2024": 200,
+      "2023": 138
+    }
+  },
+  {
+    "label_original": "Business combinations, net of cash acquired",
+    "label_standard": "business_combinations_net_of_cash_acquired",
+    "values": {
+      "2025": 0,
+      "2024": 0,
+      "2023": -64
+    }
+  },
+  {
+    "label_original": "Net cash used in investing activities",
+    "label_standard": "net_cash_used_in_investing_activities",
+    "values": {
+      "2025": -15478,
+      "2024": -18787,
+      "2023": -15584
+    }
+  },
+  {
+    "label_original": "Proceeds from issuances of debt",
+    "label_standard": "proceeds_from_issuances_of_debt",
+    "values": {
+      "2025": 5586,
+      "2024": 5744,
+      "2023": 3931
+    }
+  },
+  {
+    "label_original": "Repayments of debt",
+    "label_standard": "repayments_of_debt",
+    "values": {
+      "2025": -5546,
+      "2024": -2500,
+      "2023": -1351
+    }
+  },
+  {
+    "label_original": "Proceeds from exercises of stock options and other stock issuances, net of issuance costs",
+    "label_standard": "proceeds_from_exercises_of_stock_options_and_other_stock_issuances_net_of_issuance_costs",
+    "values": {
+      "2025": 1186,
+      "2024": 1241,
+      "2023": 700
+    }
+  },
+  {
+    "label_original": "Principal payments on finance leases",
+    "label_standard": "principal_payments_on_finance_leases",
+    "values": {
+      "2025": -104,
+      "2024": -381,
+      "2023": -464
+    }
+  },
+  {
+    "label_original": "Proceeds received from directors in shareholder settlement",
+    "label_standard": "proceeds_received_from_directors_in_shareholder_settlement",
+    "values": {
+      "2025": 277,
+      "2024": 0,
+      "2023": 0
+    }
+  },
+  {
+    "label_original": "Payment of legal fees associated with shareholder settlement",
+    "label_standard": "payment_of_legal_fees_associated_with_shareholder_settlement",
+    "values": {
+      "2025": -176,
+      "2024": 0,
+      "2023": 0
+    }
+  },
+  {
+    "label_original": "Debt issuance costs",
+    "label_standard": "debt_issuance_costs",
+    "values": {
+      "2025": -6,
+      "2024": -14,
+      "2023": -29
+    }
+  },
+  {
+    "label_original": "Distributions paid to noncontrolling interests in subsidiaries",
+    "label_standard": "distributions_paid_to_noncontrolling_interests_in_subsidiaries",
+    "values": {
+      "2025": -78,
+      "2024": -104,
+      "2023": -144
+    }
+  },
+  {
+    "label_original": "Payments for buy-outs of noncontrolling interests in subsidiaries",
+    "label_standard": "payments_for_buy_outs_of_noncontrolling_interests_in_subsidiaries",
+    "values": {
+      "2025": 0,
+      "2024": -133,
+      "2023": -54
+    }
+  },
+  {
+    "label_original": "Net cash provided by financing activities",
+    "label_standard": "net_cash_provided_by_financing_activities",
+    "values": {
+      "2025": 1139,
+      "2024": 3853,
+      "2023": 2589
+    }
+  },
+  {
+    "label_original": "Effect of exchange rate changes on cash and cash equivalents and restricted cash",
+    "label_standard": "effect_of_exchange_rate_changes_on_cash_and_cash_equivalents_and_restricted_cash",
+    "values": {
+      "2025": 171,
+      "2024": -141,
+      "2023": 4
+    }
+  },
+  {
+    "label_original": "Net increase (decrease) in cash and cash equivalents and restricted cash",
+    "label_standard": "net_increase_decrease_in_cash_and_cash_equivalents_and_restricted_cash",
+    "values": {
+      "2025": 579,
+      "2024": -152,
+      "2023": 265
+    }
+  },
+  {
+    "label_original": "Cash and cash equivalents and restricted cash, beginning of period",
+    "label_standard": "cash_and_cash_equivalents_and_restricted_cash_beginning_of_period",
+    "values": {
+      "2025": 17037,
+      "2024": 17189,
+      "2023": 16924
+    }
+  },
+  {
+    "label_original": "Cash and cash equivalents and restricted cash, end of period",
+    "label_standard": "cash_and_cash_equivalents_and_restricted_cash_end_of_period",
+    "values": {
+      "2025": 17616,
+      "2024": 17037,
+      "2023": 17189
+    }
+  },
+  {
+    "label_original": "Acquisitions of property and equipment included in liabilities",
+    "label_standard": "acquisitions_of_property_and_equipment_included_in_liabilities",
+    "values": {
+      "2025": 1913,
+      "2024": 1410,
+      "2023": 2272
+    }
+  },
+  {
+    "label_original": "Cash paid during the period for interest",
+    "label_standard": "cash_paid_during_the_period_for_interest",
+    "values": {
+      "2025": 292,
+      "2024": 277,
+      "2023": 126
+    }
+  }
+]

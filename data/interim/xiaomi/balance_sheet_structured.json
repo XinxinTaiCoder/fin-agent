@@ -1,0 +1,322 @@
+[
+  {
+    "label_original": "Property, plant and equipment",
+    "label_standard": "property_plant_and_equipment",
+    "values": {
+      "2025": 27950293,
+      "2024": 18087583
+    }
+  },
+  {
+    "label_original": "Intangible assets",
+    "label_standard": "intangible_assets",
+    "values": {
+      "2025": 8319373,
+      "2024": 8152721
+    }
+  },
+  {
+    "label_original": "Investments accounted for using the equity method",
+    "label_standard": "investments_equity_method",
+    "values": {
+      "2025": 6268209,
+      "2024": 6151055
+    }
+  },
+  {
+    "label_original": "Long-term investments measured at fair value through profit or loss",
+    "label_standard": "long_term_investments_fair_value_profit_loss",
+    "values": {
+      "2025": 80881337,
+      "2024": 62112188
+    }
+  },
+  {
+    "label_original": "Deferred income tax assets",
+    "label_standard": "deferred_income_tax_assets",
+    "values": {
+      "2025": 3636008,
+      "2024": 2781982
+    }
+  },
+  {
+    "label_original": "Term bank deposits",
+    "label_standard": "term_bank_deposits",
+    "values": {
+      "2025": 92045627,
+      "2024": 58520305
+    }
+  },
+  {
+    "label_original": "Long-term investments measured at amortized cost",
+    "label_standard": "long_term_investments_amortized_cost",
+    "values": {
+      "2025": 13405600,
+      "2024": 3219462
+    }
+  },
+  {
+    "label_original": "Other non-current assets",
+    "label_standard": "other_non_current_assets",
+    "values": {
+      "2025": 20778731,
+      "2024": 18421227
+    }
+  },
+  {
+    "label_original": "Total non-current assets",
+    "label_standard": "total_non_current_assets",
+    "values": {
+      "2025": 253285178,
+      "2024": 177446523
+    }
+  },
+  {
+    "label_original": "Inventories",
+    "label_standard": "inventories",
+    "values": {
+      "2025": 80989452,
+      "2024": 62509682
+    }
+  },
+  {
+    "label_original": "Trade and notes receivables",
+    "label_standard": "trade_notes_receivables",
+    "values": {
+      "2025": 15239877,
+      "2024": 14588579
+    }
+  },
+  {
+    "label_original": "Loan receivables",
+    "label_standard": "loan_receivables",
+    "values": {
+      "2025": 12580269,
+      "2024": 12261490
+    }
+  },
+  {
+    "label_original": "Prepayments and other receivables",
+    "label_standard": "prepayments_other_receivables",
+    "values": {
+      "2025": 33725967,
+      "2024": 29100116
+    }
+  },
+  {
+    "label_original": "Bills receivables measured at fair value through other comprehensive income",
+    "label_standard": "bills_receivables_fair_value_comprehensive_income",
+    "values": {
+      "2025": null,
+      "2024": 1255767
+    }
+  },
+  {
+    "label_original": "Short-term investments measured at fair value through other comprehensive income",
+    "label_standard": "short_term_investments_fair_value_comprehensive_income",
+    "values": {
+      "2025": null,
+      "2024": 1681062
+    }
+  },
+  {
+    "label_original": "Short-term investments measured at amortized cost",
+    "label_standard": "short_term_investments_amortized_cost",
+    "values": {
+      "2025": 200000,
+      "2024": 700163
+    }
+  },
+  {
+    "label_original": "Short-term investments measured at fair value through profit or loss",
+    "label_standard": "short_term_investments_fair_value_profit_loss",
+    "values": {
+      "2025": 29273546,
+      "2024": 28123777
+    }
+  },
+  {
+    "label_original": "Term bank deposits",
+    "label_standard": "term_bank_deposits",
+    "values": {
+      "2025": 51308666,
+      "2024": 36350271
+    }
+  },
+  {
+    "label_original": "Restricted cash",
+    "label_standard": "restricted_cash",
+    "values": {
+      "2025": 4578635,
+      "2024": 5476417
+    }
+  },
+  {
+    "label_original": "Cash and cash equivalents",
+    "label_standard": "cash_cash_equivalents",
+    "values": {
+      "2025": 26914377,
+      "2024": 33661442
+    }
+  },
+  {
+    "label_original": "Total current assets",
+    "label_standard": "total_current_assets",
+    "values": {
+      "2025": 254810789,
+      "2024": 225708766
+    }
+  },
+  {
+    "label_original": "Total assets",
+    "label_standard": "total_assets",
+    "values": {
+      "2025": 508095967,
+      "2024": 403155289
+    }
+  },
+  {
+    "label_original": "Share capital",
+    "label_standard": "share_capital",
+    "values": {
+      "2025": 426,
+      "2024": 407
+    }
+  },
+  {
+    "label_original": "Reserves",
+    "label_standard": "reserves",
+    "values": {
+      "2025": 266218661,
+      "2024": 188737777
+    }
+  },
+  {
+    "label_original": "Non-controlling interests",
+    "label_standard": "non_controlling_interests",
+    "values": {
+      "2025": 104608,
+      "2024": 467342
+    }
+  },
+  {
+    "label_original": "Total equity",
+    "label_standard": "total_equity",
+    "values": {
+      "2025": 266323269,
+      "2024": 189205119
+    }
+  },
+  {
+    "label_original": "Borrowings",
+    "label_standard": "borrowings",
+    "values": {
+      "2025": 22921433,
+      "2024": 17275721
+    }
+  },
+  {
+    "label_original": "Deferred income tax liabilities",
+    "label_standard": "deferred_income_tax_liabilities",
+    "values": {
+      "2025": 2400758,
+      "2024": 1282196
+    }
+  },
+  {
+    "label_original": "Provisions",
+    "label_standard": "provisions",
+    "values": {
+      "2025": 3652246,
+      "2024": 1695063
+    }
+  },
+  {
+    "label_original": "Other non-current liabilities",
+    "label_standard": "other_non_current_liabilities",
+    "values": {
+      "2025": 20392784,
+      "2024": 18312200
+    }
+  },
+  {
+    "label_original": "Total non-current liabilities",
+    "label_standard": "total_non_current_liabilities",
+    "values": {
+      "2025": 49367221,
+      "2024": 38565180
+    }
+  },
+  {
+    "label_original": "Trade payables",
+    "label_standard": "trade_payables",
+    "values": {
+      "2025": 110699472,
+      "2024": 98280585
+    }
+  },
+  {
+    "label_original": "Other payables and accruals",
+    "label_standard": "other_payables_accruals",
+    "values": {
+      "2025": 35351923,
+      "2024": 36372035
+    }
+  },
+  {
+    "label_original": "Advance from customers",
+    "label_standard": "advance_customers",
+    "values": {
+      "2025": 19272778,
+      "2024": 16581252
+    }
+  },
+  {
+    "label_original": "Borrowings",
+    "label_standard": "borrowings",
+    "values": {
+      "2025": 13202226,
+      "2024": 13327297
+    }
+  },
+  {
+    "label_original": "Income tax liabilities",
+    "label_standard": "income_tax_liabilities",
+    "values": {
+      "2025": 6649117,
+      "2024": 3822134
+    }
+  },
+  {
+    "label_original": "Provisions",
+    "label_standard": "provisions",
+    "values": {
+      "2025": 7229961,
+      "2024": 7001687
+    }
+  },
+  {
+    "label_original": "Total current liabilities",
+    "label_standard": "total_current_liabilities",
+    "values": {
+      "2025": 192405477,
+      "2024": 175384990
+    }
+  },
+  {
+    "label_original": "Total liabilities",
+    "label_standard": "total_liabilities",
+    "values": {
+      "2025": 241772698,
+      "2024": 213950170
+    }
+  },
+  {
+    "label_original": "Total equity and liabilities",
+    "label_standard": "total_equity_liabilities",
+    "values": {
+      "2025": 508095967,
+      "2024": 403155289
+    }
+  }
+]
