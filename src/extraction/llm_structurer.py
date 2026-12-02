@@ -15,6 +15,7 @@ RETRY_BACKOFF_SECONDS = 5
 PROVIDER_ENV = {
     "glm": ("GLM_API_KEY", "GLM_BASE_URL", "GLM_MODEL"),
     "qwen": ("QWEN_API_KEY", "QWEN_BASE_URL", "QWEN_MODEL"),
+    "deepseek": ("DEEPSEEK_API_KEY", "DEEPSEEK_BASE_URL", "DEEPSEEK_MODEL"),
 }
 
 PROMPT_TEMPLATE = """You are extracting line items from a financial statement, for a \
@@ -129,11 +130,18 @@ def structure_statement(
             ValidationError,
             openai.APIConnectionError,
             openai.APITimeoutError,
+            openai.RateLimitError,
         ) as exc:
             last_error = exc
-            print(f"  [retry {attempt}/{MAX_RETRIES}] {type(exc).__name__}: {exc}", flush=True)
+            # Rate limits need a much longer cooldown than a flaky/empty response.
+            backoff = 45 * attempt if isinstance(exc, openai.RateLimitError) else RETRY_BACKOFF_SECONDS * attempt
+            print(
+                f"  [retry {attempt}/{MAX_RETRIES}] {type(exc).__name__}: {exc} "
+                f"(waiting {backoff}s)",
+                flush=True,
+            )
             if attempt < MAX_RETRIES:
-                time.sleep(RETRY_BACKOFF_SECONDS * attempt)
+                time.sleep(backoff)
     raise RuntimeError(
         f"{provider}/{statement} for {company_id} failed after {MAX_RETRIES} attempts"
     ) from last_error

@@ -1,242 +1,208 @@
-[
-  {
-    "label_original": "Revenue",
-    "label_standard": "revenue",
-    "values": {
-      "2025": 457286687,
-      "2024": 365906350
+{
+  "company_id": "xiaomi",
+  "statement": "income_statement",
+  "periods": [
+    {
+      "key": "P1",
+      "label_in_source": "Year ended December 31, 2025",
+      "period_end_date": "2025-12-31",
+      "fiscal_year": 2025,
+      "period_type": "annual",
+      "period_basis": "discrete",
+      "period_months": 12,
+      "is_comparative": false
+    },
+    {
+      "key": "P2",
+      "label_in_source": "December 31, 2024",
+      "period_end_date": "2024-12-31",
+      "fiscal_year": 2024,
+      "period_type": "annual",
+      "period_basis": "discrete",
+      "period_months": 12,
+      "is_comparative": true
     }
-  },
-  {
-    "label_original": "Cost of sales",
-    "label_standard": "cost_of_sales",
-    "values": {
-      "2025": -355480840,
-      "2024": -289346156
+  ],
+  "line_items": [
+    {
+      "label_original": "Revenue",
+      "label_standard": "revenue",
+      "is_canonical": true,
+      "values": {
+        "P1": 457286687.0,
+        "P2": 365906350.0
+      }
+    },
+    {
+      "label_original": "Cost of sales",
+      "label_standard": "cost_of_revenue",
+      "is_canonical": true,
+      "values": {
+        "P1": -355480840.0,
+        "P2": -289346156.0
+      }
+    },
+    {
+      "label_original": "Gross profit",
+      "label_standard": "gross_profit",
+      "is_canonical": true,
+      "values": {
+        "P1": 101805847.0,
+        "P2": 76560194.0
+      }
+    },
+    {
+      "label_original": "Research and development expenses",
+      "label_standard": "rd_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": -33132201.0,
+        "P2": -24050484.0
+      }
+    },
+    {
+      "label_original": "Selling and marketing expenses",
+      "label_standard": "selling_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": -33214338.0,
+        "P2": -25389628.0
+      }
+    },
+    {
+      "label_original": "Administrative expenses",
+      "label_standard": "admin_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": -6653026.0,
+        "P2": -5601248.0
+      }
+    },
+    {
+      "label_original": "Fair value changes on financial instruments measured at fair value through profit or loss",
+      "label_standard": "fair_value_changes_on_financial_instruments",
+      "is_canonical": false,
+      "values": {
+        "P1": 13311733.0,
+        "P2": 1050772.0
+      }
+    },
+    {
+      "label_original": "Share of net profits of investments accounted for using the equity method",
+      "label_standard": "investment_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 326127.0,
+        "P2": 276845.0
+      }
+    },
+    {
+      "label_original": "Other income",
+      "label_standard": "other_operating_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 2736940.0,
+        "P2": 1666779.0
+      }
+    },
+    {
+      "label_original": "Othergains/(losses),net",
+      "label_standard": "other_operating_income_expense_net",
+      "is_canonical": false,
+      "values": {
+        "P1": 2719838.0,
+        "P2": -10334.0
+      }
+    },
+    {
+      "label_original": "Operating profit",
+      "label_standard": "operating_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 47900920.0,
+        "P2": 24502896.0
+      }
+    },
+    {
+      "label_original": "Finance income",
+      "label_standard": "interest_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 5380680.0,
+        "P2": 3836204.0
+      }
+    },
+    {
+      "label_original": "Finance costs",
+      "label_standard": "interest_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": -3634735.0,
+        "P2": -212447.0
+      }
+    },
+    {
+      "label_original": "Profit before income tax",
+      "label_standard": "income_before_tax",
+      "is_canonical": true,
+      "values": {
+        "P1": 49646865.0,
+        "P2": 28126653.0
+      }
+    },
+    {
+      "label_original": "Income tax expenses",
+      "label_standard": "income_tax_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": -8080426.0,
+        "P2": -4548204.0
+      }
+    },
+    {
+      "label_original": "Profit for the year",
+      "label_standard": "net_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 41566439.0,
+        "P2": 23578449.0
+      }
+    },
+    {
+      "label_original": "— Owners of the Company",
+      "label_standard": "net_income_attributable_to_parent",
+      "is_canonical": true,
+      "values": {
+        "P1": 41643389.0,
+        "P2": 23658126.0
+      }
+    },
+    {
+      "label_original": "— Non-controllinginterests",
+      "label_standard": "net_income_attributable_to_nci",
+      "is_canonical": true,
+      "values": {
+        "P1": -76950.0,
+        "P2": -79677.0
+      }
+    },
+    {
+      "label_original": "Basic",
+      "label_standard": "eps_basic",
+      "is_canonical": true,
+      "values": {
+        "P1": 1.62,
+        "P2": 0.95
+      }
+    },
+    {
+      "label_original": "Diluted",
+      "label_standard": "eps_diluted",
+      "is_canonical": true,
+      "values": {
+        "P1": 1.56,
+        "P2": 0.93
+      }
     }
-  },
-  {
-    "label_original": "Gross profit",
-    "label_standard": "gross_profit",
-    "values": {
-      "2025": 101805847,
-      "2024": 76560194
-    }
-  },
-  {
-    "label_original": "Research and development expenses",
-    "label_standard": "research_and_development_expenses",
-    "values": {
-      "2025": -33132201,
-      "2024": -24050484
-    }
-  },
-  {
-    "label_original": "Selling and marketing expenses",
-    "label_standard": "selling_and_marketing_expenses",
-    "values": {
-      "2025": -33214338,
-      "2024": -25389628
-    }
-  },
-  {
-    "label_original": "Administrative expenses",
-    "label_standard": "administrative_expenses",
-    "values": {
-      "2025": -6653026,
-      "2024": -5601248
-    }
-  },
-  {
-    "label_original": "Fair value changes on financial instruments measured at fair value through profit or loss",
-    "label_standard": "fair_value_changes_on_financial_instruments_through_profit_or_loss",
-    "values": {
-      "2025": 13311733,
-      "2024": 1050772
-    }
-  },
-  {
-    "label_original": "Share of net profits of investments accounted for using the equity method",
-    "label_standard": "share_of_net_profits_of_investments_equity_method",
-    "values": {
-      "2025": 326127,
-      "2024": 276845
-    }
-  },
-  {
-    "label_original": "Other income",
-    "label_standard": "other_income",
-    "values": {
-      "2025": 2736940,
-      "2024": 1666779
-    }
-  },
-  {
-    "label_original": "Other gains/(losses), net",
-    "label_standard": "other_gains_losses_net",
-    "values": {
-      "2025": 2719838,
-      "2024": -10334
-    }
-  },
-  {
-    "label_original": "Operating profit",
-    "label_standard": "operating_profit",
-    "values": {
-      "2025": 47900920,
-      "2024": 24502896
-    }
-  },
-  {
-    "label_original": "Finance income",
-    "label_standard": "finance_income",
-    "values": {
-      "2025": 5380680,
-      "2024": 3836204
-    }
-  },
-  {
-    "label_original": "Finance costs",
-    "label_standard": "finance_costs",
-    "values": {
-      "2025": -3634735,
-      "2024": -212447
-    }
-  },
-  {
-    "label_original": "Profit before income tax",
-    "label_standard": "profit_before_income_tax",
-    "values": {
-      "2025": 49646865,
-      "2024": 28126653
-    }
-  },
-  {
-    "label_original": "Income tax expenses",
-    "label_standard": "income_tax_expenses",
-    "values": {
-      "2025": -8080426,
-      "2024": -4548204
-    }
-  },
-  {
-    "label_original": "Profit for the year",
-    "label_standard": "profit_for_the_year",
-    "values": {
-      "2025": 41566439,
-      "2024": 23578449
-    }
-  },
-  {
-    "label_original": "Attributable to: Owners of the Company",
-    "label_standard": "attributable_to_owners_of_the_company",
-    "values": {
-      "2025": 41643389,
-      "2024": 23658126
-    }
-  },
-  {
-    "label_original": "Attributable to: Non-controlling interests",
-    "label_standard": "attributable_to_non_controlling_interests",
-    "values": {
-      "2025": -76950,
-      "2024": -79677
-    }
-  },
-  {
-    "label_original": "Earnings per share (expressed in RMB per share): Basic",
-    "label_standard": "earnings_per_share_basic",
-    "values": {
-      "2025": 1.62,
-      "2024": 0.95
-    }
-  },
-  {
-    "label_original": "Earnings per share (expressed in RMB per share): Diluted",
-    "label_standard": "earnings_per_share_diluted",
-    "values": {
-      "2025": 1.56,
-      "2024": 0.93
-    }
-  },
-  {
-    "label_original": "Profit for the year",
-    "label_standard": "profit_for_the_year",
-    "values": {
-      "2025": 41566439,
-      "2024": 23578449
-    }
-  },
-  {
-    "label_original": "Share of other comprehensive income/(loss) of investments accounted for using the equity method",
-    "label_standard": "share_of_other_comprehensive_income_loss_investments_equity_method",
-    "values": {
-      "2025": 6392,
-      "2024": -31402
-    }
-  },
-  {
-    "label_original": "Transfer from other comprehensive (income)/loss to profit or loss upon disposal and deemed disposal of investments accounted for using the equity method",
-    "label_standard": "transfer_from_other_comprehensive_income_loss_to_profit_upon_disposal_equity_method",
-    "values": {
-      "2025": -7263,
-      "2024": 2846
-    }
-  },
-  {
-    "label_original": "Net gains/(losses) from changes in fair value of financial assets at fair value through other comprehensive income",
-    "label_standard": "net_gains_losses_from_changes_fair_value_financial_assets_fair_value_through_other_comprehensive_income",
-    "values": {
-      "2025": 140801,
-      "2024": -85302
-    }
-  },
-  {
-    "label_original": "Currency translation differences",
-    "label_standard": "currency_translation_differences",
-    "values": {
-      "2025": -1134902,
-      "2024": 219838
-    }
-  },
-  {
-    "label_original": "Currency translation differences",
-    "label_standard": "currency_translation_differences",
-    "values": {
-      "2025": -1670767,
-      "2024": 654256
-    }
-  },
-  {
-    "label_original": "Other comprehensive (loss)/income for the year, net of tax",
-    "label_standard": "other_comprehensive_income_loss_for_the_year_net_of_tax",
-    "values": {
-      "2025": -2665739,
-      "2024": 760236
-    }
-  },
-  {
-    "label_original": "Total comprehensive income for the year",
-    "label_standard": "total_comprehensive_income_for_the_year",
-    "values": {
-      "2025": 38900700,
-      "2024": 24338685
-    }
-  },
-  {
-    "label_original": "Attributable to: Owners of the Company",
-    "label_standard": "attributable_to_owners_of_the_company",
-    "values": {
-      "2025": 38993674,
-      "2024": 24407696
-    }
-  },
-  {
-    "label_original": "Attributable to: Non-controlling interests",
-    "label_standard": "attributable_to_non_controlling_interests",
-    "values": {
-      "2025": -92974,
-      "2024": -69011
-    }
-  }
-]
+  ]
+}
