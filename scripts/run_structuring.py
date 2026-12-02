@@ -1,4 +1,3 @@
-import json
 import sys
 import time
 from pathlib import Path
@@ -24,15 +23,14 @@ def main(provider: str = "glm", only: list[tuple[str, str]] | None = None) -> No
             print(f"[{company_id}/{statement}] structuring via {provider}...", flush=True)
             start = time.time()
             try:
-                items = structure_statement(company_id, statement, provider)
+                result = structure_statement(company_id, statement, provider)
             except Exception as exc:  # noqa: BLE001 - report and continue
                 print(f"  FAILED after {time.time() - start:.1f}s: {exc}", flush=True)
                 continue
-            out_path.write_text(
-                json.dumps(items, indent=2, ensure_ascii=False), encoding="utf-8"
-            )
+            out_path.write_text(result.model_dump_json(indent=2), encoding="utf-8")
             print(
-                f"  OK: {len(items)} line items in {time.time() - start:.1f}s -> {out_path}",
+                f"  OK: {len(result.periods)} periods, {len(result.line_items)} line items "
+                f"in {time.time() - start:.1f}s -> {out_path}",
                 flush=True,
             )
 

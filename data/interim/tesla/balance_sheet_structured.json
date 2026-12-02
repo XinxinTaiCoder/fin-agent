@@ -1,258 +1,316 @@
-[
-  {
-    "label_original": "Cash and cash equivalents",
-    "label_standard": "cash_and_cash_equivalents",
-    "values": {
-      "2025": 16513,
-      "2024": 16139
+{
+  "company_id": "tesla",
+  "statement": "balance_sheet",
+  "periods": [
+    {
+      "key": "P1",
+      "label_in_source": "December 31, 2025",
+      "period_end_date": "2025-12-31",
+      "fiscal_year": 2025,
+      "period_type": "annual",
+      "period_basis": "point_in_time",
+      "period_months": null,
+      "is_comparative": false
+    },
+    {
+      "key": "P2",
+      "label_in_source": "December 31, 2024",
+      "period_end_date": "2024-12-31",
+      "fiscal_year": 2024,
+      "period_type": "annual",
+      "period_basis": "point_in_time",
+      "period_months": null,
+      "is_comparative": true
     }
-  },
-  {
-    "label_original": "Short-term investments",
-    "label_standard": "short_term_investments",
-    "values": {
-      "2025": 27546,
-      "2024": 20424
+  ],
+  "line_items": [
+    {
+      "label_original": "Cash and cash equivalents",
+      "label_standard": "cash_and_equivalents",
+      "is_canonical": true,
+      "values": {
+        "P1": 16513.0,
+        "P2": 16139.0
+      }
+    },
+    {
+      "label_original": "Short-term investments",
+      "label_standard": "short_term_investments",
+      "is_canonical": true,
+      "values": {
+        "P1": 27546.0,
+        "P2": 20424.0
+      }
+    },
+    {
+      "label_original": "Accounts receivable, net",
+      "label_standard": "accounts_receivable",
+      "is_canonical": true,
+      "values": {
+        "P1": 4576.0,
+        "P2": 4418.0
+      }
+    },
+    {
+      "label_original": "Inventory",
+      "label_standard": "inventories",
+      "is_canonical": true,
+      "values": {
+        "P1": 12392.0,
+        "P2": 12017.0
+      }
+    },
+    {
+      "label_original": "Prepaid expenses and other current assets",
+      "label_standard": "prepaid_expenses_and_other_current_assets",
+      "is_canonical": false,
+      "values": {
+        "P1": 7615.0,
+        "P2": 5362.0
+      }
+    },
+    {
+      "label_original": "Total current assets",
+      "label_standard": "total_current_assets",
+      "is_canonical": true,
+      "values": {
+        "P1": 68642.0,
+        "P2": 58360.0
+      }
+    },
+    {
+      "label_original": "Operating lease vehicles, net",
+      "label_standard": "operating_lease_vehicles_net",
+      "is_canonical": false,
+      "values": {
+        "P1": 4912.0,
+        "P2": 5581.0
+      }
+    },
+    {
+      "label_original": "Energy generation and storage systems, net",
+      "label_standard": "energy_generation_and_storage_systems_net",
+      "is_canonical": false,
+      "values": {
+        "P1": 4604.0,
+        "P2": 4924.0
+      }
+    },
+    {
+      "label_original": "Property, plant and equipment, net",
+      "label_standard": "ppe_net",
+      "is_canonical": true,
+      "values": {
+        "P1": 40643.0,
+        "P2": 35836.0
+      }
+    },
+    {
+      "label_original": "Operating lease right-of-use assets",
+      "label_standard": "operating_lease_right_of_use_assets",
+      "is_canonical": false,
+      "values": {
+        "P1": 6027.0,
+        "P2": 5160.0
+      }
+    },
+    {
+      "label_original": "Digital assets",
+      "label_standard": "digital_assets",
+      "is_canonical": false,
+      "values": {
+        "P1": 1008.0,
+        "P2": 1076.0
+      }
+    },
+    {
+      "label_original": "Deferred tax assets",
+      "label_standard": "deferred_tax_assets",
+      "is_canonical": true,
+      "values": {
+        "P1": 6925.0,
+        "P2": 6524.0
+      }
+    },
+    {
+      "label_original": "Other non-current assets",
+      "label_standard": "other_non_current_assets",
+      "is_canonical": true,
+      "values": {
+        "P1": 5045.0,
+        "P2": 4609.0
+      }
+    },
+    {
+      "label_original": "Total assets",
+      "label_standard": "total_assets",
+      "is_canonical": true,
+      "values": {
+        "P1": 137806.0,
+        "P2": 122070.0
+      }
+    },
+    {
+      "label_original": "Accounts payable",
+      "label_standard": "accounts_payable",
+      "is_canonical": true,
+      "values": {
+        "P1": 13371.0,
+        "P2": 12474.0
+      }
+    },
+    {
+      "label_original": "Accrued liabilities and other",
+      "label_standard": "accrued_liabilities_and_other",
+      "is_canonical": false,
+      "values": {
+        "P1": 13279.0,
+        "P2": 10723.0
+      }
+    },
+    {
+      "label_original": "Deferred revenue",
+      "label_standard": "contract_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 3424.0,
+        "P2": 3168.0
+      }
+    },
+    {
+      "label_original": "Current portion of debt and finance leases",
+      "label_standard": "current_portion_long_term_debt",
+      "is_canonical": true,
+      "values": {
+        "P1": 1640.0,
+        "P2": 2456.0
+      }
+    },
+    {
+      "label_original": "Total current liabilities",
+      "label_standard": "total_current_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 31714.0,
+        "P2": 28821.0
+      }
+    },
+    {
+      "label_original": "Debt and finance leases, net of current portion",
+      "label_standard": "long_term_borrowings",
+      "is_canonical": true,
+      "values": {
+        "P1": 6736.0,
+        "P2": 5757.0
+      }
+    },
+    {
+      "label_original": "Deferred revenue, net of current portion",
+      "label_standard": "non_current_contract_liabilities",
+      "is_canonical": false,
+      "values": {
+        "P1": 3631.0,
+        "P2": 3317.0
+      }
+    },
+    {
+      "label_original": "Other long-term liabilities",
+      "label_standard": "other_non_current_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 12860.0,
+        "P2": 10495.0
+      }
+    },
+    {
+      "label_original": "Total liabilities",
+      "label_standard": "total_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 54941.0,
+        "P2": 48390.0
+      }
+    },
+    {
+      "label_original": "Redeemable noncontrolling interests in subsidiaries",
+      "label_standard": "redeemable_noncontrolling_interests",
+      "is_canonical": false,
+      "values": {
+        "P1": 58.0,
+        "P2": 63.0
+      }
+    },
+    {
+      "label_original": "Preferred stock; $0.001 par value; 100 shares authorized; no shares issued and outstanding",
+      "label_standard": "preferred_stock",
+      "is_canonical": false,
+      "values": {
+        "P1": 0.0,
+        "P2": 0.0
+      }
+    },
+    {
+      "label_original": "Common stock; $0.001 par value; 6,000 shares authorized; 3,751 and 3,216 shares issued and outstanding as of December 31, 2025 and 2024, respectively",
+      "label_standard": "share_capital",
+      "is_canonical": true,
+      "values": {
+        "P1": 3.0,
+        "P2": 3.0
+      }
+    },
+    {
+      "label_original": "Additional paid-in capital",
+      "label_standard": "capital_reserve",
+      "is_canonical": true,
+      "values": {
+        "P1": 42770.0,
+        "P2": 38371.0
+      }
+    },
+    {
+      "label_original": "Accumulated other comprehensive income (loss)",
+      "label_standard": "accumulated_other_comprehensive_income",
+      "is_canonical": false,
+      "values": {
+        "P1": 361.0,
+        "P2": -670.0
+      }
+    },
+    {
+      "label_original": "Retained earnings",
+      "label_standard": "retained_earnings",
+      "is_canonical": true,
+      "values": {
+        "P1": 39003.0,
+        "P2": 35209.0
+      }
+    },
+    {
+      "label_original": "Total stockholders’ equity",
+      "label_standard": "total_equity_attributable_to_parent",
+      "is_canonical": true,
+      "values": {
+        "P1": 82137.0,
+        "P2": 72913.0
+      }
+    },
+    {
+      "label_original": "Noncontrolling interests in subsidiaries",
+      "label_standard": "noncontrolling_interest",
+      "is_canonical": true,
+      "values": {
+        "P1": 670.0,
+        "P2": 704.0
+      }
+    },
+    {
+      "label_original": "Total liabilities and equity",
+      "label_standard": "total_liabilities_and_equity",
+      "is_canonical": true,
+      "values": {
+        "P1": 137806.0,
+        "P2": 122070.0
+      }
     }
-  },
-  {
-    "label_original": "Accounts receivable, net",
-    "label_standard": "accounts_receivable_net",
-    "values": {
-      "2025": 4576,
-      "2024": 4418
-    }
-  },
-  {
-    "label_original": "Inventory",
-    "label_standard": "inventory",
-    "values": {
-      "2025": 12392,
-      "2024": 12017
-    }
-  },
-  {
-    "label_original": "Prepaid expenses and other current assets",
-    "label_standard": "prepaid_expenses_and_other_current_assets",
-    "values": {
-      "2025": 7615,
-      "2024": 5362
-    }
-  },
-  {
-    "label_original": "Total current assets",
-    "label_standard": "total_current_assets",
-    "values": {
-      "2025": 68642,
-      "2024": 58360
-    }
-  },
-  {
-    "label_original": "Operating lease vehicles, net",
-    "label_standard": "operating_lease_vehicles_net",
-    "values": {
-      "2025": 4912,
-      "2024": 5581
-    }
-  },
-  {
-    "label_original": "Energy generation and storage systems, net",
-    "label_standard": "energy_generation_and_storage_systems_net",
-    "values": {
-      "2025": 4604,
-      "2024": 4924
-    }
-  },
-  {
-    "label_original": "Property, plant and equipment, net",
-    "label_standard": "property_plant_and_equipment_net",
-    "values": {
-      "2025": 40643,
-      "2024": 35836
-    }
-  },
-  {
-    "label_original": "Operating lease right-of-use assets",
-    "label_standard": "operating_lease_right_of_use_assets",
-    "values": {
-      "2025": 6027,
-      "2024": 5160
-    }
-  },
-  {
-    "label_original": "Digital assets",
-    "label_standard": "digital_assets",
-    "values": {
-      "2025": 1008,
-      "2024": 1076
-    }
-  },
-  {
-    "label_original": "Deferred tax assets",
-    "label_standard": "deferred_tax_assets",
-    "values": {
-      "2025": 6925,
-      "2024": 6524
-    }
-  },
-  {
-    "label_original": "Other non-current assets",
-    "label_standard": "other_non_current_assets",
-    "values": {
-      "2025": 5045,
-      "2024": 4609
-    }
-  },
-  {
-    "label_original": "Total assets",
-    "label_standard": "total_assets",
-    "values": {
-      "2025": 137806,
-      "2024": 122070
-    }
-  },
-  {
-    "label_original": "Accounts payable",
-    "label_standard": "accounts_payable",
-    "values": {
-      "2025": 13371,
-      "2024": 12474
-    }
-  },
-  {
-    "label_original": "Accrued liabilities and other",
-    "label_standard": "accrued_liabilities_and_other",
-    "values": {
-      "2025": 13279,
-      "2024": 10723
-    }
-  },
-  {
-    "label_original": "Deferred revenue",
-    "label_standard": "deferred_revenue",
-    "values": {
-      "2025": 3424,
-      "2024": 3168
-    }
-  },
-  {
-    "label_original": "Current portion of debt and finance leases",
-    "label_standard": "current_portion_of_debt_and_finance_leases",
-    "values": {
-      "2025": 1640,
-      "2024": 2456
-    }
-  },
-  {
-    "label_original": "Total current liabilities",
-    "label_standard": "total_current_liabilities",
-    "values": {
-      "2025": 31714,
-      "2024": 28821
-    }
-  },
-  {
-    "label_original": "Debt and finance leases, net of current portion",
-    "label_standard": "debt_and_finance_leases_net_of_current_portion",
-    "values": {
-      "2025": 6736,
-      "2024": 5757
-    }
-  },
-  {
-    "label_original": "Deferred revenue, net of current portion",
-    "label_standard": "deferred_revenue_net_of_current_portion",
-    "values": {
-      "2025": 3631,
-      "2024": 3317
-    }
-  },
-  {
-    "label_original": "Other long-term liabilities",
-    "label_standard": "other_long_term_liabilities",
-    "values": {
-      "2025": 12860,
-      "2024": 10495
-    }
-  },
-  {
-    "label_original": "Total liabilities",
-    "label_standard": "total_liabilities",
-    "values": {
-      "2025": 54941,
-      "2024": 48390
-    }
-  },
-  {
-    "label_original": "Redeemable noncontrolling interests in subsidiaries",
-    "label_standard": "redeemable_noncontrolling_interests_in_subsidiaries",
-    "values": {
-      "2025": 58,
-      "2024": 63
-    }
-  },
-  {
-    "label_original": "Preferred stock; $0.001 par value; 100 shares authorized; no shares issued and outstanding",
-    "label_standard": "preferred_stock",
-    "values": {
-      "2025": 0,
-      "2024": 0
-    }
-  },
-  {
-    "label_original": "Common stock; $0.001 par value; 6,000 shares authorized; 3,751 and 3,216 shares issued and outstanding as of December 31, 2025 and 2024, respectively",
-    "label_standard": "common_stock",
-    "values": {
-      "2025": 3,
-      "2024": 3
-    }
-  },
-  {
-    "label_original": "Additional paid-in capital",
-    "label_standard": "additional_paid_in_capital",
-    "values": {
-      "2025": 42770,
-      "2024": 38371
-    }
-  },
-  {
-    "label_original": "Accumulated other comprehensive income (loss)",
-    "label_standard": "accumulated_other_comprehensive_income_loss",
-    "values": {
-      "2025": 361,
-      "2024": -670
-    }
-  },
-  {
-    "label_original": "Retained earnings",
-    "label_standard": "retained_earnings",
-    "values": {
-      "2025": 39003,
-      "2024": 35209
-    }
-  },
-  {
-    "label_original": "Total stockholders’ equity",
-    "label_standard": "total_stockholders_equity",
-    "values": {
-      "2025": 82137,
-      "2024": 72913
-    }
-  },
-  {
-    "label_original": "Noncontrolling interests in subsidiaries",
-    "label_standard": "noncontrolling_interests_in_subsidiaries",
-    "values": {
-      "2025": 670,
-      "2024": 704
-    }
-  },
-  {
-    "label_original": "Total liabilities and equity",
-    "label_standard": "total_liabilities_and_equity",
-    "values": {
-      "2025": 137806,
-      "2024": 122070
-    }
-  }
-]
+  ]
+}

@@ -1,0 +1,171 @@
+# Canonical field vocabulary for financial statement line items.
+#
+# Goal: give the LLM a *closed* set of standardized field names to map onto,
+# instead of letting it invent snake_case names freely. Free generation looks
+# fine for one company but produces inconsistent names across companies/
+# standards (e.g. "net_income" vs "net_profit" vs "profit_for_the_year" for
+# the same concept), which breaks cross-company comparison at scale.
+#
+# Covers terminology across US GAAP, HKFRS/IFRS, China ASBE ("CAS", simplified
+# and traditional Chinese), and Singapore SFRS(I) (aligned with IFRS, English
+# terms same as IFRS). Anything that doesn't fit should be left unmapped
+# (is_canonical: false) rather than forced onto the wrong field — nothing
+# should be silently lost.
+
+income_statement:
+  revenue:
+    description: "Total revenue from operations. Also: Turnover (HK/UK style), 营业收入/营业总收入 (CAS)."
+  cost_of_revenue:
+    description: "Cost of revenue/sales. Also: Cost of sales, 营业成本."
+  gross_profit:
+    description: "Revenue minus cost of revenue."
+  rd_expense:
+    description: "Research and development expense. 研发费用."
+  selling_expense:
+    description: "Selling/distribution expense, when broken out separately from G&A. 销售费用."
+  admin_expense:
+    description: "General and administrative expense. 管理费用."
+  sga_expense:
+    description: "Combined selling, general & administrative expense (US GAAP style, when not split into selling_expense/admin_expense)."
+  other_operating_income:
+    description: "Other operating income / other income. 其他收益, Add: Other income."
+  other_operating_expense:
+    description: "Other operating expenses not captured above."
+  operating_income:
+    description: "Income/profit from operations, before interest and tax. 营业利润, Operating profit."
+  interest_income:
+    description: "Interest income."
+  interest_expense:
+    description: "Interest expense."
+  investment_income:
+    description: "Investment income / share of profit from associates and joint ventures. 投资收益."
+  other_income_expense_net:
+    description: "Other non-operating income/expense, net. 营业外收支净额."
+  income_before_tax:
+    description: "Profit/income before income tax. 利润总额, Total profit."
+  income_tax_expense:
+    description: "Income tax expense. 所得税费用."
+  net_income:
+    description: "Net profit/income for the period, before splitting between parent and non-controlling interests. 净利润, Net profit, Profit for the year."
+  net_income_attributable_to_parent:
+    description: "Net income attributable to owners/shareholders of the parent company. 归属于母公司所有者的净利润."
+  net_income_attributable_to_nci:
+    description: "Net income attributable to non-controlling (minority) interests. 少数股东损益."
+  other_comprehensive_income:
+    description: "Other comprehensive income, net of tax (IFRS/HKFRS statement of comprehensive income)."
+  total_comprehensive_income:
+    description: "Total comprehensive income for the period."
+  eps_basic:
+    description: "Basic earnings per share. 基本每股收益."
+  eps_diluted:
+    description: "Diluted earnings per share. 稀释每股收益."
+  weighted_avg_shares_basic:
+    description: "Weighted average shares outstanding, basic."
+  weighted_avg_shares_diluted:
+    description: "Weighted average shares outstanding, diluted."
+
+balance_sheet:
+  cash_and_equivalents:
+    description: "Cash and cash equivalents. 货币资金, Cash and bank balances."
+  short_term_investments:
+    description: "Short-term/trading financial investments. 交易性金融资产."
+  accounts_receivable:
+    description: "Trade/accounts receivable. 应收账款, Trade receivables."
+  notes_receivable:
+    description: "Notes receivable. 应收票据."
+  inventories:
+    description: "Inventories. 存货."
+  prepaid_expenses:
+    description: "Prepayments / prepaid expenses. 预付款项."
+  other_current_assets:
+    description: "Other current assets not captured above."
+  total_current_assets:
+    description: "Total current assets. 流动资产合计."
+  ppe_net:
+    description: "Property, plant and equipment, net. 固定资产."
+  intangible_assets:
+    description: "Intangible assets (excluding goodwill). 无形资产."
+  goodwill:
+    description: "Goodwill. 商誉."
+  long_term_investments:
+    description: "Long-term equity/financial investments, including investments in associates/joint ventures. 长期股权投资."
+  deferred_tax_assets:
+    description: "Deferred tax assets. 递延所得税资产."
+  other_non_current_assets:
+    description: "Other non-current assets not captured above."
+  total_non_current_assets:
+    description: "Total non-current assets. 非流动资产合计."
+  total_assets:
+    description: "Total assets. 资产总计."
+  short_term_borrowings:
+    description: "Short-term borrowings/loans. 短期借款."
+  accounts_payable:
+    description: "Trade/accounts payable. 应付账款, Trade payables."
+  notes_payable:
+    description: "Notes payable. 应付票据."
+  contract_liabilities:
+    description: "Contract liabilities / advances from customers. 合同负债."
+  accrued_liabilities:
+    description: "Accrued liabilities and expenses."
+  current_portion_long_term_debt:
+    description: "Current portion of long-term debt due within one year."
+  other_current_liabilities:
+    description: "Other current liabilities not captured above."
+  total_current_liabilities:
+    description: "Total current liabilities. 流动负债合计."
+  long_term_borrowings:
+    description: "Long-term borrowings/loans. 长期借款."
+  deferred_tax_liabilities:
+    description: "Deferred tax liabilities. 递延所得税负债."
+  other_non_current_liabilities:
+    description: "Other non-current liabilities not captured above."
+  total_non_current_liabilities:
+    description: "Total non-current liabilities. 非流动负债合计."
+  total_liabilities:
+    description: "Total liabilities. 负债合计."
+  share_capital:
+    description: "Share capital / common stock par value. 股本."
+  capital_reserve:
+    description: "Capital reserve / additional paid-in capital. 资本公积."
+  retained_earnings:
+    description: "Retained earnings / accumulated profits. 未分配利润."
+  treasury_shares:
+    description: "Treasury shares (contra-equity). 库存股."
+  other_equity_instruments:
+    description: "Other equity instruments, e.g. perpetual bonds classified as equity. 其他权益工具（永续债）."
+  noncontrolling_interest:
+    description: "Non-controlling (minority) interests. 少数股东权益."
+  total_equity_attributable_to_parent:
+    description: "Total equity attributable to owners of the parent."
+  total_equity:
+    description: "Total equity including non-controlling interests. 所有者权益合计."
+  total_liabilities_and_equity:
+    description: "Total liabilities and equity (should equal total_assets)."
+
+cash_flow_statement:
+  cfo:
+    description: "Net cash flow from operating activities. 经营活动产生的现金流量净额."
+  capex:
+    description: "Purchase of property, plant, equipment and intangible assets (capital expenditure)."
+  cfi:
+    description: "Net cash flow from investing activities. 投资活动产生的现金流量净额."
+  proceeds_from_borrowings:
+    description: "Proceeds from borrowings/loans raised."
+  repayment_of_borrowings:
+    description: "Repayment of borrowings/loans."
+  dividends_paid:
+    description: "Dividends paid."
+  share_repurchase:
+    description: "Payments for share/stock repurchases."
+  cff:
+    description: "Net cash flow from financing activities. 筹资活动产生的现金流量净额."
+  effect_of_exchange_rate_changes:
+    description: "Effect of foreign exchange rate changes on cash."
+  net_change_in_cash:
+    description: "Net increase/decrease in cash and cash equivalents for the period."
+  cash_beginning_of_period:
+    description: "Cash and cash equivalents at beginning of period."
+  cash_end_of_period:
+    description: "Cash and cash equivalents at end of period."
+  depreciation_and_amortization:
+    description: "Depreciation and amortization (as a reconciling item in CFO)."
