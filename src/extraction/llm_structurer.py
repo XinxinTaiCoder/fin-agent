@@ -16,6 +16,7 @@ PROVIDER_ENV = {
     "glm": ("GLM_API_KEY", "GLM_BASE_URL", "GLM_MODEL"),
     "qwen": ("QWEN_API_KEY", "QWEN_BASE_URL", "QWEN_MODEL"),
     "deepseek": ("DEEPSEEK_API_KEY", "DEEPSEEK_BASE_URL", "DEEPSEEK_MODEL"),
+    "gemini": ("GEMINI_API_KEY", "GEMINI_BASE_URL", "GEMINI_MODEL"),
 }
 
 PROMPT_TEMPLATE = """You are extracting line items from a financial statement, for a \

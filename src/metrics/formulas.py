@@ -19,7 +19,12 @@ def compute_ratios(facts: dict[str, float]) -> dict[str, Optional[float]]:
     # conventional basis for margins/ROE/EPS) over the fully consolidated
     # figure that also includes non-controlling interests' share.
     revenue = facts.get("revenue")
+    cost_of_revenue = facts.get("cost_of_revenue")
     gross_profit = facts.get("gross_profit")
+    if gross_profit is None and revenue is not None and cost_of_revenue is not None:
+        # Some presentations (e.g. CAS multi-step format) don't report an
+        # explicit gross profit subtotal line at all.
+        gross_profit = revenue - cost_of_revenue
     operating_income = facts.get("operating_income")
     net_income = facts.get("net_income_attributable_to_parent") or facts.get("net_income")
     rd_expense = facts.get("rd_expense")

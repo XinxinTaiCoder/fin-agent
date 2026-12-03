@@ -1,338 +1,406 @@
-[
-  {
-    "label_original": "Cash received from sales of goods and provision of services 銷售商品、提供勞務收到的現金",
-    "label_standard": "cash_received_from_sales_of_goods_and_provision_of_services",
-    "values": {
-      "2025": 821214650,
-      "2024": 774347395
+{
+  "company_id": "byd",
+  "statement": "cash_flow_statement",
+  "periods": [
+    {
+      "key": "P1",
+      "label_in_source": "2025 二零二五年",
+      "period_end_date": "2025-12-31",
+      "fiscal_year": 2025,
+      "period_type": "annual",
+      "period_basis": "ytd",
+      "period_months": 12,
+      "is_comparative": false
+    },
+    {
+      "key": "P2",
+      "label_in_source": "2024 二零二四年",
+      "period_end_date": "2024-12-31",
+      "fiscal_year": 2024,
+      "period_type": "annual",
+      "period_basis": "ytd",
+      "period_months": 12,
+      "is_comparative": true
     }
-  },
-  {
-    "label_original": "Tax rebates received 收到的稅費返還",
-    "label_standard": "tax_rebates_received",
-    "values": {
-      "2025": 17048237,
-      "2024": 12073925
+  ],
+  "line_items": [
+    {
+      "label_original": "銷售商品、提供勞務收到的現金",
+      "label_standard": "cash_received_from_sales_of_goods_and_services",
+      "is_canonical": false,
+      "values": {
+        "P1": 821214650.0,
+        "P2": 774347395.0
+      }
+    },
+    {
+      "label_original": "收到的稅費返還",
+      "label_standard": "tax_rebates_received",
+      "is_canonical": false,
+      "values": {
+        "P1": 17048237.0,
+        "P2": 12073925.0
+      }
+    },
+    {
+      "label_original": "收到其他與經營活動有關的現金",
+      "label_standard": "cash_received_from_other_operating_activities",
+      "is_canonical": false,
+      "values": {
+        "P1": 23477220.0,
+        "P2": 28396310.0
+      }
+    },
+    {
+      "label_original": "經營活動現金流入小計",
+      "label_standard": "operating_cash_inflows_subtotal",
+      "is_canonical": false,
+      "values": {
+        "P1": 861740107.0,
+        "P2": 814817630.0
+      }
+    },
+    {
+      "label_original": "購買商品、接受勞務支付的現金",
+      "label_standard": "cash_paid_for_goods_and_services",
+      "is_canonical": false,
+      "values": {
+        "P1": 579332669.0,
+        "P2": 489866241.0
+      }
+    },
+    {
+      "label_original": "支付給職工以及為職工支付的現金",
+      "label_standard": "cash_paid_to_and_on_behalf_of_employees",
+      "is_canonical": false,
+      "values": {
+        "P1": 130434959.0,
+        "P2": 117067584.0
+      }
+    },
+    {
+      "label_original": "支付的各項稅費",
+      "label_standard": "cash_paid_for_taxes",
+      "is_canonical": false,
+      "values": {
+        "P1": 53801954.0,
+        "P2": 52697132.0
+      }
+    },
+    {
+      "label_original": "支付其他與經營活動有關的現金",
+      "label_standard": "cash_paid_for_other_operating_activities",
+      "is_canonical": false,
+      "values": {
+        "P1": 39034981.0,
+        "P2": 21732800.0
+      }
+    },
+    {
+      "label_original": "經營活動現金流出小計",
+      "label_standard": "operating_cash_outflows_subtotal",
+      "is_canonical": false,
+      "values": {
+        "P1": 802604563.0,
+        "P2": 681363757.0
+      }
+    },
+    {
+      "label_original": "經營活動產生的現金流量淨額",
+      "label_standard": "cfo",
+      "is_canonical": true,
+      "values": {
+        "P1": 59135544.0,
+        "P2": 133453873.0
+      }
+    },
+    {
+      "label_original": "收回投資收到的現金",
+      "label_standard": "cash_received_from_disposal_of_investments",
+      "is_canonical": false,
+      "values": {
+        "P1": 1727438.0,
+        "P2": 128755.0
+      }
+    },
+    {
+      "label_original": "處置合營或聯營公司所收到的現金",
+      "label_standard": "cash_received_from_disposal_of_associates_or_joint_ventures",
+      "is_canonical": false,
+      "values": {
+        "P1": 134183.0,
+        "P2": 13898.0
+      }
+    },
+    {
+      "label_original": "取得投資收益收到的現金",
+      "label_standard": "cash_received_from_investment_income",
+      "is_canonical": false,
+      "values": {
+        "P1": 360609.0,
+        "P2": 469217.0
+      }
+    },
+    {
+      "label_original": "處置子公司及其他營業單位收到的現金淨額",
+      "label_standard": "cash_received_from_disposal_of_subsidiaries",
+      "is_canonical": false,
+      "values": {
+        "P1": 66961.0,
+        "P2": 7776.0
+      }
+    },
+    {
+      "label_original": "處置固定資產、無形資產和其他長期資產收回的現金淨額",
+      "label_standard": "cash_received_from_disposal_of_long_term_assets",
+      "is_canonical": false,
+      "values": {
+        "P1": 2097658.0,
+        "P2": 1068016.0
+      }
+    },
+    {
+      "label_original": "收到其他與投資活動有關的現金",
+      "label_standard": "cash_received_from_other_investing_activities",
+      "is_canonical": false,
+      "values": {
+        "P1": 21204926.0,
+        "P2": 13712511.0
+      }
+    },
+    {
+      "label_original": "投資活動現金流入小計",
+      "label_standard": "investing_cash_inflows_subtotal",
+      "is_canonical": false,
+      "values": {
+        "P1": 25591775.0,
+        "P2": 15400173.0
+      }
+    },
+    {
+      "label_original": "購建固定資產、無形資產和其他長期資產支付的現金",
+      "label_standard": "capex",
+      "is_canonical": true,
+      "values": {
+        "P1": 156807853.0,
+        "P2": 97359768.0
+      }
+    },
+    {
+      "label_original": "收購子公司及其他營業單位支付的現金淨額",
+      "label_standard": "cash_paid_for_acquisition_of_subsidiaries",
+      "is_canonical": false,
+      "values": {
+        "P1": 183492.0,
+        "P2": 125437.0
+      }
+    },
+    {
+      "label_original": "投資支付的現金",
+      "label_standard": "cash_paid_for_investments",
+      "is_canonical": false,
+      "values": {
+        "P1": 2814568.0,
+        "P2": 3666259.0
+      }
+    },
+    {
+      "label_original": "支付其他與投資活動有關的現金",
+      "label_standard": "cash_paid_for_other_investing_activities",
+      "is_canonical": false,
+      "values": {
+        "P1": 63248971.0,
+        "P2": 43330991.0
+      }
+    },
+    {
+      "label_original": "投資活動現金流出小計",
+      "label_standard": "investing_cash_outflows_subtotal",
+      "is_canonical": false,
+      "values": {
+        "P1": 223054884.0,
+        "P2": 144482455.0
+      }
+    },
+    {
+      "label_original": "投資活動使用的現金流量淨額",
+      "label_standard": "cfi",
+      "is_canonical": true,
+      "values": {
+        "P1": -197463109.0,
+        "P2": -129082282.0
+      }
+    },
+    {
+      "label_original": "吸收投資收到的現金",
+      "label_standard": "cash_received_from_capital_injection",
+      "is_canonical": false,
+      "values": {
+        "P1": 40222013.0,
+        "P2": 98000.0
+      }
+    },
+    {
+      "label_original": "其中：子公司吸收少數股東投資收到的現金",
+      "label_standard": "cash_received_from_minority_shareholders",
+      "is_canonical": false,
+      "values": {
+        "P1": 147245.0,
+        "P2": 98000.0
+      }
+    },
+    {
+      "label_original": "取得借款收到的現金",
+      "label_standard": "proceeds_from_borrowings",
+      "is_canonical": true,
+      "values": {
+        "P1": 134006370.0,
+        "P2": 37663666.0
+      }
+    },
+    {
+      "label_original": "發行債券收到的現金",
+      "label_standard": "cash_received_from_bonds_issuance",
+      "is_canonical": false,
+      "values": {
+        "P1": 19997500.0,
+        "P2": 2960000.0
+      }
+    },
+    {
+      "label_original": "其他權益工具持有者投入的現金",
+      "label_standard": "cash_received_from_other_equity_instrument_holders",
+      "is_canonical": false,
+      "values": {
+        "P1": 32039999.0,
+        "P2": 14894442.0
+      }
+    },
+    {
+      "label_original": "收到的其他與籌資活動有關的現金",
+      "label_standard": "cash_received_from_other_financing_activities",
+      "is_canonical": false,
+      "values": {
+        "P1": 0.0,
+        "P2": 105558.0
+      }
+    },
+    {
+      "label_original": "籌資活動現金流入小計",
+      "label_standard": "financing_cash_inflows_subtotal",
+      "is_canonical": false,
+      "values": {
+        "P1": 226265882.0,
+        "P2": 55721666.0
+      }
+    },
+    {
+      "label_original": "償還債務支付的現金",
+      "label_standard": "repayment_of_borrowings",
+      "is_canonical": true,
+      "values": {
+        "P1": 69220472.0,
+        "P2": 50103695.0
+      }
+    },
+    {
+      "label_original": "分配股利、利潤或償付利息支付的現金",
+      "label_standard": "dividends_paid",
+      "is_canonical": true,
+      "values": {
+        "P1": 14125279.0,
+        "P2": 10051081.0
+      }
+    },
+    {
+      "label_original": "其中：子公司支付給少數股東的股利、利潤",
+      "label_standard": "dividends_paid_to_minority_shareholders",
+      "is_canonical": false,
+      "values": {
+        "P1": 438210.0,
+        "P2": 415066.0
+      }
+    },
+    {
+      "label_original": "支付給其他權益所有者利息",
+      "label_standard": "interests_paid_to_other_equity_owners",
+      "is_canonical": false,
+      "values": {
+        "P1": 546796.0,
+        "P2": 0.0
+      }
+    },
+    {
+      "label_original": "其他權益工具持有者贖回支付的現金",
+      "label_standard": "share_repurchase",
+      "is_canonical": true,
+      "values": {
+        "P1": 28000000.0,
+        "P2": 0.0
+      }
+    },
+    {
+      "label_original": "支付其他與籌資活動有關的現金",
+      "label_standard": "cash_paid_for_other_financing_activities",
+      "is_canonical": false,
+      "values": {
+        "P1": 10306261.0,
+        "P2": 5834437.0
+      }
+    },
+    {
+      "label_original": "籌資活動現金流出小計",
+      "label_standard": "financing_cash_outflows_subtotal",
+      "is_canonical": false,
+      "values": {
+        "P1": 121652012.0,
+        "P2": 65989213.0
+      }
+    },
+    {
+      "label_original": "籌資活動產生╱（使用）的現金流量淨額",
+      "label_standard": "cff",
+      "is_canonical": true,
+      "values": {
+        "P1": 104613870.0,
+        "P2": -10267547.0
+      }
+    },
+    {
+      "label_original": "匯率變動對現金及現金等價物的影響",
+      "label_standard": "effect_of_exchange_rate_changes",
+      "is_canonical": true,
+      "values": {
+        "P1": -147650.0,
+        "P2": -359247.0
+      }
+    },
+    {
+      "label_original": "現金及現金等價物淨減少額",
+      "label_standard": "net_change_in_cash",
+      "is_canonical": true,
+      "values": {
+        "P1": -33861345.0,
+        "P2": -6255203.0
+      }
+    },
+    {
+      "label_original": "加：年初現金及現金等價物餘額",
+      "label_standard": "cash_beginning_of_period",
+      "is_canonical": true,
+      "values": {
+        "P1": 102256542.0,
+        "P2": 108511745.0
+      }
+    },
+    {
+      "label_original": "年末現金及現金等價物餘額",
+      "label_standard": "cash_end_of_period",
+      "is_canonical": true,
+      "values": {
+        "P1": 68395197.0,
+        "P2": 102256542.0
+      }
     }
-  },
-  {
-    "label_original": "Cash received from other activities relating to operations 收到其他與經營活動有關的現金",
-    "label_standard": "cash_received_from_other_activities_relating_to_operations",
-    "values": {
-      "2025": 23477220,
-      "2024": 28396310
-    }
-  },
-  {
-    "label_original": "Sub-total of cash inflows from operating activities 經營活動現金流入小計",
-    "label_standard": "sub_total_of_cash_inflows_from_operating_activities",
-    "values": {
-      "2025": 861740107,
-      "2024": 814817630
-    }
-  },
-  {
-    "label_original": "Cash paid for goods and services 購買商品、接受勞務支付的現金",
-    "label_standard": "cash_paid_for_goods_and_services",
-    "values": {
-      "2025": 579332669,
-      "2024": 489866241
-    }
-  },
-  {
-    "label_original": "Cash paid to and on behalf of employees 支付給職工以及為職工支付的現金",
-    "label_standard": "cash_paid_to_and_on_behalf_of_employees",
-    "values": {
-      "2025": 130434959,
-      "2024": 117067584
-    }
-  },
-  {
-    "label_original": "Cash paid for various types of taxes 支付的各項稅費",
-    "label_standard": "cash_paid_for_various_types_of_taxes",
-    "values": {
-      "2025": 53801954,
-      "2024": 52697132
-    }
-  },
-  {
-    "label_original": "Cash paid for other activities relating to operations 支付其他與經營活動有關的現金",
-    "label_standard": "cash_paid_for_other_activities_relating_to_operations",
-    "values": {
-      "2025": 39034981,
-      "2024": 21732800
-    }
-  },
-  {
-    "label_original": "Sub-total of cash outflows from operating activities 經營活動現金流出小計",
-    "label_standard": "sub_total_of_cash_outflows_from_operating_activities",
-    "values": {
-      "2025": 802604563,
-      "2024": 681363757
-    }
-  },
-  {
-    "label_original": "Net cash flow from operating activities 經營活動產生的現金流量淨額",
-    "label_standard": "net_cash_flow_from_operating_activities",
-    "values": {
-      "2025": 59135544,
-      "2024": 133453873
-    }
-  },
-  {
-    "label_original": "Cash received from disposal of investments 收回投資收到的現金",
-    "label_standard": "cash_received_from_disposal_of_investments",
-    "values": {
-      "2025": 1727438,
-      "2024": 128755
-    }
-  },
-  {
-    "label_original": "Cash received from disposals of associates 處置合營或聯營公司所收到的現金",
-    "label_standard": "cash_received_from_disposals_of_associates",
-    "values": {
-      "2025": 134183,
-      "2024": 13898
-    }
-  },
-  {
-    "label_original": "Cash received from gains in investment 取得投資收益收到的現金",
-    "label_standard": "cash_received_from_gains_in_investment",
-    "values": {
-      "2025": 360609,
-      "2024": 469217
-    }
-  },
-  {
-    "label_original": "Net cash received from disposals of subsidiaries and other operating entities 處置子公司及其他營業單位收到的現金淨額",
-    "label_standard": "net_cash_received_from_disposals_of_subsidiaries_and_other_operating_entities",
-    "values": {
-      "2025": 66961,
-      "2024": 7776
-    }
-  },
-  {
-    "label_original": "Net cash received from disposals of fixed assets, intangible assets and other long-term assets 處置固定資產、無形資產和其他長期資產收回的現金淨額",
-    "label_standard": "net_cash_received_from_disposals_of_fixed_assets_intangible_assets_and_other_long_term_assets",
-    "values": {
-      "2025": 2097658,
-      "2024": 1068016
-    }
-  },
-  {
-    "label_original": "Cash received from other activities relating to investments 收到其他與投資活動有關的現金",
-    "label_standard": "cash_received_from_other_activities_relating_to_investments",
-    "values": {
-      "2025": 21204926,
-      "2024": 13712511
-    }
-  },
-  {
-    "label_original": "Sub-total of cash inflows from investing activities 投資活動現金流入小計",
-    "label_standard": "sub_total_of_cash_inflows_from_investing_activities",
-    "values": {
-      "2025": 25591775,
-      "2024": 15400173
-    }
-  },
-  {
-    "label_original": "Cash paid for purchase and construction of fixed assets, intangible assets and other long-term assets 購建固定資產、無形資產和其他長期資產支付的現金",
-    "label_standard": "cash_paid_for_purchase_and_construction_of_fixed_assets_intangible_assets_and_other_long_term_assets",
-    "values": {
-      "2025": 156807853,
-      "2024": 97359768
-    }
-  },
-  {
-    "label_original": "Cash paid for acquisition of subsidiaries and other operating entities, net 收購子公司及其他營業單位支付的現金淨額",
-    "label_standard": "cash_paid_for_acquisition_of_subsidiaries_and_other_operating_entities_net",
-    "values": {
-      "2025": 183492,
-      "2024": 125437
-    }
-  },
-  {
-    "label_original": "Cash paid for investments 投資支付的現金",
-    "label_standard": "cash_paid_for_investments",
-    "values": {
-      "2025": 2814568,
-      "2024": 3666259
-    }
-  },
-  {
-    "label_original": "Cash paid for other activities relating to investments 支付其他與投資活動有關的現金",
-    "label_standard": "cash_paid_for_other_activities_relating_to_investments",
-    "values": {
-      "2025": 63248971,
-      "2024": 43330991
-    }
-  },
-  {
-    "label_original": "Sub-total of cash outflows from investing activities 投資活動現金流出小計",
-    "label_standard": "sub_total_of_cash_outflows_from_investing_activities",
-    "values": {
-      "2025": 223054884,
-      "2024": 144482455
-    }
-  },
-  {
-    "label_original": "Net cash flows used in investing activities 投資活動使用的現金流量淨額",
-    "label_standard": "net_cash_flows_used_in_investing_activities",
-    "values": {
-      "2025": -197463109,
-      "2024": -129082282
-    }
-  },
-  {
-    "label_original": "Cash received from capital injection 吸收投資收到的現金",
-    "label_standard": "cash_received_from_capital_injection",
-    "values": {
-      "2025": 40222013,
-      "2024": 98000
-    }
-  },
-  {
-    "label_original": "Including: Cash received by subsidiaries from capital contributions of minority shareholders 其中：子公司吸收少數股東投資收到的現金",
-    "label_standard": "including_cash_received_by_subsidiaries_from_capital_contributions_of_minority_shareholders",
-    "values": {
-      "2025": 147245,
-      "2024": 98000
-    }
-  },
-  {
-    "label_original": "Cash received from borrowings 取得借款收到的現金",
-    "label_standard": "cash_received_from_borrowings",
-    "values": {
-      "2025": 134006370,
-      "2024": 37663666
-    }
-  },
-  {
-    "label_original": "Cash received from bonds issuance 發行債券收到的現金",
-    "label_standard": "cash_received_from_bonds_issuance",
-    "values": {
-      "2025": 19997500,
-      "2024": 2960000
-    }
-  },
-  {
-    "label_original": "Cash contribution by other equity instrument holders 其他權益工具持有者投入的現金",
-    "label_standard": "cash_contribution_by_other_equity_instrument_holders",
-    "values": {
-      "2025": 32039999,
-      "2024": 14894442
-    }
-  },
-  {
-    "label_original": "Cash received relating to other financing activities 收到的其他與籌資活動有關的現金",
-    "label_standard": "cash_received_relating_to_other_financing_activities",
-    "values": {
-      "2025": 0,
-      "2024": 105558
-    }
-  },
-  {
-    "label_original": "Sub-total of cash inflows from financing activities 籌資活動現金流入小計",
-    "label_standard": "sub_total_of_cash_inflows_from_financing_activities",
-    "values": {
-      "2025": 226265882,
-      "2024": 55721666
-    }
-  },
-  {
-    "label_original": "Cash paid for repayment of debts 償還債務支付的現金",
-    "label_standard": "cash_paid_for_repayment_of_debts",
-    "values": {
-      "2025": 69220472,
-      "2024": 50103695
-    }
-  },
-  {
-    "label_original": "Cash payments for distribution of dividends, profits or interest expenses 分配股利、利潤或償付利息支付的現金",
-    "label_standard": "cash_payments_for_distribution_of_dividends_profits_or_interest_expenses",
-    "values": {
-      "2025": 14125279,
-      "2024": 10051081
-    }
-  },
-  {
-    "label_original": "Including: Dividends and profits paid to minority shareholders by subsidiaries 其中：子公司支付給少數股東的股利、利潤",
-    "label_standard": "including_dividends_and_profits_paid_to_minority_shareholders_by_subsidiaries",
-    "values": {
-      "2025": 438210,
-      "2024": 415066
-    }
-  },
-  {
-    "label_original": "Interests paid to other equity owners 支付給其他權益所有者利息",
-    "label_standard": "interests_paid_to_other_equity_owners",
-    "values": {
-      "2025": 546796,
-      "2024": 0
-    }
-  },
-  {
-    "label_original": "Cash paid for redemption of other equity instruments 其他權益工具持有者贖回支付的現金",
-    "label_standard": "cash_paid_for_redemption_of_other_equity_instruments",
-    "values": {
-      "2025": 28000000,
-      "2024": 0
-    }
-  },
-  {
-    "label_original": "Cash paid for other activities relating to financing 支付其他與籌資活動有關的現金",
-    "label_standard": "cash_paid_for_other_activities_relating_to_financing",
-    "values": {
-      "2025": 10306261,
-      "2024": 5834437
-    }
-  },
-  {
-    "label_original": "Sub-total of cash outflows from financing activities 籌資活動現金流出小計",
-    "label_standard": "sub_total_of_cash_outflows_from_financing_activities",
-    "values": {
-      "2025": 121652012,
-      "2024": 65989213
-    }
-  },
-  {
-    "label_original": "Net cash flows from/(used in) financing activities 籌資活動產生╱（使用）的現金流量淨額",
-    "label_standard": "net_cash_flows_from_used_in_financing_activities",
-    "values": {
-      "2025": 104613870,
-      "2024": -10267547
-    }
-  },
-  {
-    "label_original": "Effect of foreign exchange rate changes on cash and cash equivalents 匯率變動對現金及現金等價物的影響",
-    "label_standard": "effect_of_foreign_exchange_rate_changes_on_cash_and_cash_equivalents",
-    "values": {
-      "2025": -147650,
-      "2024": -359247
-    }
-  },
-  {
-    "label_original": "Net decrease in cash and cash equivalents 現金及現金等價物淨減少額",
-    "label_standard": "net_decrease_in_cash_and_cash_equivalents",
-    "values": {
-      "2025": -33861345,
-      "2024": -6255203
-    }
-  },
-  {
-    "label_original": "Add: opening balance of cash and cash equivalents 加：年初現金及現金等價物餘額",
-    "label_standard": "add_opening_balance_of_cash_and_cash_equivalents",
-    "values": {
-      "2025": 102256542,
-      "2024": 108511745
-    }
-  },
-  {
-    "label_original": "Closing balance of cash and cash equivalents 年末現金及現金等價物餘額",
-    "label_standard": "closing_balance_of_cash_and_cash_equivalents",
-    "values": {
-      "2025": 68395197,
-      "2024": 102256542
-    }
-  }
-]
+  ]
+}

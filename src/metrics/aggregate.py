@@ -3,6 +3,21 @@ from src.metrics.schema import StructuredStatement
 
 STATEMENTS = ("income_statement", "balance_sheet", "cash_flow_statement")
 
+# Cost/expense fields are economically always a magnitude, but source tables
+# present them inconsistently — some filers show the line item as a plain
+# positive number, others as "(1,234)" (which the extraction prompt is told
+# to read as negative) because the table lays expenses out as a subtraction.
+# Force these to a positive magnitude so downstream ratios (e.g. rd_intensity)
+# don't flip sign depending on how one company's table happened to format it.
+ALWAYS_POSITIVE_MAGNITUDE_FIELDS = {
+    "cost_of_revenue",
+    "rd_expense",
+    "sga_expense",
+    "selling_expense",
+    "admin_expense",
+    "other_operating_expense",
+}
+
 
 def load_statement(company_id: str, statement: str) -> StructuredStatement:
     path = PROJECT_ROOT / "data" / "interim" / company_id / f"{statement}_structured.json"
@@ -31,6 +46,8 @@ def load_company_facts_by_fiscal_year(company_id: str) -> dict[int, dict[str, fl
                 year = period_key_to_year.get(period_key)
                 if year is None:
                     continue
+                if item.label_standard in ALWAYS_POSITIVE_MAGNITUDE_FIELDS:
+                    value = abs(value)
                 facts.setdefault(year, {})[item.label_standard] = value
     return facts
 

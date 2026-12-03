@@ -51,8 +51,16 @@ def test_compute_ratios_missing_fields_return_none():
     assert ratios["free_cash_flow"] is None
 
 
+def test_compute_ratios_derives_gross_profit_when_absent():
+    # CAS-style multi-step income statements often have no explicit "gross
+    # profit" line — derive it from revenue - cost_of_revenue instead.
+    ratios = compute_ratios({"revenue": 100.0, "cost_of_revenue": 70.0})
+    assert ratios["gross_margin"] == 0.3
+
+
 if __name__ == "__main__":
     test_safe_div_handles_missing_and_zero()
     test_compute_ratios_basic()
     test_compute_ratios_missing_fields_return_none()
+    test_compute_ratios_derives_gross_profit_when_absent()
     print("all tests passed")

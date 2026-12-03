@@ -1,298 +1,361 @@
-[
-  {
-    "label_original": "Operating revenue",
-    "label_standard": "operating_revenue",
-    "values": {
-      "2025": 803964958,
-      "2024": 777102455
+{
+  "company_id": "byd",
+  "statement": "income_statement",
+  "periods": [
+    {
+      "key": "P1",
+      "label_in_source": "2025",
+      "period_end_date": "2025-12-31",
+      "fiscal_year": 2025,
+      "period_type": "annual",
+      "period_basis": "ytd",
+      "period_months": 12,
+      "is_comparative": false
+    },
+    {
+      "key": "P2",
+      "label_in_source": "2024",
+      "period_end_date": "2024-12-31",
+      "fiscal_year": 2024,
+      "period_type": "annual",
+      "period_basis": "ytd",
+      "period_months": 12,
+      "is_comparative": true
     }
-  },
-  {
-    "label_original": "Operating costs",
-    "label_standard": "operating_costs",
-    "values": {
-      "2025": 661305161,
-      "2024": 626046616
+  ],
+  "line_items": [
+    {
+      "label_original": "Operating revenue / 一、 營業收入",
+      "label_standard": "revenue",
+      "is_canonical": true,
+      "values": {
+        "P1": 803964958.0,
+        "P2": 777102455.0
+      }
+    },
+    {
+      "label_original": "Less: Operating costs / 減：營業成本",
+      "label_standard": "cost_of_revenue",
+      "is_canonical": true,
+      "values": {
+        "P1": 661305161.0,
+        "P2": 626046616.0
+      }
+    },
+    {
+      "label_original": "Tax and surcharge / 稅金及附加",
+      "label_standard": "tax_and_surcharge",
+      "is_canonical": false,
+      "values": {
+        "P1": 13580544.0,
+        "P2": 14752402.0
+      }
+    },
+    {
+      "label_original": "Selling expenses / 銷售費用",
+      "label_standard": "selling_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": 26184568.0,
+        "P2": 24085317.0
+      }
+    },
+    {
+      "label_original": "Administrative expenses / 管理費用",
+      "label_standard": "admin_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": 20199944.0,
+        "P2": 18644661.0
+      }
+    },
+    {
+      "label_original": "Research and development expenses / 研發費用",
+      "label_standard": "rd_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": 57978105.0,
+        "P2": 53194745.0
+      }
+    },
+    {
+      "label_original": "Finance expenses / 財務費用",
+      "label_standard": "finance_expenses",
+      "is_canonical": false,
+      "values": {
+        "P1": -649350.0,
+        "P2": 1216206.0
+      }
+    },
+    {
+      "label_original": "Including: Interest expenses / 其中：利息費用",
+      "label_standard": "interest_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": 2551657.0,
+        "P2": 2093781.0
+      }
+    },
+    {
+      "label_original": "Interest income / 利息收入",
+      "label_standard": "interest_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 2436953.0,
+        "P2": 2483756.0
+      }
+    },
+    {
+      "label_original": "Add: Other income / 加：其他收益",
+      "label_standard": "other_operating_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 13800300.0,
+        "P2": 14051650.0
+      }
+    },
+    {
+      "label_original": "Investment income / 投資收益",
+      "label_standard": "investment_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 2856608.0,
+        "P2": 2291475.0
+      }
+    },
+    {
+      "label_original": "Including: Investment income in associates and joint ventures / 其中：對 聯營企業和合營企業的投資收益",
+      "label_standard": "investment_income_associates_jv",
+      "is_canonical": false,
+      "values": {
+        "P1": 1007213.0,
+        "P2": 1468954.0
+      }
+    },
+    {
+      "label_original": "Loss on derecognition of financial assets measured at amortised cost / 以攤餘成本計量的金融資產終止 確認損失",
+      "label_standard": "loss_on_derecognition_financial_assets",
+      "is_canonical": false,
+      "values": {
+        "P1": -797013.0,
+        "P2": -7411.0
+      }
+    },
+    {
+      "label_original": "Gains from changes in fair value / 公允價值變動收益",
+      "label_standard": "gains_from_changes_in_fair_value",
+      "is_canonical": false,
+      "values": {
+        "P1": 364238.0,
+        "P2": 531933.0
+      }
+    },
+    {
+      "label_original": "Impairment losses on credit / 信用減值損失",
+      "label_standard": "impairment_losses_on_credit",
+      "is_canonical": false,
+      "values": {
+        "P1": -407137.0,
+        "P2": -1553315.0
+      }
+    },
+    {
+      "label_original": "Impairment losses on asset / 資產減值損失",
+      "label_standard": "impairment_losses_on_asset",
+      "is_canonical": false,
+      "values": {
+        "P1": -1823082.0,
+        "P2": -3871677.0
+      }
+    },
+    {
+      "label_original": "Gains on disposal of assets / 資產處置收益",
+      "label_standard": "gains_on_disposal_of_assets",
+      "is_canonical": false,
+      "values": {
+        "P1": 27796.0,
+        "P2": -126527.0
+      }
+    },
+    {
+      "label_original": "Operating profit / 二、 營業利潤",
+      "label_standard": "operating_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 40184709.0,
+        "P2": 50486047.0
+      }
+    },
+    {
+      "label_original": "Add: Non-operating income / 加：營業外收入",
+      "label_standard": "non_operating_income",
+      "is_canonical": false,
+      "values": {
+        "P1": 1132191.0,
+        "P2": 1251576.0
+      }
+    },
+    {
+      "label_original": "Less: Non-operating expenses / 減：營業外支出",
+      "label_standard": "non_operating_expenses",
+      "is_canonical": false,
+      "values": {
+        "P1": 1563851.0,
+        "P2": 2056946.0
+      }
+    },
+    {
+      "label_original": "Total profit / 三、 利潤總額",
+      "label_standard": "income_before_tax",
+      "is_canonical": true,
+      "values": {
+        "P1": 39753049.0,
+        "P2": 49680677.0
+      }
+    },
+    {
+      "label_original": "Less: Income tax expenses / 減：所得稅費用",
+      "label_standard": "income_tax_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": 5992291.0,
+        "P2": 8092737.0
+      }
+    },
+    {
+      "label_original": "Net profit / 四、 淨利潤",
+      "label_standard": "net_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 33760758.0,
+        "P2": 41587940.0
+      }
+    },
+    {
+      "label_original": "Net profit from continuing operations / 持續經營淨利潤",
+      "label_standard": "net_income_from_continuing_operations",
+      "is_canonical": false,
+      "values": {
+        "P1": 33760758.0,
+        "P2": 41587940.0
+      }
+    },
+    {
+      "label_original": "Net profit attributable to shareholders of the parent company / 歸屬於母公司所有者的淨利潤",
+      "label_standard": "net_income_attributable_to_parent",
+      "is_canonical": true,
+      "values": {
+        "P1": 32619022.0,
+        "P2": 40254346.0
+      }
+    },
+    {
+      "label_original": "Non-controlling interests / 少數股東損益",
+      "label_standard": "net_income_attributable_to_nci",
+      "is_canonical": true,
+      "values": {
+        "P1": 1141736.0,
+        "P2": 1333594.0
+      }
+    },
+    {
+      "label_original": "Basic earnings per share / 基本每股收益",
+      "label_standard": "eps_basic",
+      "is_canonical": true,
+      "values": {
+        "P1": 3.58,
+        "P2": 4.61
+      }
+    },
+    {
+      "label_original": "Diluted earnings per share / 稀釋每股收益",
+      "label_standard": "eps_diluted",
+      "is_canonical": true,
+      "values": {
+        "P1": 3.58,
+        "P2": 4.61
+      }
+    },
+    {
+      "label_original": "Other comprehensive income / 八、 其他綜合收益",
+      "label_standard": "other_comprehensive_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 1793151.0,
+        "P2": 843398.0
+      }
+    },
+    {
+      "label_original": "Changes in fair value of other equity instrument investments / 其他權益工具投資公允價值變動",
+      "label_standard": "oci_changes_fair_value_other_equity",
+      "is_canonical": false,
+      "values": {
+        "P1": 1628614.0,
+        "P2": 408375.0
+      }
+    },
+    {
+      "label_original": "Income tax impact / 所得稅影響 (equity instrument)",
+      "label_standard": "oci_tax_impact_other_equity",
+      "is_canonical": false,
+      "values": {
+        "P1": -361275.0,
+        "P2": -40823.0
+      }
+    },
+    {
+      "label_original": "Changes in fair value of receivables financing / 應收款項融資公允價值變動",
+      "label_standard": "oci_changes_fair_value_receivables_financing",
+      "is_canonical": false,
+      "values": {
+        "P1": 14609.0,
+        "P2": -12095.0
+      }
+    },
+    {
+      "label_original": "Exchange difference on foreign currency translation / 外幣報表折算差額",
+      "label_standard": "oci_foreign_currency_translation",
+      "is_canonical": false,
+      "values": {
+        "P1": 529278.0,
+        "P2": 481496.0
+      }
+    },
+    {
+      "label_original": "Other comprehensive income attributable to non-controlling interests, net of tax / 歸屬於少數股東的其他綜合收益的 稅後淨額",
+      "label_standard": "oci_attributable_to_nci",
+      "is_canonical": false,
+      "values": {
+        "P1": -18075.0,
+        "P2": 6445.0
+      }
+    },
+    {
+      "label_original": "Total comprehensive income / 九、 綜合收益總額",
+      "label_standard": "total_comprehensive_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 35553909.0,
+        "P2": 42431338.0
+      }
+    },
+    {
+      "label_original": "Total comprehensive income attributable to shareholders of the parent company / 歸屬於母公司股東的綜合收益總額",
+      "label_standard": "total_comprehensive_income_attributable_to_parent",
+      "is_canonical": false,
+      "values": {
+        "P1": 34430248.0,
+        "P2": 41091299.0
+      }
+    },
+    {
+      "label_original": "Total comprehensive income attributable to non-controlling interests / 歸屬於少數股東的綜合收益總額",
+      "label_standard": "total_comprehensive_income_attributable_to_nci",
+      "is_canonical": false,
+      "values": {
+        "P1": 1123661.0,
+        "P2": 1340039.0
+      }
     }
-  },
-  {
-    "label_original": "Tax and surcharge",
-    "label_standard": "tax_and_surcharge",
-    "values": {
-      "2025": 13580544,
-      "2024": 14752402
-    }
-  },
-  {
-    "label_original": "Selling expenses",
-    "label_standard": "selling_expenses",
-    "values": {
-      "2025": 26184568,
-      "2024": 24085317
-    }
-  },
-  {
-    "label_original": "Administrative expenses",
-    "label_standard": "administrative_expenses",
-    "values": {
-      "2025": 20199944,
-      "2024": 18644661
-    }
-  },
-  {
-    "label_original": "Research and development expenses",
-    "label_standard": "research_and_development_expenses",
-    "values": {
-      "2025": 57978105,
-      "2024": 53194745
-    }
-  },
-  {
-    "label_original": "Finance expenses",
-    "label_standard": "finance_expenses",
-    "values": {
-      "2025": -649350,
-      "2024": 1216206
-    }
-  },
-  {
-    "label_original": "Interest expenses",
-    "label_standard": "interest_expenses",
-    "values": {
-      "2025": 2551657,
-      "2024": 2093781
-    }
-  },
-  {
-    "label_original": "Interest income",
-    "label_standard": "interest_income",
-    "values": {
-      "2025": 2436953,
-      "2024": 2483756
-    }
-  },
-  {
-    "label_original": "Other income",
-    "label_standard": "other_income",
-    "values": {
-      "2025": 13800300,
-      "2024": 14051650
-    }
-  },
-  {
-    "label_original": "Investment income",
-    "label_standard": "investment_income",
-    "values": {
-      "2025": 2856608,
-      "2024": 2291475
-    }
-  },
-  {
-    "label_original": "Investment income in associates and joint ventures",
-    "label_standard": "investment_income_in_associates_and_joint_ventures",
-    "values": {
-      "2025": 1007213,
-      "2024": 1468954
-    }
-  },
-  {
-    "label_original": "Loss on derecognition of financial assets measured at amortised cost",
-    "label_standard": "loss_on_derecognition_of_financial_assets_measured_at_amortised_cost",
-    "values": {
-      "2025": -797013,
-      "2024": -7411
-    }
-  },
-  {
-    "label_original": "Gains from changes in fair value",
-    "label_standard": "gains_from_changes_in_fair_value",
-    "values": {
-      "2025": 364238,
-      "2024": 531933
-    }
-  },
-  {
-    "label_original": "Impairment losses on credit",
-    "label_standard": "impairment_losses_on_credit",
-    "values": {
-      "2025": -407137,
-      "2024": -1553315
-    }
-  },
-  {
-    "label_original": "Impairment losses on asset",
-    "label_standard": "impairment_losses_on_asset",
-    "values": {
-      "2025": -1823082,
-      "2024": -3871677
-    }
-  },
-  {
-    "label_original": "Gains on disposal of assets",
-    "label_standard": "gains_on_disposal_of_assets",
-    "values": {
-      "2025": 27796,
-      "2024": -126527
-    }
-  },
-  {
-    "label_original": "Operating profit",
-    "label_standard": "operating_profit",
-    "values": {
-      "2025": 40184709,
-      "2024": 50486047
-    }
-  },
-  {
-    "label_original": "Non-operating income",
-    "label_standard": "non_operating_income",
-    "values": {
-      "2025": 1132191,
-      "2024": 1251576
-    }
-  },
-  {
-    "label_original": "Non-operating expenses",
-    "label_standard": "non_operating_expenses",
-    "values": {
-      "2025": 1563851,
-      "2024": 2056946
-    }
-  },
-  {
-    "label_original": "Total profit",
-    "label_standard": "total_profit",
-    "values": {
-      "2025": 39753049,
-      "2024": 49680677
-    }
-  },
-  {
-    "label_original": "Income tax expenses",
-    "label_standard": "income_tax_expenses",
-    "values": {
-      "2025": 5992291,
-      "2024": 8092737
-    }
-  },
-  {
-    "label_original": "Net profit",
-    "label_standard": "net_profit",
-    "values": {
-      "2025": 33760758,
-      "2024": 41587940
-    }
-  },
-  {
-    "label_original": "Net profit from continuing operations",
-    "label_standard": "net_profit_from_continuing_operations",
-    "values": {
-      "2025": 33760758,
-      "2024": 41587940
-    }
-  },
-  {
-    "label_original": "Net profit attributable to shareholders of the parent company",
-    "label_standard": "net_profit_attributable_to_parent_company",
-    "values": {
-      "2025": 32619022,
-      "2024": 40254346
-    }
-  },
-  {
-    "label_original": "Non-controlling interests",
-    "label_standard": "non_controlling_interests",
-    "values": {
-      "2025": 1141736,
-      "2024": 1333594
-    }
-  },
-  {
-    "label_original": "Basic earnings per share",
-    "label_standard": "basic_earnings_per_share",
-    "values": {
-      "2025": 3.58,
-      "2024": 4.61
-    }
-  },
-  {
-    "label_original": "Diluted earnings per share",
-    "label_standard": "diluted_earnings_per_share",
-    "values": {
-      "2025": 3.58,
-      "2024": 4.61
-    }
-  },
-  {
-    "label_original": "Other comprehensive income",
-    "label_standard": "other_comprehensive_income",
-    "values": {
-      "2025": 1793151,
-      "2024": 843398
-    }
-  },
-  {
-    "label_original": "Changes in fair value of other equity instrument investments",
-    "label_standard": "changes_in_fair_value_of_other_equity_instrument_investments",
-    "values": {
-      "2025": 1628614,
-      "2024": 408375
-    }
-  },
-  {
-    "label_original": "Income tax impact",
-    "label_standard": "income_tax_impact",
-    "values": {
-      "2025": -361275,
-      "2024": -40823
-    }
-  },
-  {
-    "label_original": "Changes in fair value of receivables financing",
-    "label_standard": "changes_in_fair_value_of_receivables_financing",
-    "values": {
-      "2025": 14609,
-      "2024": -12095
-    }
-  },
-  {
-    "label_original": "Exchange difference on foreign currency translation",
-    "label_standard": "exchange_difference_on_foreign_currency_translation",
-    "values": {
-      "2025": 529278,
-      "2024": 481496
-    }
-  },
-  {
-    "label_original": "Other comprehensive income attributable to non-controlling interests, net of tax",
-    "label_standard": "other_comprehensive_income_attributable_to_non_controlling_interests_net_of_tax",
-    "values": {
-      "2025": -18075,
-      "2024": 6445
-    }
-  },
-  {
-    "label_original": "Total comprehensive income",
-    "label_standard": "total_comprehensive_income",
-    "values": {
-      "2025": 35553909,
-      "2024": 42431338
-    }
-  },
-  {
-    "label_original": "Total comprehensive income attributable to shareholders of the parent company",
-    "label_standard": "total_comprehensive_income_attributable_to_parent_company",
-    "values": {
-      "2025": 34430248,
-      "2024": 41091299
-    }
-  },
-  {
-    "label_original": "Total comprehensive income attributable to non-controlling interests",
-    "label_standard": "total_comprehensive_income_attributable_to_non_controlling_interests",
-    "values": {
-      "2025": 1123661,
-      "2024": 1340039
-    }
-  }
-]
+  ]
+}
