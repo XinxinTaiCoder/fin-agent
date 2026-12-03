@@ -1,0 +1,247 @@
+INDEPENDENT 
+AUDITOR’S REPORT
+262
+XIAOMI CORPORATION
+To the Shareholders of Xiaomi Corporation
+(incorporated in the Cayman Islands with limited liability)
+Opinion
+What we have audited
+The consolidated financial statements of Xiaomi Corporation (the “Company”) and its subsidiaries (the “Group”), 
+which are set out on pages 268 to 404, comprise:
+• 
+the consolidated balance sheet as at December 31, 2025;
+• 
+the consolidated income statement for the year then ended;
+• 
+the consolidated statement of comprehensive income for the year then ended;
+• 
+the consolidated statement of changes in equity for the year then ended;
+• 
+the consolidated statement of cash flows for the year then ended; and
+• 
+the notes to the consolidated financial statements, comprising material accounting policy information and other 
+explanatory information.
+Our opinion 
+In our opinion, the consolidated financial statements give a true and fair view of the consolidated financial position of 
+the Group as at December 31, 2025, and of its consolidated financial performance and its consolidated cash flows for 
+the year then ended in accordance with IFRS Accounting Standards and have been properly prepared in compliance 
+with the disclosure requirements of the Hong Kong Companies Ordinance.
+Basis for Opinion 
+We conducted our audit in accordance with International Standards on Auditing (“ISAs”). Our responsibilities under those standards 
+are further described in the Auditor’s Responsibilities for the Audit of the Consolidated Financial Statements section of our report.
+We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. 
+www.pwchk.com
+PricewaterhouseCoopers
+22/F Prince’s Building, Central
+Hong Kong SAR, China
+T: +852 2289 8888, F: +852 2810 9888
+
+
+263
+2025 ANNUAL REPORT
+INDEPENDENT AUDITOR’S REPORT
+Independence
+We are independent of the Group in accordance with the Code of Ethics for Professional Accountants as issued by the 
+Hong Kong Institute of Certified Public Accountants (the “Code”), as applicable to audits of financial statements of 
+public interest entities. We have also fulfilled our other ethical responsibilities in accordance with the Code.
+Key Audit Matters 
+Key audit matters are those matters that, in our professional judgment, were of most significance in our audit of the 
+consolidated financial statements of the current period. These matters were addressed in the context of our audit 
+of the consolidated financial statements as a whole, and in forming our opinion thereon, and we do not provide a 
+separate opinion on these matters.
+The key audit matter identified in our audit is related to fair value determination for unlisted securities classified as 
+“long-term investments measured at fair value through profit or loss”.
+ 
+Key Audit Matter
+How our audit addressed the Key Audit Matter
+The fair value determination for unlisted securities 
+classified as “long-term investments measured at 
+fair value through profit or loss”
+Refer to Note 3.3, Note 4(a) and Note 19 to the 
+consolidated financial statements.
+The Group measures ordinary share investments 
+and preferred share investments in unlisted 
+companies other than those accounted for using 
+equity method at fair value through profit or loss 
+(collectively the “Unlisted Securities”). The total 
+amount of Unlisted Securities as of December 31, 
+2025 was RMB41,858,754,000, accounting for 8% of 
+the Group’s total assets.
+We understood and evaluated management’s key 
+controls over the capturing, measurement and 
+recording of the Unlisted Securities and assessed the 
+inherent risk of material misstatement by considering 
+the degree of estimation uncertainty and level of other 
+inherent risk factors of related accounting estimate.
+We assessed and tested the valuation of Unlisted 
+Securities determined by management on a sample 
+basis using the following procedures:
+(1) 
+We assessed the objectivity, independence and 
+competence of the external valuer engaged by 
+the Group;
+(2) 
+We checked relevant legal documents such 
+as shareholder agreements, share purchase 
+agreements and articles of association of the 
+investees to assess the implications of the key 
+terms as set out in these documents to the 
+valuation of the respective investments;
+
+
+264
+XIAOMI CORPORATION
+INDEPENDENT AUDITOR’S REPORT
+Key Audit Matter
+How our audit addressed the Key Audit Matter
+Management engaged an external valuer to assist 
+determining the fair value of these Unlisted 
+Securities 
+when 
+necessary. 
+The 
+fair 
+value 
+determination of such Unlisted Securities required 
+management to make judgments and estimates, 
+including the appropriateness of using various 
+unobservable inputs.
+We focused on this area due to the significance 
+of the balances of these investments and their 
+related fair value gain or loss for the year, as well 
+as 
+management 
+judgments, 
+assumptions 
+and 
+estimations involved in the fair value measurement 
+of the Unlisted Securities which are subject to high 
+degree of estimation uncertainty.
+(3) 
+We assessed the appropriateness of the 
+valuation model (mainly being the “market 
+approach” 
+as 
+adopted 
+by 
+management), 
+interviewed 
+management 
+and 
+understood 
+the underlying assumptions and inputs used 
+in fair value determination, and assessed 
+the 
+reasonableness 
+of 
+assumptions 
+and 
+inputs used, including but not limited to 
+comparable companies and multipliers used, 
+expected volatility and discounted for lack of 
+marketability; 
+(4) 
+We tested the accuracy of the fair values 
+calculation of Unlisted Securities.
+We 
+found 
+the 
+judgments, 
+assumptions 
+and 
+estimations made by management in relation to fair 
+value determination of the Unlisted Securities were 
+supported by the evidence obtained.
+
+
+265
+2025 ANNUAL REPORT
+INDEPENDENT AUDITOR’S REPORT
+Other Information
+The directors of the Company are responsible for the other information. The other information comprises all of the 
+information included in the annual report other than the consolidated financial statements and our auditor’s report thereon.
+Our opinion on the consolidated financial statements does not cover the other information and we do not express any form 
+of assurance conclusion thereon.
+In connection with our audit of the consolidated financial statements, our responsibility is to read the other information and, 
+in doing so, consider whether the other information is materially inconsistent with the consolidated financial statements or 
+our knowledge obtained in the audit, or otherwise appears to be materially misstated.
+If, based on the work we have performed, we conclude that there is a material misstatement of this other information, we 
+are required to report that fact. We have nothing to report in this regard.
+Responsibilities of Directors and the Audit Committee for the Consolidated 
+Financial Statements
+The directors of the Company are responsible for the preparation of the consolidated financial statements that give a 
+true and fair view in accordance with IFRS Accounting Standards and the disclosure requirements of the Hong Kong 
+Companies Ordinance, and for such internal control as the directors determine is necessary to enable the preparation 
+of consolidated financial statements that are free from material misstatement, whether due to fraud or error.
+In preparing the consolidated financial statements, the directors are responsible for assessing the Group’s ability to 
+continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern 
+basis of accounting unless the directors either intend to liquidate the Group or to cease operations, or have no 
+realistic alternative but to do so.
+The Audit Committee is responsible for overseeing the Group’s financial reporting process.
+
+
+266
+XIAOMI CORPORATION
+INDEPENDENT AUDITOR’S REPORT
+Auditor’s Responsibilities for the Audit of the Consolidated Financial Statements
+Our objectives are to obtain reasonable assurance about whether the consolidated financial statements as a whole 
+are free from material misstatement, whether due to fraud or error, and to issue an auditor’s report that includes 
+our opinion. We report our opinion solely to you, as a body, and for no other purpose. We do not assume responsibility 
+towards or accept liability to any other person for the contents of this report. Reasonable assurance is a high level 
+of assurance, but is not a guarantee that an audit conducted in accordance with ISAs will always detect a material 
+misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually 
+or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the 
+basis of these consolidated financial statements.
+As part of an audit in accordance with ISAs, we exercise professional judgment and maintain professional scepticism 
+throughout the audit. We also:
+• 
+Identify and assess the risks of material misstatement of the consolidated financial statements, whether due to 
+fraud or error, design and perform audit procedures responsive to those risks, and obtain audit evidence that is 
+sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a material misstatement 
+resulting from fraud is higher than for one resulting from error, as fraud may involve collusion, forgery, 
+intentional omissions, misrepresentations, or the override of internal control.
+• 
+Obtain an understanding of internal control relevant to the audit in order to design audit procedures that are 
+appropriate in the circumstances, but not for the purpose of expressing an opinion on the effectiveness of the 
+Group’s internal control.
+• 
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates and 
+related disclosures made by the directors.
+• 
+Conclude on the appropriateness of the directors’ use of the going concern basis of accounting and, based on 
+the audit evidence obtained, whether a material uncertainty exists related to events or conditions that may cast 
+significant doubt on the Group’s ability to continue as a going concern. If we conclude that a material uncertainty 
+exists, we are required to draw attention in our auditor’s report to the related disclosures in the consolidated 
+financial statements or, if such disclosures are inadequate, to modify our opinion. Our conclusions are based 
+on the audit evidence obtained up to the date of our auditor’s report. However, future events or conditions may 
+cause the Group to cease to continue as a going concern.
+• 
+Evaluate the overall presentation, structure and content of the consolidated financial statements, including 
+the disclosures, and whether the consolidated financial statements represent the underlying transactions and 
+events in a manner that achieves fair presentation.
+• 
+Plan and perform the group audit to obtain sufficient appropriate audit evidence regarding the financial 
+information of the entities or business units within the Group as a basis for forming an opinion on the 
+consolidated financial statements. We are responsible for the direction, supervision and review of the audit work 
+performed for purposes of the group audit. We remain solely responsible for our audit opinion.
+
+
+267
+2025 ANNUAL REPORT
+INDEPENDENT AUDITOR’S REPORT
+We communicate with the Audit Committee regarding, among other matters, the planned scope and timing of the audit 
+and significant audit findings, including any significant deficiencies in internal control that we identify during our audit.
+We also provide the Audit Committee with a statement that we have complied with relevant ethical requirements 
+regarding independence, and to communicate with them all relationships and other matters that may reasonably be 
+thought to bear on our independence, and where applicable, actions taken to eliminate threats or safeguards applied.
+From the matters communicated with the Audit Committee, we determine those matters that were of most significance 
+in the audit of the consolidated financial statements of the current period and are therefore the key audit matters. We 
+describe these matters in our auditor’s report unless law or regulation precludes public disclosure about the matter or 
+when, in extremely rare circumstances, we determine that a matter should not be communicated in our report because 
+the adverse consequences of doing so would reasonably be expected to outweigh the public interest benefits of such 
+communication.
+The engagement partner on the audit resulting in this independent auditor’s report is Choi Ming Yan Brian.
+PricewaterhouseCoopers
+Certified Public Accountants
+ 
+Hong Kong, March 24, 2026

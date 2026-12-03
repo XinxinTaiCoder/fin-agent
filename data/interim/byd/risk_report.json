@@ -1,0 +1,81 @@
+{
+  "company_id": "byd",
+  "quantitative_signals": [
+    {
+      "code": "low_current_ratio",
+      "severity": "high",
+      "description": "流动比率低于1，短期偿债能力存疑",
+      "fiscal_year": 2024,
+      "evidence": {
+        "current_ratio": 0.7471437896361645
+      }
+    },
+    {
+      "code": "low_quick_ratio",
+      "severity": "medium",
+      "description": "速动比率低于1，剔除存货后的短期偿债能力偏弱",
+      "fiscal_year": 2024,
+      "evidence": {
+        "quick_ratio": 0.5131927713097619
+      }
+    },
+    {
+      "code": "high_debt_to_assets",
+      "severity": "high",
+      "description": "资产负债率超过70%，财务杠杆偏高",
+      "fiscal_year": 2024,
+      "evidence": {
+        "debt_to_assets": 0.7463627702125236
+      }
+    },
+    {
+      "code": "low_current_ratio",
+      "severity": "high",
+      "description": "流动比率低于1，短期偿债能力存疑",
+      "fiscal_year": 2025,
+      "evidence": {
+        "current_ratio": 0.7929693285102385
+      }
+    },
+    {
+      "code": "low_quick_ratio",
+      "severity": "medium",
+      "description": "速动比率低于1，剔除存货后的短期偿债能力偏弱",
+      "fiscal_year": 2025,
+      "evidence": {
+        "quick_ratio": 0.49748383587241907
+      }
+    },
+    {
+      "code": "high_debt_to_assets",
+      "severity": "high",
+      "description": "资产负债率超过70%，财务杠杆偏高",
+      "fiscal_year": 2025,
+      "evidence": {
+        "debt_to_assets": 0.7074454649849156
+      }
+    },
+    {
+      "code": "negative_free_cash_flow",
+      "severity": "medium",
+      "description": "自由现金流为负（经营现金流不足以覆盖资本开支）",
+      "fiscal_year": 2025,
+      "evidence": {
+        "free_cash_flow": -97672309.0
+      }
+    }
+  ],
+  "auditor_opinion": {
+    "company_id": "byd",
+    "opinion_type": "unqualified",
+    "going_concern_doubt": false,
+    "material_weakness": false,
+    "key_audit_matters": [
+      "Revenue recognition",
+      "Expected credit losses on trade receivable and long-term receivables"
+    ],
+    "notable_disclosures": [],
+    "summary": "The auditors issued an unqualified (clean) opinion, confirming that BYD Company Limited's financial statements give a fair view in accordance with PRC Accounting Standards. The report highlights revenue recognition and expected credit losses on trade and long-term receivables as key audit matters."
+  },
+  "narrative_signals": {}
+}

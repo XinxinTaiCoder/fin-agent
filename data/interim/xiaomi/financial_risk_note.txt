@@ -1,0 +1,635 @@
+312
+XIAOMI CORPORATION
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management 
+3.1 Financial risk factors 
+The Group’s activities expose it to a variety of financial risks: market risk (including foreign exchange 
+risk, interest rate risk and price risk), credit risk and liquidity risk. The Group’s overall risk management 
+program focuses on the unpredictability of financial markets and seeks to minimize potential adverse 
+effects on the Group’s financial performance. Risk management is carried out by the senior management 
+of the Group.
+(a) 
+Market risk 
+(i) 
+Foreign exchange risk 
+Foreign exchange risk arises from future commercial transactions and recognized assets and 
+liabilities denominated in a currency that is not the functional currency of the relevant group entity.
+The transactions of the Company are denominated and settled majority in its functional 
+currency, US$. The Group’s subsidiaries operate in the Chinese Mainland have transactions that 
+with recognized assets and liabilities denominated in US$ and expose the Group to foreign 
+exchange risk when receiving or to receive foreign currencies from or paying or to pay foreign 
+currencies to overseas business partners. 
+ 
+For the group entities whose functional currency is RMB, if RMB had strengthened/weakened 
+by 5% against US$ with all other variables held constant, the profit before income tax for the 
+year ended December 31, 2025 would have been approximately RMB54,197,000 higher/lower 
+(2024: RMB35,096,000 lower/higher), as a result of net foreign exchange gains (2024: net 
+foreign exchange losses) on translation of net monetary liabilities (2024: net monetary assets) 
+denominated in US$.
+The Group’s oversea subsidiaries also have transactions with their business partners 
+(sometimes the business partners were also the group entities) that denominated in RMB, 
+which are different with their respective functional currencies. This also exposes the Group to 
+foreign exchange risk. 
+
+
+313
+2025 ANNUAL REPORT
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(a) 
+Market risk (continued)
+(i) 
+Foreign exchange risk (continued)
+For the group entities whose functional currency is US$, if RMB had strengthened/weakened 
+by 5% against US$ with all other variables held constant, the profit before income tax for the 
+year ended December 31, 2025 would have been approximately RMB4,085,000 lower/higher 
+(2024: RMB370,124,000 higher/lower), as a result of net foreign exchange losses (2024: net 
+foreign exchange gains) on translation of net monetary liabilities (2024: net monetary assets) 
+denominated in RMB.
+(ii) 
+Interest rate risk
+The Group’s interest rate risk primarily arose from borrowings with floating and fixed 
+rates, long-term investments measured at amortized cost, term bank deposits, short-term 
+investments measured at fair value through other comprehensive income, short-term 
+investments measured at amortized cost, loan receivables, and cash and cash equivalents. 
+Those carried at floating rates expose the Group to cash flow interest rate risk whereas those 
+carried at fixed rates expose the Group to fair value interest rate risk. The Group’s floating 
+rates assets or liabilities are mainly cash and cash equivalents and bank borrowings. 
+If the interest rate of cash and cash equivalents had been 25 basis points higher/lower, 
+the profit before income tax for the year ended December 31, 2025 would have been 
+RMB67,286,000 (2024: RMB84,154,000) higher/lower.
+If the interest rate of borrowings with floating rate had been 50 basis points higher/lower, the 
+profit before income tax for the year ended December 31, 2025 would have been approximately 
+RMB38,249,000 (2024: RMB23,488,000) lower/higher. This analysis does not include the effect 
+of interest capitalized.
+The fair value interest rate risk arises from financial assets and liabilities carried at fixed rates 
+is not significant for the Group.
+The Group regularly monitors its interest rate risk to ensure there is no undue exposure to 
+significant interest rate movements.
+
+
+314
+XIAOMI CORPORATION
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(a) 
+Market risk (continued)
+(iii) 
+Price risk 
+The Group is exposed to price risk primarily in respect of its investments in ordinary shares 
+and preferred shares that classified in the consolidated balance sheet as at fair value through 
+profit or loss. The Group is not exposed to commodity price risk. To manage its price risk arising 
+from the investments, the Group diversifies its portfolio. Each investment is managed by senior 
+management on a case by case basis. The sensitivity analysis is performed by management, see 
+Note 3.3 for details. 
+(b) 
+Credit risk 
+The Group is exposed to credit risk in relation to its long-term investments measured at amortized 
+cost, term bank deposits, loan receivables, trade and notes receivables, other receivables, 
+short-term investments measured at amortized cost, short-term investments measured at fair 
+value through other comprehensive income, bills receivables measured at fair value through 
+other comprehensive income (which were bank acceptance notes), cash and cash equivalents, and 
+restricted cash. The carrying amounts of each class of the above financial assets represent the 
+Group’s maximum exposure to credit risk in relation to financial assets.
+To manage risk arising from cash and cash equivalents, term bank deposits, restricted cash and 
+bills receivables measured at fair value through other comprehensive income, the Group only 
+transacts with state-owned or reputable financial institutions in the Chinese Mainland and reputable 
+international financial institutions outside of the Chinese Mainland. There has been no recent history 
+of default in relation to those financial institutions.
+For short-term investments measured at fair value through other comprehensive income, long-
+term investments measured at amortized cost and short-term investments measured at amortized 
+cost, mainly including debt securities whose contractual cash flows are solely principal and 
+interest, management makes periodic collective assessments as well as individual assessment 
+on the recoverability based on historical settlement records and past experiences. In view of the 
+sound rating of debtors, management believes that the credit risk inherent in those investments is 
+not significant.
+
+
+315
+2025 ANNUAL REPORT
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(b) 
+Credit risk (continued)
+Trade and notes receivables and bills receivables measured at FVOCI
+To manage risk arising from trade and notes receivables, the Group has policies in place to ensure 
+that credit terms are made to counterparties with an appropriate credit history and the management 
+performs ongoing credit evaluations of its counterparties. The credit period granted to the 
+customers is usually no more than 180 days and the credit quality of these customers is assessed, 
+which takes into account their financial position, past experience and other factors.
+For trade receivables, the Group applies the simplified approach to providing for expected credit 
+losses prescribed by IFRS 9, which permits the use of the lifetime expected loss provision. To 
+measure the expected credit losses, trade receivables have been grouped based on shared credit risk 
+characteristics. The Group’s expected loss rates are mainly determined based on the corresponding 
+historical credit loss rates which are adjusted to reflect current and forward-looking information on 
+macroeconomic factors affecting the ability of the customers to settle the receivables. The Group 
+has considered the expected changes in macroeconomic factors, such as Consumer Price Index 
+(“CPI”), Gross Domestic Product (“GDP”) and Retail Sales of Consumer Goods, etc., and accordingly 
+adjusts the historical loss rates based on expected changes in all factors identified.
+
+
+316
+XIAOMI CORPORATION
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(b) 
+Credit risk (continued)
+Trade and notes receivables and bills receivables measured at FVOCI (continued)
+The loss allowance provisions for trade receivables as of December 31, 2025 and 2024 are 
+determined as follows:
+Current
+Up to 3
+months
+past due
+3 to 6
+months
+past due
+Over 6
+months
+past due
+Total
+December 31, 2025:
+ Expected loss rate
+0.58%
+1.06%
+18.82%
+37.20%
+ Gross carrying amount 
+  (RMB’000)
+12,331,953
+1,897,301
+263,527
+432,225
+14,925,006
+ Loss provision 
+  (RMB’000)
+71,981
+20,083
+49,594
+160,773
+302,431
+December 31, 2024:
+ Expected loss rate
+0.68%
+2.60%
+31.25%
+38.81%
+ Gross carrying amount 
+  (RMB’000)
+9,992,819
+1,528,001
+197,994
+943,246
+12,662,060
+ Loss provision 
+  (RMB’000)
+67,674
+39,736
+61,865
+366,048
+535,323
+As of December 31, 2025 and 2024, the credit loss allowance for notes receivables and bills 
+receivables measured at FVOCI is immaterial.
+
+
+317
+2025 ANNUAL REPORT
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(b) 
+Credit risk (continued)
+Other Receivables
+For other receivables, management makes periodic collective assessments as well as individual 
+assessment on the recoverability of other receivables based on historical settlement records and 
+past experiences. In view of the history of cooperation with debtors and the sound collection history 
+of receivables due from them, management believes that the credit risk inherent in the Group’s 
+outstanding other receivable balances due from them is not significant. 
+Loan Receivables
+To manage risk arising from loan receivables, the Group performs standardized credit management 
+procedures:
+• 
+The assessment of credit risk of a portfolio of assets entails further estimations as to the 
+likelihood of defaults occurring, of the associated loss ratios and of default correlations 
+between counterparties. 
+• 
+For subsequent monitoring, the Group has implemented credit examination on each borrower 
+every three months. For unqualified borrowers, credit facilities granted previously could be 
+terminated immediately. 
+• 
+In post-loan supervision, the Group has established risk monitoring alert system through 
+periodical monitoring, system alert, and corresponding solutions to identify impaired loans.
+The Group rarely modifies the terms of loans provided to customers due to commercial 
+renegotiations, or for distressed loans, with a view to maximizing recovery. The Group considers the 
+impact from such modification is not significant.
+
+
+318
+XIAOMI CORPORATION
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(b) 
+Credit risk (continued)
+ 
+Loan Receivables (continued)
+The estimation of credit exposure for risk management purposes is complex and requires the use 
+of models, as the exposure varies with changes in market conditions, expected cash flows and the 
+passage of time. The Group measures credit risk using Probability of Default (“PD”), Exposure at 
+Default (“EAD”) and Loss Given Default (“LGD”).
+Expected credit loss model for loan receivables, as summarized below: 
+• 
+The loan receivables that are not credit-impaired on initial recognition are classified in 
+‘Stage 1’ and have their credit risk continuously monitored by the Group. The expected credit 
+loss is measured on a 12-month basis. 
+• 
+If a significant increase in credit risk (as defined below) since initial recognition is identified, 
+the financial instrument is moved to ‘Stage 2’ but is not yet deemed to be credit-impaired. The 
+expected credit loss is measured on lifetime basis. 
+• 
+If the financial instrument is credit-impaired (as defined below), the financial instrument is 
+then moved to ‘Stage 3’. The expected credit loss is measured on lifetime basis. 
+• 
+In Stages 1 and 2, interest income is calculated on the gross carrying amount (without 
+deducting the loss allowance). If a financial asset subsequently becomes credit-impaired 
+(Stage 3), the Group is required to calculate the interest income by applying the effective 
+interest method in subsequent reporting periods to the amortized cost of the financial asset 
+(the gross carrying amount net of loss allowance) rather than the gross carrying amount. 
+The impairment of loan receivables was provided based on the ‘three-stages’ model by referring to 
+the changes in credit quality since initial recognition. 
+
+
+319
+2025 ANNUAL REPORT
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(b) 
+Credit risk (continued)
+Loan Receivables (continued)
+The key judgments and assumptions adopted by the Group in addressing the requirements of the 
+standard are discussed below: 
+(1) 
+Significant increase in credit risk (SICR) 
+The Group considers loan receivables to have experienced a significant increase in credit 
+risk when backstop criteria has been met. A backstop is applied and the loan receivables 
+considered to have experienced a significant increase in credit risk if the borrower is more 
+than 1 day past due on its contractual payments. 
+(2) 
+Definition of default and credit-impaired assets 
+The Group defines a financial instrument as in default, when the borrower is more than 90 
+days past due on its contractual payments. This has been applied to all loan receivables held 
+by the Group.
+(3) 
+Measuring ECL — Explanation of inputs, assumptions and estimation techniques 
+The expected credit loss is measured on either a 12-month or lifetime basis depending on 
+whether a significant increase in credit risk has occurred since initial recognition or whether 
+an asset is considered to be credit-impaired. Expected credit losses are the discounted 
+product of the PD, EAD and LGD. 
+The ECL is determined by projecting the PD, LGD and EAD for each future month and for each 
+portfolio. These three components are multiplied together and adjusted for the likelihood of 
+survival (i.e. the exposure has not prepaid or defaulted in an earlier month). This effectively 
+calculates an ECL for each future month, which is then discounted back to the reporting 
+date and summarized. The discount rate used in the ECL calculation is the original effective 
+interest rate or an approximation thereof. 
+(4) 
+Forward-looking information incorporated in the ECL models 
+The calculation of ECL incorporate forward-looking information. The Group has performed 
+historical analysis and identified the business climate index as the key economic variables 
+impacting credit risk and expected credit losses. 
+
+
+320
+XIAOMI CORPORATION
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(b) 
+Credit risk (continued)
+Loan Receivables (continued)
+(4) 
+Forward-looking information incorporated in the ECL models (continued)
+As with any economic forecasts, the projections and likelihoods of occurrence are subject to 
+a high degree of inherent uncertainty and therefore the actual outcomes may be significantly 
+different to those projected. The Group considers these forecasts to represent its best 
+estimate of the possible outcomes and has analyzed the non-linearities and asymmetries 
+within the Group’s different portfolios to establish that the chosen scenarios are appropriately 
+representative of the range of possible scenarios. 
+(5) 
+Grouping of instruments for losses measured on a collective basis 
+For expected credit loss provisions modeled on a collective basis, a grouping of exposures is 
+performed on the basis of shared risk characteristics, such that risk exposures within a group 
+are homogeneous. 
+The credit loss allowance recognized in the year is impacted by a variety of factors, as described 
+below: 
+• 
+Transfers between Stage 1 and Stages 2 or 3 due to loan receivables experiencing significant 
+increases (or decreases) of credit risk in the year, and the subsequent “step up” (or “step down”) 
+between 12-month and lifetime ECL; 
+• 
+Additional allowances for new financial instruments recognized, as well as releases for loan 
+receivables derecognized in the year; 
+• 
+Loan receivables derecognized and write-offs of allowances related to assets that were 
+written off during the year. 
+
+
+321
+2025 ANNUAL REPORT
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(b) 
+Credit risk (continued)
+Loan Receivables (continued)
+The following tables explains the gross carrying amount and credit loss allowance of loan 
+receivables:
+Stage 1
+Stage 2
+Stage 3
+Total
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+As of December 31, 2025
+ Gross carrying amount
+12,628,387
+—
+—
+12,628,387
+ Loss allowance
+(48,118)
+—
+—
+(48,118)
+12,580,269
+—
+—
+12,580,269
+As of December 31, 2024
+ Gross carrying amount
+12,323,506
+10,394
+4,848
+12,338,748
+ Loss allowance
+(65,562)
+(6,848)
+(4,848)
+(77,258)
+12,257,944
+3,546
+—
+12,261,490
+Note: 
+During the years ended December 31, 2025 and 2024, majority of new loans receivables were originated from the factoring loan 
+business; and the transfer between stages were immaterial during the year.
+
+
+322
+XIAOMI CORPORATION
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(b) 
+Credit risk (continued)
+Loan Receivables (continued)
+The following tables explain the movement of the credit loss allowance for loan receivables for the 
+years ended December 31, 2025 and 2024: 
+Stage 1
+Stage 2
+Stage 3
+Total
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+Loss allowance as of 
+ January 1, 2025
+65,562
+6,848
+4,848
+77,258
+Transfer between stages
+(1,345)
+703
+642
+—
+(Reversal)/provision of expected 
+ credit losses
+(9,409)
+(527)
+3,980
+(5,956)
+Write-offs
+—
+—
+(4,906)
+(4,906)
+Derecognition in connection with the 
+ losing control of a subsidiary
+(6,010)
+(6,724)
+(4,493)
+(17,227)
+Currency translation differences
+(680) 
+(300)
+(71) 
+(1,051)
+Loss allowance as of 
+ December 31, 2025
+48,118
+—
+—
+48,118
+Loss allowance as of 
+ January 1, 2024
+62,755
+4,075
+805,725
+872,555
+Transfer between stages
+(1,882)
+1,187
+695
+—
+Provision of expected credit losses
+4,383
+1,556
+12,659
+18,598
+Write-offs
+—
+—
+(814,439)
+(814,439)
+Currency translation differences
+306
+30
+208
+544
+Loss allowance as of 
+ December 31, 2024
+65,562
+6,848
+4,848
+77,258
+Write-off policy
+The Group writes off loan receivables, in whole or in part, when it has exhausted all practical 
+recovery efforts and has concluded there is no reasonable expectation of recovery. Indicators that 
+there is no reasonable expectation of recovery include ceasing enforcement activity. 
+The Group may write off loan receivables that are still subject to enforcement activity. The Group 
+still seeks to recover amounts it is legally owed in full, but which have been written off due to no 
+reasonable expectation of full recovery.
+
+
+323
+2025 ANNUAL REPORT
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+(Expressed in RMB unless otherwise indicated)
+ 
+3 
+Financial risk management (continued)
+3.1 Financial risk factors (continued)
+(c) 
+Liquidity risk 
+The Group aims to maintain sufficient cash and cash equivalents. Due to the dynamic nature of the 
+underlying business, the policy of the Group is to regularly monitor the Group’s liquidity risk and to 
+maintain adequate cash and cash equivalents or adjust financing arrangements to meet the Group’s 
+liquidity requirements. There are loan covenants terms for certain borrowings. As of December 31, 
+2025 and 2024, there is no breach of such loan covenants.
+The table below analyzes the Group’s non-derivative financial liabilities into relevant maturity 
+grouping based on the remaining year at each balance sheet date to the contractual maturity date. 
+The amounts disclosed in the table are the contractual undiscounted cash flows.
+ 
+Less than 
+1 year
+Between 
+1 year and
+ 2 years
+Between 
+2 years and 
+5 years
+Over 
+5 years
+Total
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+Group
+At December 31, 2025
+ Borrowings
+13,820,816
+6,905,304
+7,418,010 13,526,904
+41,671,034
+ Trade payables
+110,699,472
+—
+—
+— 110,699,472
+ Other payables
+15,064,769
+—
+—
+—
+15,064,769
+ Lease liabilities
+2,234,779
+1,207,692
+2,076,392
+914,220
+6,433,083
+ Payables for purchase of 
+  intangible assets
+1,356,850
+1,242,340
+321,216
+—
+2,920,406
+ Liabilities to investors
+1,133,473
+6,181,741
+531,753
+6,059,722
+13,906,689
+At December 31, 2024
+ Borrowings
+13,995,172
+553,647
+4,036,079
+18,351,515
+36,936,413
+ Trade payables
+98,280,585
+—
+—
+—
+98,280,585
+ Other payables
+20,385,746
+—
+—
+—
+20,385,746
+ Lease liabilities
+2,722,181
+1,660,925
+1,126,426
+975,922
+6,485,454
+ Payables for purchase of 
+  intangible assets
+2,481,254 
+1,223,345 
+279,615 
+—
+3,984,214
+ Liabilities to investors
+916,457
+—
+8,281,420
+3,247,812
+12,445,689
+ 

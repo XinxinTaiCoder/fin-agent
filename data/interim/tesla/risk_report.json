@@ -1,0 +1,86 @@
+{
+  "company_id": "tesla",
+  "quantitative_signals": [
+    {
+      "code": "net_income_decline_yoy",
+      "severity": "high",
+      "description": "净利润同比下滑超过20%",
+      "fiscal_year": 2024,
+      "evidence": {
+        "net_income_yoy_growth": -0.5271721010868841
+      }
+    },
+    {
+      "code": "revenue_decline_yoy",
+      "severity": "medium",
+      "description": "营业收入同比下滑",
+      "fiscal_year": 2025,
+      "evidence": {
+        "revenue_yoy_growth": -0.029306991503736307
+      }
+    },
+    {
+      "code": "net_income_decline_yoy",
+      "severity": "high",
+      "description": "净利润同比下滑超过20%",
+      "fiscal_year": 2025,
+      "evidence": {
+        "net_income_yoy_growth": -0.46495557749259625
+      }
+    }
+  ],
+  "auditor_opinion": {
+    "company_id": "tesla",
+    "opinion_type": "unqualified",
+    "going_concern_doubt": false,
+    "material_weakness": false,
+    "key_audit_matters": [
+      "Automotive Warranty Reserve",
+      "2025 CEO Performance Award"
+    ],
+    "notable_disclosures": [
+      "Change in the manner of accounting for digital assets in 2024"
+    ],
+    "summary": "The auditor issued an unqualified opinion on both the financial statements and internal control over financial reporting, noting a change in accounting principle for digital assets and identifying critical audit matters related to the automotive warranty reserve and the 2025 CEO performance award."
+  },
+  "narrative_signals": {
+    "risk_factors": [
+      {
+        "category": "key_person",
+        "severity": "high",
+        "description": "The company is heavily dependent on CEO Elon Musk, who splits his time across multiple other ventures and whose personal stock pledges create stock-drop risks.",
+        "evidence_quote": "We are highly dependent on the services of Elon Musk, Technoking of Tesla and our Chief Executive Officer. Although Mr. Musk spends significant time with Tesla and is highly active in our management, he does not devote his full time and attention to Tesla."
+      },
+      {
+        "category": "supply_chain",
+        "severity": "high",
+        "description": "The company relies on a limited number of qualified suppliers for critical lithium-ion battery cells, exposing it to potential production bottlenecks and cost inflation.",
+        "evidence_quote": "Currently, we rely on suppliers such as Panasonic and Contemporary Amperex Technology Co. Limited (CATL) for these cells. We have to date fully qualified only a very limited number of such suppliers and have limited flexibility in changing suppliers."
+      },
+      {
+        "category": "regulatory",
+        "severity": "high",
+        "description": "Changes to government incentives, tariffs, and trade policies, such as U.S. import tariffs and restrictions on EV or battery credits, threaten product demand and supply chain costs.",
+        "evidence_quote": "U.S. trade policy alterations in 2025, including heightened import tariffs and subsequent retaliatory measures, have impacted our supply chain costs, and may impact the availability of certain technologies or components..."
+      },
+      {
+        "category": "litigation",
+        "severity": "medium",
+        "description": "The company faces significant product liability risks and regulatory scrutiny related to vehicle collisions involving advanced driver assistance systems and autonomous features, largely without third-party insurance coverage.",
+        "evidence_quote": "In most jurisdictions, we generally self-insure against the risk of product liability claims for vehicle exposure, meaning that any product liability claims will likely have to be paid from company funds and not by insurance."
+      },
+      {
+        "category": "cybersecurity",
+        "severity": "medium",
+        "description": "The company's complex internal IT systems and vehicle data connectivity networks are vulnerable to cyber-attacks, security incidents, and unauthorized manipulation of product features.",
+        "evidence_quote": "While we maintain information technology measures designed to protect us against intellectual property theft, data breaches, sabotage and other external or internal cyber-attacks or misappropriation, our systems and those of our service providers are potentially vulnerable..."
+      },
+      {
+        "category": "liquidity",
+        "severity": "medium",
+        "description": "The company's vehicle leasing and financing programs expose it to residual value risks and potential customer credit defaults during economic downturns.",
+        "evidence_quote": "If the actual resale values of any vehicles resold by our vehicle customers and partners are lower than the residual values we have agreed to with them, the residual value guarantees may be triggered and, as a result, our financial condition and operating results may be harmed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "company_id": "xiaomi",
+  "quantitative_signals": [],
+  "auditor_opinion": {
+    "company_id": "xiaomi",
+    "opinion_type": "unqualified",
+    "going_concern_doubt": false,
+    "material_weakness": false,
+    "key_audit_matters": [
+      "Fair value determination for unlisted securities classified as long-term investments measured at fair value through profit or loss"
+    ],
+    "notable_disclosures": [],
+    "summary": "The auditor issued an unqualified (clean) opinion stating that the consolidated financial statements give a true and fair view in accordance with IFRS Accounting Standards. The only key audit matter highlighted relates to the fair value determination of unlisted securities."
+  },
+  "narrative_signals": {
+    "financial_risk_note": [
+      {
+        "category": "fx_exposure",
+        "severity": "medium",
+        "description": "The Group is exposed to foreign exchange translation risk between the RMB and USD currencies across various operating entities.",
+        "evidence_quote": "For the group entities whose functional currency is RMB, if RMB had strengthened/weakened by 5% against US$ with all other variables held constant, the profit before income tax... would have been approximately RMB54,197,000 higher/lower"
+      },
+      {
+        "category": "credit_risk",
+        "severity": "medium",
+        "description": "The company carries significant trade and notes receivables totaling nearly 15 billion RMB, with older past-due buckets showing expected loss rates over 37%.",
+        "evidence_quote": "As of December 31, 2025: Gross carrying amount (RMB’000) 14,925,006 ... Over 6 months past due Expected loss rate 37.20%"
+      },
+      {
+        "category": "credit_risk",
+        "severity": "low",
+        "description": "The Group maintains a substantial loan receivable portfolio of over 12.6 billion RMB primarily generated from its factoring loan business.",
+        "evidence_quote": "During the years ended December 31, 2025 and 2024, majority of new loans receivables were originated from the factoring loan business"
+      },
+      {
+        "category": "liquidity",
+        "severity": "high",
+        "description": "The company faces substantial near-term liquidity commitments with over 110 billion RMB in trade payables and nearly 14 billion RMB in short-term borrowings due within one year.",
+        "evidence_quote": "At December 31, 2025: Borrowings (Less than 1 year) 13,820,816 ... Trade payables 110,699,472"
+      },
+      {
+        "category": "liquidity",
+        "severity": "medium",
+        "description": "The company has significant long-term debt and financing obligations including over 41 billion RMB in total borrowings and nearly 14 billion RMB in liabilities to investors.",
+        "evidence_quote": "At December 31, 2025: Borrowings (Total) 41,671,034 ... Liabilities to investors (Total) 13,906,689"
+      }
+    ]
+  }
+}

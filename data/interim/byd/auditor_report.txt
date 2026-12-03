@@ -1,0 +1,689 @@
+Annual Report 2025
+二零二五年年報
+131
+Audit Report
+審計報告
+ 
+ 
+比亞迪股份有限公司全體股東：
+一、 
+審計意見
+我們審計了比亞迪股份有限公司的財務報
+表，包括二零二五年十二月三十一日的合併
+及公司資產負債表，二零二五年度合併及公
+司利潤表、股東權益變動表和現金流量表以
+及相關財務報表附註。
+我們認為，後附的比亞迪股份有限公司的財
+務報表在所有重大方面按照企業會計準則的
+規定編製，公允反映了比亞迪股份有限公司
+二零二五年十二月三十一日的合併及公司的
+財務狀況以及二零二五年度的合併及公司的
+經營成果和現金流量。
+To the Shareholders of BYD Company Limited:
+I. 
+AUDIT OPINION
+We have audited the financial statements of BYD Company 
+Limited which comprise the consolidated and company 
+balance sheets as at 31 December 2025, and the 
+consolidated and company income statements, statements 
+of changes in owners’ equity and cash flow statement 
+for the year ended 31 December 2025, and notes to the 
+financial statements.
+In our opinion, the accompanying financial statements of 
+BYD Company Limited have been prepared in accordance 
+with the PRC Accounting Standards for Business 
+Enterprises (the “PRC ASBEs”) in all material aspects and 
+give a fair view of the consolidated and company financial 
+position of BYD Company Limited as at 31 December 2025 
+and the consolidated and company results of operation 
+and cash flows of BYD Company Limited for 2025.
+Ernst & Young Hua Ming (2026) Shen Zi No. 70013328_H01
+安永華明（2026）審字第70013328_H01號
+BYD Company Limited
+比亞迪股份有限公司
+
+
+132
+BYD Company Limited
+比亞迪股份有限公司
+Audit Report
+審計報告
+ 
+ 
+II. 
+BASIS FOR OPINION
+We conducted our audit in accordance with the Auditing 
+Standards for Certified Public Accountants of China. 
+Our responsibilities under those standards are further 
+described in the section headed “Certified Accountants’ 
+Responsibilities for the Audit of the Financial Statements” 
+of our report. We are independent of BYD Company 
+Limited in accordance with the requirements of China 
+Standard on Independence for Assurance Engagements 
+No.1 – Independence Requirements for Audit and Review 
+Engagements and the Code of Ethics for Chinese Certified 
+Public Accountants, and we have fulfilled our other ethical 
+responsibilities in accordance with these requirements. 
+We have complied with the independence requirements 
+applicable to the audit of public interest entities in 
+conducting our audit. We believe that the audit evidence 
+we have obtained is sufficient and appropriate to provide a 
+basis for our audit opinion.
+III. 
+KEY AUDIT MATTERS
+Key audit matters are those matters that, in our professional 
+judgment, were of most significance in our audit of the 
+financial statements of the current period. These matters 
+were addressed in the context of our audit of the financial 
+statements as a whole and in forming our opinion thereon, 
+and we do not provide a separate opinion on these 
+matters. For each matter below, our description of how our 
+audit addressed the matter is provided in that context.
+We have fulfilled the responsibilities described in the 
+section headed “Certified Accountants’ Responsibilities 
+for the Audit of the Financial Statements” of our report, 
+including those in relation to these matters. Accordingly, 
+our audit included the performance of procedures 
+designed to respond to our assessment of the risks of 
+material misstatement of the financial statements. The 
+results of our audit procedures, including the procedures 
+performed to address the key audit matter below, provide 
+the basis for our audit opinion on the accompanying 
+financial statements as a whole.
+二、 
+形成審計意見的基礎
+我們按照中國註冊會計師審計準則的規定執
+行了審計工作。審計報告的「註冊會計師對
+財務報表審計的責任」部分進一步闡述了我
+們在這些準則下的責任。按照《中國註冊會
+計師獨立性準則第1號—— 財務報表審計和
+審閱業務對獨立性的要求》和中國註冊會計
+師職業道德守則，我們獨立於比亞迪股份有
+限公司，並履行了職業道德方面的其他責
+任。我們在審計中遵循了對公眾利益實體審
+計的獨立性要求。我們相信，我們獲取的審
+計證據是充分、適當的，為發表審計意見提
+供了基礎。
+三、 
+關鍵審計事項
+關鍵審計事項是我們根據職業判斷，認為對
+本期財務報表審計最為重要的事項。這些事
+項的應對以對財務報表整體進行審計並形成
+審計意見為背景，我們不對這些事項單獨發
+表意見。我們對下述每一事項在審計中是如
+何應對的描述也以此為背景。
+我們已經履行了本報告「註冊會計師對財務
+報表審計的責任」部分闡述的責任，包括與
+這些關鍵審計事項相關的責任。相應地，我
+們的審計工作包括執行為應對評估的財務報
+表重大錯報風險而設計的審計程序。我們執
+行審計程序的結果，包括應對下述關鍵審計
+事項所執行的程序，為財務報表整體發表審
+計意見提供了基礎。
+
+
+Annual Report 2025
+二零二五年年報
+133
+Audit Report
+審計報告
+ 
+ 
+Key audit matters:
+How the matter was addressed in the audit:
+關鍵審計事項：
+該事項在審計中是如何應對：
+Revenue recognition
+收入確認
+The operating revenue of BYD Company Limited is mainly 
+from the sales of automobiles and related products and 
+other products, and mobile handset components, assembly 
+and other products. In 2025, BYD Company Limited 
+recorded a revenue of RMB804.0 billion in the consolidated 
+financial statements, representing an increase of RMB26.9 
+billion or 3% as compared to the total revenue in 2024.
+比亞迪股份有限公司的營業收入主要來自於汽車、汽車相關產
+品及其他產品、手機部件、組裝及其他產品。二零二五年度，
+比亞迪股份有限公司合併財務報表中營業收入金額為人民幣
+8,040億元，較二零二四年度增加人民幣269億元，增長率為
+3%。
+The audit procedures performed in relation to the 
+revenue recognition in our audit mainly included:
+我們在審計過程中對收入確認執行的審計程序主要包括：
+• 
+U n d e r s t o o d , a s s e s s e d a n d t e s t e d t h e 
+effectiveness of the design and operation of 
+internal controls related to revenue recognition;
+• 
+了解、評價和測試與營業收入相關的內部控制的設計
+及執行有效性；
+• 
+Obtained main sales contracts, checked and 
+identified the terms and conditions in the 
+contracts which were related to the transfer of 
+control and revenue recognition, and assessed 
+whether the accounting policies on revenue 
+recognition had been compliance with the 
+requirements of with the PRC ASBEs;
+• 
+獲取主要的銷售合同，檢查和識別與控制權轉移及收
+入確認相關的合同條款與條件，評價收入確認的會計
+政策是否符合企業會計準則的要求；
+• 
+Confirmed on a sample basis the current sales 
+with major customers in line with confirmation of 
+accounts receivable, and conducted alternative 
+test on samples without reply;
+• 
+結合應收賬款函證，以抽樣方式向主要客戶函證本期
+銷售額，對未回函的樣本執行替代測試；
+• 
+Selected samples from goods sales around the 
+balance sheet date and checked supporting 
+documents such as outbound delivery orders 
+and logistics documents to assess whether 
+relevant revenue had been recognised during the 
+appropriate accounting period;
+• 
+就資產負債表日前後的銷售商品交易選取樣本，檢查
+出庫單和物流單據等支持性文件，評價相關收入是否
+被記錄於恰當的會計期間；
+
+
+134
+BYD Company Limited
+比亞迪股份有限公司
+Audit Report
+審計報告
+ 
+ 
+Key audit matters:
+How the matter was addressed in the audit:
+關鍵審計事項：
+該事項在審計中是如何應對：
+Taking into consideration that the Group's revenue is 
+material and the variety of customers business types 
+involved, inappropriate recognition of revenue might have 
+a material effect on the financial statements. Therefore, 
+revenue recognition was identified as a key audit matter.
+考慮到本集團收入金額重大且涉及不同類型的客戶以及不同的
+業務類型，收入的不恰當確認對財務報表有重大影響。因此，
+我們將收入確認識別為關鍵審計事項。
+For the disclosures of this accounting policy, 
+significant accounting judgments and estimates, as well 
+as relevant financial statements, please refer to notes 
+III. 24, 25 and 32 and note V.45.
+該會計政策、重大會計判斷和估計以及相關財務報表披露參見
+附註三、24、25、32，以及附註五、45。
+• 
+Selected samples depending on different revenue 
+models, conducted detailed test on revenue 
+recognition and checked supporting documents 
+such as sales orders, outbound delivery orders, 
+logistics records and signed receipts, bank 
+statements, export declarations and sales 
+invoices;
+• 
+根據不同的收入模式，選取樣本，執行收入確認的細
+節測試，檢查銷售訂單、出庫單、物流單、簽收單、
+銀行流水、出口報關單及銷售發票等支持性文件；
+• 
+Conducted analytical review procedures to 
+compare the movements of various revenues 
+and gross profit margins and analyse the 
+reasonableness of the movements;
+• 
+執行分析性複核程序，對比各類別收入及毛利率的變
+動情況，分析收入與毛利率變動的合理性；
+• 
+Checked whether there was any significant 
+reversal of revenue or sales return after the 
+Reporting Period;
+• 
+檢查報告期後是否存在重大收入沖回或大額退貨的情
+況；
+• 
+Reviewed the disclosures of operating revenue in 
+the notes to the consolidated financial statements.
+• 
+複核合併財務報表附註中有關營業收入的披露。
+
+
+Annual Report 2025
+二零二五年年報
+135
+Audit Report
+審計報告
+ 
+ 
+Key audit matters:
+How the matter was addressed in the audit:
+關鍵審計事項：
+該事項在審計中是如何應對：
+ 
+ 
+Expected credit losses on trade receivable and long-
+term receivables
+應收賬款和長期應收款的預期信用損失
+BYD Company Limited recorded a carrying amount of 
+trade receivables of RMB37 billion and a carrying amount 
+of long-term receivables (including the portion due within 
+one year) of RMB24.4 billion as at 31 December 2025 in 
+the consolidated financial statements, which accounted for 
+a significant portion of the total assets in the consolidated 
+financial statements.
+截止二零二五年十二月三十一日，比亞迪股份有限公司合併財
+務報表中應收賬款賬面價值為人民幣370億元，長期應收款（包
+括一年內到期部分）賬面價值為人民幣244億元，對合併財務報
+表總資產而言金額重大。
+BYD Company Limited applied a simplified measurement 
+method which grouped different portfolios based on their 
+risk characteristics, and used a credit risk matrix to assess 
+the expected credit losses of the financial assets above. 
+For an item of trade receivable of significant amount and 
+with objective evidence indicating that the credit risk of 
+such differs significantly from that of other receivables, 
+the expected credit loss is calculated by the difference 
+between the present value of all contractual cash flows 
+related to such trade receivable under the single contract 
+and the present value of all expected cash flows. For 
+other receivables, the management has considered the 
+characteristics of credit risks related to different customers, 
+and assessed the expected credit losses by aging 
+group. Management’s estimate of expected credit losses 
+has taken into consideration all reasonable and reliable 
+information, including the credit ratings of customers, 
+aging of closing balance, existence of disputes and 
+historic payments, as well as forward-looking information in 
+line with expected macro-economic environment and other 
+factors.
+比亞迪股份有限公司運用簡化計量方法，按照風險特徵劃分不
+同組合，採用信用風險矩陣對上述金融資產的預期信用損失進
+行評估。對於單項金額重大且存在客觀證據表明該單項應收款
+項的信用風險與其他應收款項的信用風險有顯著不同的，按照
+該單項合同下應收款項的所有合同現金流量現值與預期收取的
+所有現金流量現值之間的差額計提預期信用損失。對於其他的
+應收款項，管理層考慮了不同客戶的信用風險特徵，以賬齡組
+合為基礎評估預期信用損失。管理層對預期信用損失的估計考
+慮所有合理且有依據的信息，包括客戶信用評級、期末餘額的
+賬齡、是否存在糾紛以及歷史回款情況等信息，還需要結合預
+期宏觀經濟環境等因素考慮前瞻性信息。
+The audit procedures performed in relation to the 
+expected credit losses on trade receivables and long-
+term receivables in our audit mainly included:
+我們在審計過程中對應收賬款和長期應收款的預期信用損失
+執行的審計工作主要包括：
+• 
+U n d e r s t o o d , a s s e s s e d a n d t e s t e d t h e 
+effectiveness of the design and operation of 
+internal controls related to the estimates of 
+expected credit losses on trade receivables and 
+long-term receivables;
+• 
+了解、評價和測試與應收賬款和長期應收款預期信用
+損失估計相關的內部控制設計和運行的有效性；
+• 
+Discussed with management on the groupings 
+of credit risk characteristic and the estimates of 
+expected credit losses, assessed their accuracy 
+based on historical loss rate, and evaluated 
+the reasonableness of management’s expected 
+credit loss model considering current economic 
+conditions;
+• 
+與管理層討論信用風險特徵組合類別的劃分、預期信
+用損失率的估計，根據歷史損失率評估其準確性，並
+結合當前經濟狀況來評價管理層使用的預期信用損失
+模型的合理性；
+
+
+136
+BYD Company Limited
+比亞迪股份有限公司
+Audit Report
+審計報告
+ 
+ 
+Key audit matters:
+How the matter was addressed in the audit:
+關鍵審計事項：
+該事項在審計中是如何應對：
+ 
+ 
+As the groupings of trade receivables and long-term 
+receivables with different credit risk characteristics by 
+management and the estimates of expected credit loss 
+rates involved significant judgements and estimates, the 
+expected credit losses on trade receivables and long-term 
+receivables were identified as a key audit matter.
+管理層對應收賬款和長期應收款不同的信用風險特徵組合類別
+的劃分、預期信用損失率的估計等涉及重大的判斷和估計，因
+此我們將應收賬款和長期應收款的預期信用損失識別為關鍵審
+計事項。
+For the disclosures of this accounting policy, 
+significant accounting judgments and estimates, as well 
+as relevant financial statements, please refer to notes 
+III.10 and 32 and notes V.3 and 11.
+該會計政策、重大會計判斷和估計以及相關財務報表披露參見
+附註三、10、32，以及附註五、3、11。
+• 
+For trade receivable with individual bad debt 
+provision, discussed with management on the 
+reasonableness of identification and analyzed the 
+recoverability of such receivables;
+• 
+對單項計提壞賬準備的應收款項，與管理層討論劃分
+標準的合理性並對該類款項的可回收性進行分析；
+• 
+For trade receivables for which provision for bad 
+debts has been made on group basis by credit 
+risk characteristics, verified the accuracy of the 
+calculation of the receivables’ migration rate, and 
+considered the reasonableness of inputs such as 
+customers’ debt repayment capacity, historical 
+repayment performance, industry-specific and 
+macroeconomic indicators;
+• 
+對按信用風險特徵組合計提壞賬準備的應收款項，檢
+查應收款項遷徙率計算的準確性，考慮客戶償債能
+力、歷史回款情況、行業和宏觀經濟指標等參數的合
+理性；
+• 
+Recalculated the calculation of expected credit 
+losses on trade receivables and long-term 
+receivables, checked the accuracy of the aging 
+of trade receivables and reviewed the amounts of 
+impairment provision;
+• 
+重新測算應收賬款和長期應收款預期信用損失的計算
+過程，檢查應收賬款賬齡的準確性，複核減值準備的
+金額；
+• 
+Checked the subsequent payments, and reviewed 
+supporting documents such as bank statements, 
+bank slips and other supporting documents.
+• 
+檢查期後回款情況，查看銀行對賬單、銀行回單等支
+持性文件。
+
+
+Annual Report 2025
+二零二五年年報
+137
+Audit Report
+審計報告
+ 
+ 
+四、 
+其他信息
+比亞迪股份有限公司管理層對其他信息負
+責。其他信息包括年度報告中涵蓋的信息，
+但不包括財務報表和我們的審計報告。
+我們對財務報表發表的審計意見不涵蓋其他
+信息，我們也不對其他信息發表任何形式的
+鑑證結論。
+結合我們對財務報表的審計，我們的責任是
+閱讀其他信息，在此過程中，考慮其他信息
+是否與財務報表或我們在審計過程中了解到
+的情況存在重大不一致或者似乎存在重大錯
+報。
+基於我們已執行的工作，如果我們確定其他
+信息存在重大錯報，我們應當報告該事實。
+在這方面，我們無任何事項需要報告。
+五、 
+管理層和治理層對財務報表的責任
+管理層負責按照企業會計準則的規定編製財
+務報表，使其實現公允反映，並設計、執行
+和維護必要的內部控制，以使財務報表不存
+在由於舞弊或錯誤導致的重大錯報。
+在編製財務報表時，管理層負責評估比亞迪
+股份有限公司的持續經營能力，披露與持續
+經營相關的事項（如適用），並運用持續經營
+假設，除非計劃進行清算、終止運營或別無
+其他現實的選擇。
+治理層負責監督比亞迪股份有限公司的財務
+報告過程。
+IV. 
+OTHER INFORMATION
+The management of BYD Company Limited are responsible 
+for the other information. The other information comprises 
+the information included in the annual report, other than the 
+financial statements and our auditor’s report thereon.
+Our audit opinion on the financial statements does not 
+cover the other information and we do not express any 
+form of assurance conclusion thereon.
+In connection with our audit of the financial statements, our 
+responsibility is to read the other information and, in doing 
+so, consider whether the other information is materially 
+inconsistent with the financial statements or our knowledge 
+obtained in the audit or otherwise appears to be materially 
+misstated.
+If, based on the work we have performed, we conclude that 
+there is a material misstatement of this other information, 
+we are required to report that fact. We have nothing to 
+report in this regard.
+V. 
+RESPONSIBILITIES OF THE MANAGEMENT AND 
+THE GOVERNANCE BODY FOR THE FINANCIAL 
+STATEMENTS
+The management are responsible for the preparation of 
+the financial statements that give a fair view in accordance 
+with the PRC ASBEs and for the design, execution and 
+maintenance of such internal control as is necessary to 
+enable the preparation of financial statements that are free 
+from material misstatement, whether due to fraud or error.
+In preparing the financial statements, the management 
+are responsible for assessing BYD Company Limited’s 
+ability to continue as a going concern, disclosing, as 
+applicable, matters related to going concern and using the 
+going concern basis of accounting unless there are plans 
+for liquidation or cessation or there are no other realistic 
+alternatives.
+The governance body is responsible for overseeing BYD 
+Company Limited’s financial reporting process.
+
+
+138
+BYD Company Limited
+比亞迪股份有限公司
+Audit Report
+審計報告
+ 
+ 
+VI. 
+CERTIFIED ACCOUNTANT’S RESPONSIBILITIES 
+FOR THE AUDIT OF THE FINANCIAL STATEMENTS
+Our objectives are to obtain reasonable assurance about 
+whether the financial statements as a whole are free from 
+material misstatement, whether due to fraud or error, and 
+to issue an auditor’s report that includes our audit opinion. 
+Reasonable assurance is a high level of assurance, but 
+is not a guarantee that an audit conducted in accordance 
+with audit standards will always detect a material 
+misstatement when it exists. Misstatements can arise from 
+fraud or error and are considered material if, individually 
+or in the aggregate, they could reasonably be expected 
+to influence the economic decisions of users taken on the 
+basis of these financial statements.
+As part of an audit in accordance with audit standards, we 
+exercise professional judgment and maintain professional 
+skepticism throughout the audit. We also:
+(1) 
+Identify and assess the risks of material misstatement 
+of the consolidated financial statements, whether 
+due to fraud or error, design and perform audit 
+procedures responsive to those risks, and obtain 
+audit evidence that is sufficient and appropriate to 
+provide a basis for our audit opinion. The risk of not 
+detecting a material misstatement resulting from 
+fraud is higher than for one resulting from error, 
+as fraud may involve collusion, forgery, intentional 
+omissions, misrepresentations, or the override of 
+internal control.
+(2) 
+Obtain an understanding of internal control relevant 
+to the audit in order to design audit procedures that 
+are appropriate in the circumstances.
+(3) 
+Evaluate the appropriateness of accounting policies 
+used and the reasonableness of accounting 
+estimates and related disclosures made by the 
+management.
+六、 
+註冊會計師對財務報表審計的責任
+我們的目標是對財務報表整體是否不存在由
+於舞弊或錯誤導致的重大錯報獲取合理保
+證，並出具包含審計意見的審計報告。合理
+保證是高水平的保證，但並不能保證按照審
+計準則執行的審計在某一重大錯報存在時總
+能發現。錯報可能由於舞弊或錯誤導致，如
+果合理預期錯報單獨或匯總起來可能影響財
+務報表使用者依據財務報表作出的經濟決
+策，則通常認為錯報是重大的。
+在按照審計準則執行審計工作的過程中，我
+們運用了職業判斷，並保持職業懷疑。同
+時，我們也執行以下工作：
+(1) 
+識別和評估由於舞弊或錯誤導致的財
+務報表重大錯報風險，設計和實施審
+計程序以應對這些風險，並獲取充
+分、適當的審計證據，作為發表審計
+意見的基礎。由於舞弊可能涉及串
+通、偽造、故意遺漏、虛假陳述或凌
+駕於內部控制之上，未能發現由於舞
+弊導致的重大錯報的風險高於未能發
+現由於錯誤導致的重大錯報的風險。
+(2) 
+了解與審計相關的內部控制，以設計
+恰當的審計程序。
+(3) 
+評價管理層選用會計政策的恰當性和
+作出會計估計及相關披露的合理性。
+
+
+Annual Report 2025
+二零二五年年報
+139
+Audit Report
+審計報告
+ 
+ 
+(4) 
+Conclude on the appropriateness of management’s 
+use of the going concern basis of accounting and, 
+based on the audit evidence obtained, whether 
+a material uncertainty exists related to events or 
+conditions that may cast significant doubt on BYD 
+Company Limited’s ability to continue as a going 
+concern. If we conclude that a material uncertainty 
+exists, we are required to draw attention in our 
+auditor’s report to the related disclosures in the 
+financial statements or, if such disclosures are 
+inadequate, to issue a qualified opinion. Our 
+conclusions are based on the audit evidence 
+obtained up to the date of our auditor’s report. 
+However, future events or conditions may cause 
+BYD Company Limited to cease to continue as a 
+going concern.
+(5) 
+Evaluate the overall presentation, structure and 
+content of the financial statements, including the 
+disclosures, and whether the financial statements 
+represent the underlying transactions and events in 
+a manner that achieves fair presentation.
+(6) 
+Obtain sufficient and appropriate audit evidence 
+regarding the financial information of the entities or 
+business activities within BYD Company Limited to 
+express an audit opinion on the financial statements. 
+We are responsible for the direction, supervision 
+and performance of the group audit. We remain 
+solely responsible for our audit opinion.
+We communicate with the governance body regarding, 
+among other matters, the planned scope and timing of 
+the audit and significant audit findings, including any 
+significant deficiencies in internal control that we identify 
+during our audit.
+We also provide the governance body with a statement 
+that we have complied with relevant ethical requirements 
+regarding independence and to communicate with them 
+all relationships and other matters that may reasonably 
+be thought to bear on our independence, and where 
+applicable, related safeguards.
+(4) 
+對管理層使用持續經營假設的恰當性
+得出結論。同時，根據獲取的審計證
+據，就可能導致對比亞迪股份有限公
+司持續經營能力產生重大疑慮的事項
+或情況是否存在重大不確定性得出結
+論。如果我們得出結論認為存在重大
+不確定性，審計準則要求我們在審計
+報告中提請報表使用者注意財務報表
+中的相關披露；如果披露不充分，
+我們應當發表非無保留意見。我們的
+結論基於截至審計報告日可獲得的
+信息。然而，未來的事項或情況可能
+導致比亞迪股份有限公司不能持續經
+營。
+(5) 
+評價財務報表的總體列報（包括披
+露）、結構和內容，並評價財務報表
+是否公允反映相關交易和事項。
+(6) 
+就比亞迪股份有限公司中實體或業務
+活動的財務信息獲取充分、適當的審
+計證據，以對財務報表發表審計意
+見。我們負責指導、監督和執行集團
+審計，並對審計意見承擔全部責任。
+我們與治理層就計劃的審計範圍、時間安排
+和重大審計發現等事項進行溝通，包括溝通
+我們在審計中識別出的值得關注的內部控制
+缺陷。
+我們還就已遵守與獨立性相關的職業道德要
+求向治理層提供聲明，並與治理層溝通可能
+被合理認為影響我們獨立性的所有關係和其
+他事項，以及相關的防範措施（如適用）。
+
+
+140
+BYD Company Limited
+比亞迪股份有限公司
+Audit Report
+審計報告
+ 
+ 
+From the matters communicated with the governance body, 
+we determine those matters that were of most significance 
+in the audit of the financial statements of the current period 
+and are therefore the key audit matters. We describe these 
+matters in our auditor’s report unless law or regulation 
+precludes public disclosure about the matter or when, in 
+extremely rare circumstances, we determine that a matter 
+should not be communicated in our audit report because 
+the adverse consequences of doing so would reasonably 
+be expected to outweigh the public interest benefits of 
+such communication.
+Ernst & Young Hua Ming LLP
+PRC certified public accountant:
+Li Jianguang (李劍光)
+(Partner in charge)
+PRC certified public accountant: 
+Hu Die (胡蝶)
+Beijing, the PRC
+27 March 2026
+從與治理層溝通過的事項中，我們確定哪些
+事項對本期財務報表審計最為重要，因而構
+成關鍵審計事項。我們在審計報告中描述這
+些事項，除非法律法規禁止公開披露這些事
+項，或在極少數情形下，如果合理預期在審
+計報告中溝通某事項造成的負面後果超過在
+公眾利益方面產生的益處，我們確定不應在
+審計報告中溝通該事項。
+安永華明會計師事務所（特殊普通合夥）
+中國註冊會計師：
+李劍光
+（項目合夥人）
+中國註冊會計師：
+胡蝶
+中國北京
+二零二六年三月二十七日
