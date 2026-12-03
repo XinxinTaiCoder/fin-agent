@@ -142,12 +142,14 @@ fin-agent/
 
 | 决策项 | 选择 | 理由 |
 |---|---|---|
-| LLM 提供方 | **混合方案**：通义千问 Qwen（主力，复杂推理/抽取） + 智谱 GLM via Z.ai（轻量任务，永久免费） | **Anthropic 的 Supported Regions Policy 已于 2026-11-12 生效，明确将中国大陆、香港、澳门排除在 Claude.ai / API / 开发者平台之外**（不仅是网络连通性问题，账号/公司主体注册地也在限制范围内），Claude 对本项目"中美港三地均可用"的要求已不可行。Qwen 国际版由阿里云新加坡主体运营，不经大陆路由，海外可用国际信用卡开通，大陆/香港也能直连，天然满足三地覆盖，中文财报理解能力强，但免费额度只有90天试用。智谱的 GLM-4-Flash 系列是**永久免费**（非限时赠金，仅限速率），国际版 Z.ai 从美国/全球可直连且无需中国手机号，大陆/香港用智谱官方端点同样免费；因此把财报结构化抽取、指标计算、风险推理这类复杂任务交给 Qwen，把问答路由、准则讲解、格式化输出这类轻量任务交给 GLM-4-Flash，整体成本趋近于零又不牺牲核心分析质量。DeepSeek 可作为推理类任务的备选 provider |
+| LLM 提供方 | **Google Gemini**（`gemini-2.5-flash`，OpenAI 兼容接口） | Qwen 90天免费额度、GLM"永久免费"层、DeepSeek 新用户赠金，实测后均不可靠（GLM 持续限流超时超过一天；Qwen 账号卡在"模型未开通"；DeepSeek 赠金未到账，用户明确不愿付费）。鉴于预算为零，改为**把部署范围缩小到美国+新加坡**（放弃大陆/香港直连），从而可以使用 Gemini 的免费层——真正永久免费、不用绑卡，速度和稳定性远超前述方案（单次调用5-10秒 vs GLM的5-15分钟）。这是预算驱动的妥协，不是永久定案：用户原始需求是中美港三地可用，若后续要恢复大陆覆盖，需要重新切回 Qwen（账号问题解决后）或其他中国厂商模型 |
 | Agent 编排框架 | LangChain + LangGraph | 模型层解耦（通过 `langchain-openai` 的 OpenAI 兼容接口对接 Qwen/DeepSeek），日后更换或叠加 provider 不需要重写 Agent 逻辑；LangGraph 的显式状态图也更适合 Ingestion→Extraction→Metrics→Risk→QA 这种多 Agent 流水线，并带 LangSmith 可观测性 |
 | 前端 | Next.js 独立网页应用 | 面向长期产品化，支持对话式问答、公司对比看板、风险信号面板等更完整的交互；后端 FastAPI + 前端 Next.js 的经典分离架构 |
 | GitHub 仓库 | 公开仓库 `fin-agent`（账号 XinxinTaiCoder） | 作为作品集/Demo 对外展示 |
 
-> 历史记录：项目最初计划使用 Claude API + 后端架在香港/美国节点规避大陆直连问题；但 Anthropic 2026-11-12 新政策把香港/澳门也一并排除，这条路径不再可行，因此切换主力模型为 Qwen。这也验证了"模型层与 Agent 编排逻辑解耦"这一架构决策的价值——切换 provider 只改了 `requirements.txt` 和 `.env.example`，无需改动 Agent 设计。
+> 历史记录：Claude（被 Anthropic 2026-11-12 新政策排除）→ Qwen+GLM 混合方案（实测均不可靠）→ Gemini（当前，US+SG 范围）。每次切换都只改了 `.env`/`requirements.txt`，没动 Agent 逻辑——这正是"模型层与 LangGraph 编排解耦"这个架构决策的价值所在。
+>
+> 嵌入模型：Gemini 的 OpenAI 兼容接口不支持 `/embeddings`（实测多个模型名均返回 501），RAG 向量化改用 Chroma 内置的本地 ONNX 模型（all-MiniLM-L6-v2），完全离线、零成本、不占用任何 API 配额。
 
 ## 7. 风险与注意事项
 
@@ -158,4 +160,4 @@ fin-agent/
 - **数据更新频率**：示例固定使用 2025 年报，后续若要支持"自动获取最新财报"，需处理财报发布时间差、补充数据的增量更新。
 
 ---
-下一步：M0 收尾（`requirements.txt`、GitHub 仓库创建与推送），随后从 M1（财报解析与结构化抽取）开始逐步实现。
+进度：M0-M4 已完成（技术选型、三家公司财报抽取与结构化、指标计算、风险信号识别、RAG 问答 chatbot + 会计准则讲解知识库）。下一步 M5（Agent 编排收尾 + Next.js 前端）。

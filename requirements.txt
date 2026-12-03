@@ -1,11 +1,16 @@
 # LLM / Agent orchestration
-# Qwen (通义千问, primary) + GLM via Z.ai (secondary, free tier) — both OpenAI-compatible
-# endpoints via langchain-openai, so no per-provider SDK needed. Anthropic's Supported
-# Regions Policy (effective 2026-11-12) excludes mainland China, Hong Kong and Macau,
-# so Claude is not viable for this project's CN/HK/US coverage.
+# All providers (Qwen, GLM, DeepSeek, Gemini) go through langchain-openai's
+# OpenAI-compatible client — no per-provider SDK needed, see .env.example
+# for which provider is actually configured and why (it has changed more
+# than once: see docs/DESIGN.md).
 langchain>=0.3.0
 langgraph>=0.2.0
 langchain-openai>=0.2.0
+# Chatbot agent uses this instead of langchain-openai for Gemini — the
+# OpenAI-compat endpoint doesn't round-trip thought_signature across a
+# multi-turn tool-calling loop, which the native integration handles
+# correctly. The extraction pipeline's single-turn calls are unaffected.
+langchain-google-genai>=2.0.0
 
 # API backend
 fastapi>=0.115.0
@@ -23,6 +28,7 @@ pyyaml>=6.0.2
 
 # RAG / vector store
 chromadb>=0.5.0
+langchain-text-splitters>=0.3.0
 
 # HTTP (data source fetchers: SEC EDGAR, cninfo, HKEXnews)
 httpx>=0.27.0

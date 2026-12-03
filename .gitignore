@@ -20,6 +20,7 @@ data/raw/**/*.xml
 *.sqlite3
 *.faiss
 .chroma/
+data/vectorstore/
 
 # OS / editor
 .DS_Store

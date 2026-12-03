@@ -16,16 +16,16 @@
 
 ## 技术栈
 
-- **LLM**：通义千问 Qwen（主力，复杂推理/抽取） + 智谱 GLM-4-Flash via Z.ai（轻量任务，永久免费）— 均为 OpenAI 兼容接口，中国大陆/香港/美国均可直连
+- **LLM**：Google Gemini（`gemini-2.5-flash`，免费层，部署范围美国/新加坡）— 曾尝试 Qwen/GLM/DeepSeek，详见 `docs/DESIGN.md` 第6节的切换记录
 - **Agent 编排**：LangChain + LangGraph
 - **后端**：FastAPI
 - **前端**：Next.js
 - **财报解析**：PyMuPDF / pdfplumber
-- **向量检索（RAG）**：Chroma
+- **向量检索（RAG）**：Chroma（本地 ONNX embedding，零成本），问答 Agent 用 `langchain-google-genai`（原生 Gemini 工具调用，OpenAI 兼容层不支持多轮 tool call）
 
 ## 开发状态
 
-项目初始化中，详见 `docs/DESIGN.md` 中的实施路线图（M0 ~ M6）。
+M0-M4 已完成：技术选型、三家公司财报抽取与结构化、指标计算、风险信号识别（量化规则 + LLM语义扫描）、RAG 问答 chatbot + 会计准则讲解知识库。详见 `docs/DESIGN.md` 中的实施路线图（M0 ~ M6）。
 
 ## 目录结构
 
