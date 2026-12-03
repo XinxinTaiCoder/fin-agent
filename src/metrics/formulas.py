@@ -15,14 +15,17 @@ def compute_ratios(facts: dict[str, float]) -> dict[str, Optional[float]]:
     Missing inputs yield None for the dependent ratios rather than raising,
     since not every company reports every canonical field.
     """
+    # Prefer the figure attributable to parent-company shareholders (the
+    # conventional basis for margins/ROE/EPS) over the fully consolidated
+    # figure that also includes non-controlling interests' share.
     revenue = facts.get("revenue")
     gross_profit = facts.get("gross_profit")
     operating_income = facts.get("operating_income")
-    net_income = facts.get("net_income") or facts.get("net_income_attributable_to_parent")
+    net_income = facts.get("net_income_attributable_to_parent") or facts.get("net_income")
     rd_expense = facts.get("rd_expense")
 
     total_assets = facts.get("total_assets")
-    total_equity = facts.get("total_equity") or facts.get("total_equity_attributable_to_parent")
+    total_equity = facts.get("total_equity_attributable_to_parent") or facts.get("total_equity")
     total_liabilities = facts.get("total_liabilities")
     current_assets = facts.get("total_current_assets")
     current_liabilities = facts.get("total_current_liabilities")

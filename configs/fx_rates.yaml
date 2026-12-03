@@ -1,0 +1,23 @@
+# Exchange rates, quoted as "units of foreign currency per 1 USD".
+#
+# Two rates per year because companies translate foreign-currency figures
+# differently depending on whether the figure is a flow (income statement /
+# cash flow statement, covering a period) or a point-in-time balance:
+#   - "average": full-year average rate -> use for income statement / cash
+#     flow statement figures (a flow accumulated over the year)
+#   - "period_end": spot rate as of fiscal year end -> use for balance sheet
+#     figures (a snapshot at one date)
+#
+# Source: 2025 full-year average and Dec-31-2025 spot rates, cross-checked
+# across public FX data aggregators (exchange-rates.org, poundsterlinglive.com,
+# liverates.io) as of the time this file was written. These are reference
+# rates for comparability across companies, not for precise financial
+# reporting — refresh if used for anything beyond this project's demo.
+rates:
+  CNY:
+    2025:
+      average: 7.1878
+      period_end: 7.0010
+    2024:
+      average: 7.1954
+      period_end: 7.2994

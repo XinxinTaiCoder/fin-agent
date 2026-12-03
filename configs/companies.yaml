@@ -5,6 +5,7 @@ tesla:
   ticker: "NASDAQ:TSLA"
   standard: "US GAAP"
   currency: "USD"
+  unit_multiplier: 1000000  # statements are "in millions"
   fiscal_year: 2025
   report_type: "10-K"
   language: "en"
@@ -23,6 +24,7 @@ xiaomi:
   ticker: "HKEX:1810"
   standard: "HKFRS"
   currency: "CNY"
+  unit_multiplier: 1000  # statements are in RMB'000
   fiscal_year: 2025
   report_type: "Annual Report"
   language: "en"
@@ -40,6 +42,7 @@ byd:
   ticker: "SZ:002594 / HK:1211"
   standard: "CAS"
   currency: "CNY"
+  unit_multiplier: 1000  # statements are in RMB'000
   fiscal_year: 2025
   report_type: "Annual Report"
   language: "en/zh-Hant"  # bilingual English + Traditional Chinese (HKEX H-share filing)

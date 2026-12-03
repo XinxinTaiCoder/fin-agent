@@ -1,0 +1,42 @@
+# Deterministic financial risk rules, evaluated against the ratios computed
+# by src/metrics/formulas.py. Thresholds are reasonable defaults, not
+# universal truths — tune per industry if this grows beyond the NEV demo.
+
+low_current_ratio:
+  threshold: 1.0
+  severity: high
+  description: "流动比率低于1，短期偿债能力存疑"
+
+low_quick_ratio:
+  threshold: 1.0
+  severity: medium
+  description: "速动比率低于1，剔除存货后的短期偿债能力偏弱"
+
+high_debt_to_assets:
+  threshold: 0.7
+  severity: high
+  description: "资产负债率超过70%，财务杠杆偏高"
+
+weak_cfo_to_net_income:
+  threshold: 0.5
+  severity: medium
+  description: "经营活动现金流/净利润低于0.5，盈利质量存疑（利润未能有效转化为现金）"
+
+negative_free_cash_flow:
+  severity: medium
+  description: "自由现金流为负（经营现金流不足以覆盖资本开支）"
+
+revenue_decline_yoy:
+  threshold: 0.0
+  severity: medium
+  description: "营业收入同比下滑"
+
+net_income_decline_yoy:
+  threshold: -0.20
+  severity: high
+  description: "净利润同比下滑超过20%"
+
+gross_margin_drop_yoy:
+  threshold: -0.03
+  severity: medium
+  description: "毛利率同比下降超过3个百分点"
