@@ -1,4 +1,6 @@
 import json
+import threading
+import time
 from unittest.mock import patch
 
 from fastapi.testclient import TestClient
@@ -56,6 +58,26 @@ def test_chat_retries_once_when_gemini_is_overloaded():
     assert types == ["token", "reset", "token", "done"]
 
 
+def test_stalled_model_call_times_out_and_frees_the_slot():
+    release = threading.Event()
+
+    def stall(_):
+        yield {"type": "token", "text": "开始"}
+        release.wait(5)  # stands in for a network call that never returns
+
+    with patch.object(main, "stream_chat", stall), patch.object(main, "ANSWER_DEADLINE_SECONDS", 0.5):
+        started = time.monotonic()
+        events = _events(_ask())
+        elapsed = time.monotonic() - started
+    release.set()
+    assert events[0] == {"type": "token", "text": "开始"}
+    assert events[-1] == {"type": "error", "message": "回答超时，请稍后重试。"}
+    assert elapsed < 3
+    # The concurrency slot was released despite the stuck call.
+    for _ in range(3):
+        assert main.guard.concurrency.acquire(blocking=False)
+
+
 def test_chat_rejects_bad_input():
     assert _ask("").status_code == 422
     assert client.post("/api/chat", json={"messages": []}).status_code == 422
@@ -72,6 +94,8 @@ if __name__ == "__main__":
     test_chat_reports_rate_limit_without_leaking_details()
     setup_function()
     test_chat_retries_once_when_gemini_is_overloaded()
+    setup_function()
+    test_stalled_model_call_times_out_and_frees_the_slot()
     setup_function()
     test_chat_rejects_bad_input()
     print("all tests passed")

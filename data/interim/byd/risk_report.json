@@ -71,11 +71,88 @@
     "going_concern_doubt": false,
     "material_weakness": false,
     "key_audit_matters": [
-      "Revenue recognition",
-      "Expected credit losses on trade receivable and long-term receivables"
+      "收入确认（Revenue recognition）",
+      "应收账款和长期应收款的预期信用损失（Expected credit losses on trade receivable and long-term receivables）"
     ],
     "notable_disclosures": [],
-    "summary": "The auditors issued an unqualified (clean) opinion, confirming that BYD Company Limited's financial statements give a fair view in accordance with PRC Accounting Standards. The report highlights revenue recognition and expected credit losses on trade and long-term receivables as key audit matters."
+    "summary": "审计机构对比亚迪股份有限公司二零二五年度财务报表出具了标准的无保留意见（Unqualified opinion），认为财务报表在所有重大方面公允反映了公司的财务状况及经营成果。关键审计事项聚焦于营业收入确认以及应收账款和长期应收款的预期信用损失（Expected credit losses）。"
   },
-  "narrative_signals": {}
+  "narrative_signals": {
+    "financial_review": [
+      {
+        "category": "profitability",
+        "severity": "medium",
+        "description": "由于产品结构变化导致毛利率下滑，母公司权益持有人应占利润较去年同期下降18.97%。",
+        "evidence_quote": "母公司權益持有人應佔溢利較去年同期下降18.97%，主要為產品結構變化導致毛利率下滑。",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "liquidity",
+        "severity": "high",
+        "description": "购买商品、接受劳务支付的现金增加，导致年内经营现金流入由二零二四年的约人民币133,454百万元大幅降至约人民币59,136百万元。",
+        "evidence_quote": "本集團期內現金流入減少主要是購買商品、接受勞務支付的現金增加所致。",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "liquidity",
+        "severity": "high",
+        "description": "总借贷规模显着上升，于二零二五年十二月三十一日总借贷约为人民币113,435百万元，其中约人民币47,732百万元须于一年期内偿还。",
+        "evidence_quote": "於二零二五年十二月三十一日的總借貸包括全部銀行貸款及債券，約為人民幣113,435百萬元，而二零二四年十二月三十一日的總借貸包括銀行貸款，約為人民幣28,584百萬元。",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "supply_chain",
+        "severity": "medium",
+        "description": "海外业务增加及海运周期长导致存货平均余额增幅大于营业成本增幅，存货周转期由二零二四年的约61天延长至约72天。",
+        "evidence_quote": "存貨週轉期約為72天，二零二四年約為61天，變化的主要原因為海外業務增加，海運周期長，導致存貨平均餘額的同期增幅比營業成本的同期增幅大。",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "credit_risk",
+        "severity": "medium",
+        "description": "由于银行承兑汇票出票保证金以及信用保证金和投标保证金等增加，受限货币资金规模显着扩大。",
+        "evidence_quote": "於二零二五年十二月三十一日，賬面價值為人民幣2,029,690千元（二零二四年十二月三十一日：0）的貨幣資金作為銀行承兌匯票出票保證金，另有人民幣4,667,860千元（二零二四年十二月三十一日：人民幣 204,057千元）的貨幣資金作為信用保證金、投標保證金及其他受限性質而受限。",
+        "quote_verified": true,
+        "numbers_verified": true
+      }
+    ],
+    "financial_risk_note": [
+      {
+        "category": "customer_concentration",
+        "severity": "medium",
+        "description": "于二零二五年十二月三十一日，本集团应收账款和合同资产合计余额的最大客户及前五大客户分别占总额的6%及16%。",
+        "evidence_quote": "6% (31 December 2024: 23%) and 16% (31 December 2024: 32%) of the total balance of the Group’s trade receivables and contract assets were due from the Group’s customer and five customers with the largest book value of trade receivables and contract assets, respectively.",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "liquidity",
+        "severity": "high",
+        "description": "截至二零二五年十二月三十一日，本集团按未折现合同现金流量计算的金融负债合计达469,675,430千元，其中1年以内到期的金融负债为383,612,113千元。",
+        "evidence_quote": "383,612,113",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "fx_exposure",
+        "severity": "medium",
+        "description": "在其他变量不变的假设下，若人民币对美元升值或贬值5%，将导致二零二五年净利润及股东权益产生1,293,332千元的变动。",
+        "evidence_quote": "RMB weakens against USD 人民幣對美元貶值 5% 1,293,332 – 1,293,332",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "credit_risk",
+        "severity": "low",
+        "description": "本集团通过抵销协议对金融资产和负债进行净额列示，于二零二五年十二月三十一日抵销的应收账款及应付账款金额均为15,052,742千元。",
+        "evidence_quote": "(15,052,742)",
+        "quote_verified": true,
+        "numbers_verified": true
+      }
+    ]
+  }
 }

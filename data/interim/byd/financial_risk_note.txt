@@ -1,0 +1,1036 @@
+312
+BYD Company Limited
+比亞迪股份有限公司
+RMB’000
+人民幣千元
+Notes to Financial Statements
+財務報表附註
+X. 
+RISKS ASSOCIATED WITH FINANCIAL INSTRUMENTS
+1. 
+Offsetting of financial instruments
+The Group has entered into a netting agreement on trade 
+receivables. According to the agreement, the Group has 
+the legal right to offset all or part of the amount due to 
+creditors with the amount due from such creditors.
+Financial assets that are offset and financial assets subject 
+to the enforceable master netting agreement or similar 
+agreements are as follows:
+2025
+2024
+十、 
+與金融工具相關的風險
+1. 
+金融工具抵銷
+本集團就應收賬款簽訂了淨額結算協議。根
+據該協議，本集團具有應收債權人的金額全
+部或部分抵銷應付債權人的金額的法定權
+利。
+抵銷的金融資產以及遵循可執行的總互抵協
+議或類似協議下的金融資產如下：
+二零二五年
+Total recognised 
+financial assets
+Total recognised 
+financial assets 
+that are offset
+Net amount 
+listed in the 
+balance sheet
+已確認金融
+資產的總額
+抵銷的已確認
+金融資產的總額
+資產負債
+表中列示的淨額
+ 
+ 
+ 
+Trade receivables
+應收賬款
+15,125,856
+(15,052,742)
+73,114
+ 
+ 
+ 
+二零二四年
+Total recognised 
+financial assets
+Total recognised 
+financial assets 
+that are offset
+Net amount 
+listed in the 
+balance sheet
+已確認金融
+資產的總額
+抵銷的已確認
+金融資產的總額
+資產負債
+表中列示的淨額
+Trade receivables
+應收賬款
+19,079,551
+(18,850,783)
+228,768
+
+
+Annual Report 2025
+二零二五年年報
+313
+RMB’000
+人民幣千元
+Notes to Financial Statements
+財務報表附註
+X. 
+RISKS ASSOCIATED WITH FINANCIAL INSTRUMENTS 
+(CONTINUED)
+1. 
+Offsetting of financial instruments (continued)
+Financial liabilities that are offset and financial liabilities 
+subject to the enforceable master netting agreement or 
+similar agreements are as follows:
+2025
+2024
+2. 
+Risks of financial instruments
+Financial risk management objectives and policies
+The Group’s daily activities expose it to the risks of a 
+variety of financial instruments, mainly including credit 
+risk, liquidity risk and market risk. The Group’s accounting 
+policies on derivatives are set out in Note III.10 to the 
+financial statements.
+(1) 
+Credit risk
+The Group only trades with recognised and 
+creditworthy third parties. It is the Group’s policy 
+that all customers who wish to trade on credit terms 
+are subject to credit verification procedures. In 
+addition, receivable balances and contract assets 
+are monitored on an ongoing basis to ensure that 
+the Group is not exposed to significant bad debt 
+risk. For transactions that are not denominated in 
+the bookkeeping base currency of the relevant 
+operating unit, the Group does not offer credit terms 
+without the special approval of its credit control 
+department.
+十、 
+與金融工具相關的風險（續）
+1. 
+金融工具抵銷（續）
+抵銷的金融負債以及遵循可執行的總互抵協
+議或類似協議下的金融負債如下：
+二零二五年
+Total recognised 
+financial liabilities
+Total recognised 
+financial liabilities 
+that are offset
+Net amount 
+listed in the 
+balance sheet
+已確認金融
+抵銷的已確認
+資產負債
+負債的總額
+金融負債的總額
+表中列示的淨額
+ 
+ 
+ 
+Trade payables
+應付賬款
+15,164,196
+(15,052,742)
+111,454
+ 
+ 
+ 
+二零二四年
+Total recognised 
+financial liabilities
+Total recognised 
+financial liabilities 
+that are offset
+Net amount 
+listed in the 
+balance sheet
+已確認金融
+抵銷的已確認
+資產負債
+負債的總額
+金融負債的總額
+表中列示的淨額
+Trade payables
+應付賬款
+18,978,209
+(18,850,783)
+127,426
+2. 
+金融工具風險
+金融風險管理目標及政策
+本集團在日常活動中面臨各種金融工具的風
+險，主要包括信用風險、流動性風險及市場
+風險。本集團有關衍生工具的會計政策載於
+財務報表附註三、10。
+(1) 
+信用風險
+本集團僅與經認可的、信譽良好的第
+三方進行交易。按照本集團的政策，
+需對所有要求採用信用方式進行交易
+的客戶進行信用審核。另外，本集團
+對應收賬款以及合同資產餘額進行持
+續監控，以確保本集團不致面臨重大
+壞賬風險。對於未採用相關經營單位
+的記賬本位幣結算的交易，除非本集
+團信用控制部門特別批准，否則本集
+團不提供信用交易條件。
+
+
+314
+BYD Company Limited
+比亞迪股份有限公司
+RMB’000
+人民幣千元
+Notes to Financial Statements
+財務報表附註
+X. 
+RISKS ASSOCIATED WITH FINANCIAL INSTRUMENTS 
+(CONTINUED)
+2. 
+Risks of financial instruments (continued)
+(1) 
+Credit risk (continued)
+Since monetary funds, receivables financing and 
+derivative financial instruments are placed with 
+creditworthy banks with high credit ratings, the 
+credit risk of these financial instruments is relatively 
+low.
+The Group’s other financial assets comprise 
+monetary funds, trade receivables, other receivables 
+and long-term receivables. The credit risk of 
+such financial assets and contract assets arises 
+from default of the counterparty, with a maximum 
+exposure equalling to the carrying amounts of these 
+instruments. The Group also faces credit risk due 
+to the provision of financial guarantees, details of 
+which are disclosed in Note XIV.2.
+Since the Group only trades with recognised and 
+creditworthy third parties, there is no requirement 
+for collateral. Credit risk management is centralized 
+according to customers/counterparties, geographic 
+regions and industries. As at 31 December 2025, 
+the Group had certain concentrations of credit risk 
+as 6% (31 December 2024: 23%) and 16% (31 
+December 2024: 32%) of the total balance of the 
+Group’s trade receivables and contract assets were 
+due from the Group’s customer and five customers 
+with the largest book value of trade receivables and 
+contract assets, respectively. The Group did not 
+hold any collateral or credit enhancements for the 
+balance of trade receivables or contract assets.
+十、 
+與金融工具相關的風險（續）
+2. 
+金融工具風險（續）
+(1) 
+信用風險（續）
+由於貨幣資金、應收款項融資和衍生
+金融工具的交易對手是聲譽良好並擁
+有較高信用評級的銀行，這些金融工
+具信用風險較低。
+本集團其他金融資產包括貨幣資金、
+應收賬款、其他應收款及長期應收
+款，這些金融資產以及合同資產的信
+用風險源自交易對方違約，最大風險
+敞口等於這些工具的賬面價值。本集
+團還因提供財務擔保而面臨信用風
+險，詳見附註十四、2中披露。
+由於本集團僅與經認可的且信譽良好
+的第三方進行交易，所以無需擔保
+物。信用風險集中按照客戶╱交易對
+手、地理區域和行業進行管理。於二
+零二五年十二月三十一日，本集團具
+有特定信用風險集中，本集團應收賬
+款和合同資產合計餘額的6%（二零二
+四年十二月三十一日：23%）及16%
+（二零二四年十二月三十一日：32%）
+分別來源於應收賬款和合同資產合計
+餘額最大客戶及前五大客戶。本集團
+對應收賬款或合同資產餘額未持有任
+何擔保物或其他信用增級。
+
+
+Annual Report 2025
+二零二五年年報
+315
+RMB’000
+人民幣千元
+Notes to Financial Statements
+財務報表附註
+X. 
+RISKS ASSOCIATED WITH FINANCIAL INSTRUMENTS 
+(CONTINUED)
+2. 
+Risks of financial instruments (continued)
+(1) 
+Credit risk (continued)
+Criteria for judging significant increase in credit risk
+The Group assesses whether or not the credit risk 
+of the relevant financial instruments has increased 
+significantly since the initial recognition at each 
+balance sheet date. The Group adopts overdue 
+period of more than 30 days or significant changes 
+in one or more of the following indicators as the 
+principal criterion for judging whether the credit 
+risk has increased significantly: material adverse 
+changes in the business environment which the 
+debtor is subject to and the debtor’s internal and 
+external credit ratings, actual or expected operating 
+results.
+Definition of credit-impaired assets
+The Group adopts overdue period of more than 
+90 days as the principal criterion for judging 
+whether credit impairment has incurred. But the 
+Group would also recognise credit impairment in 
+some circumstances where internal or external 
+information indicates that the contract value cannot 
+be fully recovered without considering any credit 
+enhancement held.
+The credit impairment on a financial asset may 
+be caused by the combined effect of multiple 
+events and may not be necessarily due to a single 
+identifiable event.
+Credit risk exposures
+For the credit risk exposures to trade receivables, 
+other receivables, contract assets and long-term 
+receivables, please refer to the disclosure in Note 
+V.3, Note V.5, Note V.8 and Note V.11.
+十、 
+與金融工具相關的風險（續）
+2. 
+金融工具風險（續）
+(1) 
+信用風險（續）
+信用風險顯著增加判斷標準
+本集團在每個資產負債表日評估相關
+金融工具的信用風險自初始確認後是
+否已顯著增加。本集團判斷信用風險
+顯著增加的主要標準為逾期天數超過
+30日，或者以下一個或多個指標發生
+顯著變化：債務人所處的經營環境、
+內外部信用評級、實際或預期經營成
+果出現重大不利變化等。
+已發生信用減值資產的定義
+本集團判斷已發生信用減值的主要標
+準為逾期天數超過90日，但在某些情
+況下，如果內部或外部信息顯示，在
+考慮所持有的任何信用增級之前，可
+能無法全額收回合同金額，本集團也
+會將其視為已發生信用減值。
+金融資產發生信用減值，有可能是多
+個事件的共同作用所致，未必是可單
+獨識別的事件所致。
+信用風險敞口
+應收賬款、其他應收款、合同資產、
+長期應收款的信用風險敞口詳見附註
+五、3，附註五、5，附註五、8，附
+註五、11的披露。
+
+
+316
+BYD Company Limited
+比亞迪股份有限公司
+RMB’000
+人民幣千元
+Notes to Financial Statements
+財務報表附註
+X. 
+RISKS ASSOCIATED WITH FINANCIAL INSTRUMENTS 
+(CONTINUED)
+2. 
+Risks of financial instruments (continued)
+(2) 
+Liquidity risk
+The Group’s objective is to maintain balance 
+between sustainability and flexibility of financing 
+through the use of multiple financing channels. 
+The Group finances business operation by funds 
+acquired by operating activities and borrowings.
+The maturity analysis of financial liabilities based on 
+undiscounted contractual cash flow is summarised 
+as follows:
+31 December 2025
+31 December 2024
+十、 
+與金融工具相關的風險（續）
+2. 
+金融工具風險（續）
+(2) 
+流動性風險
+本集團的目標是運用多種融資手段、
+以保持融資的持續性與靈活性的平
+衡。本集團通過經營和借款等產生的
+資金為經營融資。
+下表概括了金融負債按未折現的合同
+現金流量所作的到期期限分析：
+二零二五年十二月三十一日
+Within 1 year
+1 to 5 years
+Over 5 years
+Total
+Financial Liability
+金融負債
+1年以內
+1年至5年
+5年以上
+合計
+ 
+ 
+ 
+ 
+Bank borrowings and other secured 
+ borrowings
+銀行借款及其他抵押借款
+43,455,360
+61,876,552
+–
+105,331,912
+Trade payables
+應付賬款
+186,742,375
+–
+–
+186,742,375
+Bills payables
+應付票據
+22,463,883
+–
+–
+22,463,883
+Lease liabilities
+租賃負債
+2,502,762
+7,138,099
+2,634,209
+12,275,070
+Other payables
+其他應付款
+119,482,902
+–
+–
+119,482,902
+Bonds payables
+應付債券
+91,000
+5,182,000
+–
+5,273,000
+Other current liabilities
+其他流動負債
+8,873,831
+–
+–
+8,873,831
+Other non-current liabilities
+其他非流動負債
+–
+9,232,457
+–
+9,232,457
+ 
+ 
+ 
+ 
+383,612,113
+83,429,108
+2,634,209
+469,675,430
+ 
+ 
+ 
+ 
+二零二四年十二月三十一日
+Within 1 year
+1 to 5 years
+Over 5 years
+Total
+Financial Liability
+金融負債
+1年以內
+1年至5年
+5年以上
+合計
+Bank borrowings and other secured 
+ borrowings
+銀行借款及其他抵押借款
+19,260,222
+8,286,593
+–
+27,546,815
+Trade payables
+應付賬款
+241,643,424
+–
+–
+241,643,424
+Bills payables
+應付票據
+2,383,996
+–
+–
+2,383,996
+Lease liabilities
+租賃負債
+2,480,451
+8,045,753
+3,280,085
+13,806,289
+Other payables
+其他應付款
+144,989,197
+–
+–
+144,989,197
+Bonds payables
+應付債券
+1,193,120
+–
+–
+1,193,120
+Other current liabilities
+其他流動負債
+2,352,313
+–
+–
+2,352,313
+Other non-current liabilities
+其他非流動負債
+–
+8,861,588
+–
+8,861,588
+414,302,723
+25,193,934
+3,280,085
+442,776,742
+
+
+Annual Report 2025
+二零二五年年報
+317
+RMB’000
+人民幣千元
+Notes to Financial Statements
+財務報表附註
+X. 
+RISKS ASSOCIATED WITH FINANCIAL INSTRUMENTS 
+(CONTINUED)
+2. 
+Risks of financial instruments (continued)
+(3) 
+Market risk
+Exchange rate risk
+The Group is exposed to trading exchange rate 
+risks. Such exposures arise from sales or purchases 
+by operating units in currencies other than the units’ 
+bookkeeping base currency.
+The Group adopts foreign exchange forward 
+contracts to reduce its exchange rate risk exposure.
+The following table is the sensitivity analysis of 
+exchange rate risk, reflecting the impact on net 
+profit (due to changes in the fair value of monetary 
+assets and liabilities) and shareholders’ equity when 
+RMB fluctuates against USD within a reasonable 
+range under the assumption that other variables 
+remain unchanged.
+十、 
+與金融工具相關的風險（續）
+2. 
+金融工具風險（續）
+(3) 
+市場風險
+匯率風險
+本集團面臨交易性的匯率風險。此類
+風險由於經營單位以其記賬本位幣以
+外的貨幣進行的銷售或採購所致。
+本集團採用外匯遠期合同減少匯率風
+險敞口。
+下表為匯率風險的敏感性分析，反映
+了在其他變量不變的假設下，人民幣
+對美元在合理的範圍內波動時，將對
+淨利潤（由於貨幣性資產和貨幣性負
+債的公允價值變化）和股東權益產生
+的影響。
+Increase/
+(decrease) in
+ basis points
+Increase/
+(decrease) in 
+total profit
+Increase/
+(decrease)
+ in other 
+comprehensive 
+income net 
+of tax
+Increase/
+(decrease) 
+in total 
+shareholders’ 
+equity *
+基點的
+增加╱（減少）
+利潤總額的
+增加╱（減少）
+其他綜合收益
+的稅後淨額
+增加╱（減少）
+股東權益合計
+增加╱（減少）*
+RMB’000
+RMB’000
+RMB’000
+人民幣千元
+人民幣千元
+人民幣千元
+ 
+ 
+ 
+ 
+31 December 2025
+二零二五年十二月三十一日
+RMB weakens against USD
+人民幣對美元貶值
+5%
+1,293,332
+–
+1,293,332
+RMB strengthens against USD 人民幣對美元升值
+(5%)
+(1,293,332)
+–
+(1,293,332)
+ 
+ 
+ 
+ 
+31 December 2024
+二零二四年十二月三十一日
+RMB weakens against USD
+人民幣對美元貶值
+5%
+1,206,285
+–
+1,206,285
+RMB strengthens against USD 人民幣對美元升值
+(5%)
+(1,206,285)
+–
+(1,206,285)
+ 
+ 
+ 
+ 
+* 
+不包括留存收益和外幣報表折
+算差額
+* 
+Excluding retained income and exchange 
+differences on translation of foreign operations
+
+
+318
+BYD Company Limited
+比亞迪股份有限公司
+RMB’000
+人民幣千元
+Notes to Financial Statements
+財務報表附註
+X. 
+RISKS ASSOCIATED WITH FINANCIAL INSTRUMENTS 
+(CONTINUED)
+2. 
+Risks of financial instruments (continued)
+(3) 
+Market risk (continued)
+Price risk of equity instrument investments
+Price risk of equity instrument investments is the 
+risk that the fair values of equity investments 
+decrease as a result of changes in the levels of 
+share indexes, the value of individual securities 
+and the equity value. As at 31 December 2025, 
+the Group was exposed to the price risk of equity 
+instrument investments arising from the individual 
+equity instrument investment classified as equity 
+instrument investment at fair value through other 
+comprehensive income and equity instrument 
+investment at fair value through profit or loss. The 
+Group manages this exposure by maintaining a 
+portfolio of investments with different risks.
+The following table demonstrates the sensitivity 
+of the Group’s net profit or loss and other 
+comprehensive income net of tax to every 5% 
+change (based on the carrying amounts at the 
+balance sheet date) in the fair values of equity 
+instrument investments under the assumption that 
+all other variables remain unchanged.
+31 December 2025
+十、 
+與金融工具相關的風險（續）
+2. 
+金融工具風險（續）
+(3) 
+市場風險（續）
+權益工具投資價格風險
+權益工具投資價格風險，是指權益性
+投資的公允價值因股票指數水平和個
+別證券價值、股權價值的變化而降低
+的風險。於二零二五年十二月三十一
+日，本集團暴露於因分類為以公允價
+值計量且其變動計入其他綜合收益的
+權益工具投資和以公允價值計量且其
+變動計入當期損益的權益工具投資的
+個別權益工具投資而產生的權益工具
+投資價格風險之下。本集團通過持有
+不同風險的投資組合來管理風險。
+下表說明了，在所有其他變量保持不
+變的假設下，本集團的淨損益和其他
+綜合收益的稅後淨額對權益工具投資
+的公允價值的每5%的變動（以資產負
+債表日的賬面價值為基礎）的敏感性。
+二零二五年十二月三十一日
+Carrying 
+amounts 
+of equity 
+instrument 
+investments
+Increase/
+(decrease) 
+in net profit 
+or loss
+Increase/
+(decrease) 
+in other 
+comprehensive 
+income net of tax
+Increase/
+(decrease) 
+in total 
+shareholders’ 
+equity
+Financial assets
+金融資產
+權益工具投資
+賬面價值
+淨損益
+增加╱（減少）
+其他綜合收益
+的稅後淨額
+增加╱（減少）
+股東權益合計
+增加╱（減少）
+ 
+ 
+ 
+ 
+Equity instrument investments
+權益工具投資
+Equity instrument investments at 
+ fair value through profit or loss
+以公允價值計量且其變動計入
+ 當期損益的權益工具投資
+2,514,716
+94,302/(94,302)
+–
+94,302/(94,302)
+Equity instrument investments at 
+ fair value through other 
+ comprehensive income
+以公允價值計量且其變動計入
+ 其他綜合收益的權益工具
+ 投資
+8,610,322
+–
+322,887/(322,887) 322,887/(322,887)
+ 
+ 
+ 
+ 
+
+
+Annual Report 2025
+二零二五年年報
+319
+RMB’000
+人民幣千元
+Notes to Financial Statements
+財務報表附註
+X. 
+RISKS ASSOCIATED WITH FINANCIAL INSTRUMENTS 
+(CONTINUED)
+2. 
+Risks of financial instruments (continued)
+(3) 
+Market risk (continued)
+Price risk of equity instrument investments 
+(continued)
+31 December 2024
+十、 
+與金融工具相關的風險（續）
+2. 
+金融工具風險（續）
+(3) 
+市場風險（續）
+權益工具投資價格風險（續）
+二零二四年十二月三十一日
+Carrying 
+amounts 
+of equity 
+instrument 
+investments
+Increase/
+(decrease) 
+in net profit 
+or loss
+Increase/
+(decrease) 
+in other 
+comprehensive 
+income net of tax
+Increase/
+(decrease) 
+in total 
+shareholders’ 
+equity
+Financial assets
+金融資產
+權益工具投資
+賬面價值
+淨損益
+增加╱（減少）
+其他綜合收益
+的稅後淨額
+增加╱（減少）
+股東權益合計
+增加╱（減少）
+Equity instrument investments
+權益工具投資
+Equity instrument investments at 
+ fair value through profit or loss
+以公允價值計量且其變動計入
+ 當期損益的權益工具投資
+2,123,977
+79,649/(79,649)
+–
+79,649/(79,649)
+Equity instrument investments at 
+ fair value through other 
+ comprehensive income
+以公允價值計量且其變動計入
+ 其他綜合收益的權益工具
+ 投資
+8,501,093
+–
+318,791/(318,791) 318,791/(318,791)
+
+
+320
+BYD Company Limited
+比亞迪股份有限公司
+RMB’000
+人民幣千元
+Notes to Financial Statements
+財務報表附註
+X. 
+RISKS ASSOCIATED WITH FINANCIAL INSTRUMENTS 
+(CONTINUED)
+3. 
+Capital management
+The primary objectives of the Group’s capital management 
+are to safeguard the Group’s ability to continue as a 
+going concern and to maintain a healthy capital ratio in 
+order to support its business development and maximise 
+shareholders’ value.
+The Group manages its capital structure and makes 
+adjustments to it in the light of changes in economic 
+conditions and in the risk profiles of relevant assets. To 
+maintain or adjust the capital structure, the Group may 
+adjust the dividend payment to shareholders, return capital 
+to shareholders or issue new shares. The Group is not 
+subject to any externally imposed capital requirements. In 
+2025 and 2024, there were no changes in the objectives, 
+policies or processes of the Group’s capital management.
+The Group manages its capital using a gearing ratio, which 
+is the ratio of net debt to net capital. The Group’s policy is 
+to maintain the gearing ratio as low as possible. Net debt 
+includes debt capital less the net value of monetary funds. 
+Debt capital includes short-term borrowings, non-current 
+liabilities due within one year, long-term borrowings, bond 
+payables and lease liabilities. Net capital represents 
+shareholders’ equity attributable to the parent company. 
+The Group’s gearing ratio as at the balance sheet date was 
+as follows:
+十、 
+與金融工具相關的風險（續）
+3. 
+資本管理
+本集團資本管理的主要目標是確保本集團持
+續經營的能力，並保持健康的資本比率，以
+支持業務發展並使股東價值最大化。
+本集團根據經濟形勢以及相關資產的風險特
+徵的變化管理資本結構並對其進行調整。為
+維持或調整資本結構，本集團可以調整對股
+東的利潤分配、向股東歸還資本或發行新
+股。本集團不受外部強制性資本要求約束。
+二零二五年度和二零二四年度，資本管理目
+標、政策或程序未發生變化。
+本集團採用槓桿比率來管理資本，槓桿比率
+是指淨負債和淨資本的比率。本集團的政策
+為使該槓桿比率保持在盡量低的水平。淨負
+債包括債務資本減去貨幣資金的淨值，債務
+資本包括短期借款、一年內到期的非流動負
+債、長期借款、應付債券和租賃負債，淨資
+產為歸屬於母公司股東權益。本集團於資產
+負債表日的槓桿比率如下：
+2025
+2024
+二零二五年
+二零二四年
+ 
+Gearing ratio
+資本負債率
+25%
+(36%)
+ 
+
+
+Annual Report 2025
+二零二五年年報
+321
+RMB’000
+人民幣千元
+Notes to Financial Statements
+財務報表附註
+X. 
+RISKS ASSOCIATED WITH FINANCIAL INSTRUMENTS 
+(CONTINUED)
+4. 
+Transfers of financial assets
+Financial assets derecognised upon transfer are as follows:
+Transferred financial assets with continuing involvement 
+are as follows:
+十、 
+與金融工具相關的風險（續）
+4. 
+金融資產轉移
+Method of Transfer
+Nature of Transferred
+Financial Assets
+Amount of 
+Transferred
+Financial Assets
+Derecognition Status
+Basis for Judgement on Derecognition
+轉移方式
+已轉移金融資產性質
+已轉移金融
+資產金額
+終止確認情況
+終止確認情況的判斷依據
+Bill Endorsement/Bill Discounting
+Receivables Financing
+119,197,696
+Derecognised
+Substantially all risks and rewards have 
+been transferred
+票據背書╱票據貼現
+應收款項融資
+終止確認
+已經轉移了其幾乎所有的風險和報酬
+Factoring
+Trade Receivables
+34,064,189
+Derecognised
+Substantially all risks and rewards have 
+been transferred
+保理
+應收賬款
+終止確認
+已經轉移了其幾乎所有的風險和報酬
+Asset Securitisation
+Long-term Receivables
+23,497,407
+Continuing Involvement
+Neither transferred nor retained 
+substantially all risks and rewards of the 
+ownership, and retained control over the 
+relevant financial assets
+資產票據化
+長期應收款
+繼續涉入
+既沒有轉移也沒有保留金融資產所有權上幾乎
+所有的風險和報酬，且保留了對相關金融資
+產的控制
+Total
+176,759,292
+合計
+因轉移而終止確認的金融資產如下：
+Method of Transfer of 
+Financial Assets
+Amount of 
+Derecognised 
+Financial Assets
+Gain or (Loss) 
+Related to 
+Derecognition
+ 
+ 
+ 
+金融資產轉移的方式
+終止確認的
+金融資產金額
+與終止確認相關的
+利得或（損失）
+Receivables Financing
+應收款項融資
+Bill Endorsement/Bill 
+ Discounting
+票據背書╱票據貼現
+119,197,696
+(190,904)
+Trade Receivables
+應收賬款
+Factoring
+保理
+34,064,189
+(105,958)
+Total
+合計
+153,261,885
+(296,862)
+繼續涉入的轉移金融資產如下：
+Method of Asset Transfer
+Amount of Assets 
+Formed by 
+Continuing 
+Involvement
+Amount of Liabilities 
+Formed by 
+ Continuing 
+Involvement
+ 
+ 
+ 
+資產轉移方式
+繼續涉入形成的
+資產金額
+繼續涉入形成的
+負債金額
+Long-term Receivables
+長期應收款
+Asset Securitisation
+資產票據化
+1,357,000
+1,357,000

@@ -35,51 +35,63 @@
     "going_concern_doubt": false,
     "material_weakness": false,
     "key_audit_matters": [
-      "Automotive Warranty Reserve",
-      "2025 CEO Performance Award"
+      "汽车质保准备金（Automotive Warranty Reserve）",
+      "2025年CEO高管绩效奖励（2025 CEO Performance Award）"
     ],
     "notable_disclosures": [
-      "Change in the manner of accounting for digital assets in 2024"
+      "公司在2024年变更了数字资产（Digital Assets）的会计处理方法。"
     ],
-    "summary": "The auditor issued an unqualified opinion on both the financial statements and internal control over financial reporting, noting a change in accounting principle for digital assets and identifying critical audit matters related to the automotive warranty reserve and the 2025 CEO performance award."
+    "summary": "审计师对特斯拉2025年度的合并财务报表及内部控制有效性发表了无保留意见（Unqualified Opinion）。审计报告重点关注了汽车质保准备金以及2025年CEO绩效奖励的估值与会计处理。"
   },
   "narrative_signals": {
     "risk_factors": [
       {
-        "category": "key_person",
-        "severity": "high",
-        "description": "The company is heavily dependent on CEO Elon Musk, who splits his time across multiple other ventures and whose personal stock pledges create stock-drop risks.",
-        "evidence_quote": "We are highly dependent on the services of Elon Musk, Technoking of Tesla and our Chief Executive Officer. Although Mr. Musk spends significant time with Tesla and is highly active in our management, he does not devote his full time and attention to Tesla."
-      },
-      {
         "category": "supply_chain",
         "severity": "high",
-        "description": "The company relies on a limited number of qualified suppliers for critical lithium-ion battery cells, exposing it to potential production bottlenecks and cost inflation.",
-        "evidence_quote": "Currently, we rely on suppliers such as Panasonic and Contemporary Amperex Technology Co. Limited (CATL) for these cells. We have to date fully qualified only a very limited number of such suppliers and have limited flexibility in changing suppliers."
+        "description": "2025年美国贸易政策调整（包括提高进口关税和随后的报复性措施）已经影响了供应链成本，并可能影响某些技术或组件的可获得性。",
+        "evidence_quote": "U.S. trade policy alterations in 2025, including heightened import tariffs and subsequent retaliatory measures, have impacted our supply chain costs, and may impact the availability of certain technologies or components, depending on the exact scope of the tariffs ultimately implemented and retaliatory export controls.",
+        "quote_verified": true,
+        "numbers_verified": true
       },
       {
-        "category": "regulatory",
+        "category": "key_person",
         "severity": "high",
-        "description": "Changes to government incentives, tariffs, and trade policies, such as U.S. import tariffs and restrictions on EV or battery credits, threaten product demand and supply chain costs.",
-        "evidence_quote": "U.S. trade policy alterations in 2025, including heightened import tariffs and subsequent retaliatory measures, have impacted our supply chain costs, and may impact the availability of certain technologies or components..."
-      },
-      {
-        "category": "litigation",
-        "severity": "medium",
-        "description": "The company faces significant product liability risks and regulatory scrutiny related to vehicle collisions involving advanced driver assistance systems and autonomous features, largely without third-party insurance coverage.",
-        "evidence_quote": "In most jurisdictions, we generally self-insure against the risk of product liability claims for vehicle exposure, meaning that any product liability claims will likely have to be paid from company funds and not by insurance."
-      },
-      {
-        "category": "cybersecurity",
-        "severity": "medium",
-        "description": "The company's complex internal IT systems and vehicle data connectivity networks are vulnerable to cyber-attacks, security incidents, and unauthorized manipulation of product features.",
-        "evidence_quote": "While we maintain information technology measures designed to protect us against intellectual property theft, data breaches, sabotage and other external or internal cyber-attacks or misappropriation, our systems and those of our service providers are potentially vulnerable..."
+        "description": "公司高度依赖首席执行官埃隆·马斯克的服务，且他并未将全部时间和精力投入到特斯拉中。",
+        "evidence_quote": "We are highly dependent on the services of Elon Musk, Technoking of Tesla and our Chief Executive Officer. Although Mr. Musk spends significant time with Tesla and is highly active in our management, he does not devote his full time and attention to Tesla.",
+        "quote_verified": true,
+        "numbers_verified": true
       },
       {
         "category": "liquidity",
+        "severity": "high",
+        "description": "截至2025年12月31日，公司及其子公司拥有总额达$8.18 billion的未偿还债务本金。",
+        "evidence_quote": "As of December 31, 2025, we and our subsidiaries had outstanding $8.18 billion in aggregate principal amount of indebtedness",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "product_liability",
         "severity": "medium",
-        "description": "The company's vehicle leasing and financing programs expose it to residual value risks and potential customer credit defaults during economic downturns.",
-        "evidence_quote": "If the actual resale values of any vehicles resold by our vehicle customers and partners are lower than the residual values we have agreed to with them, the residual value guarantees may be triggered and, as a result, our financial condition and operating results may be harmed."
+        "description": "在大多数司法管辖区，公司通常对车辆风险的产品责任索赔采取自保险策略，这意味着任何索赔可能都需要从公司资金中支付，而无法由保险承担。",
+        "evidence_quote": "In most jurisdictions, we generally self-insure against the risk of product liability claims for vehicle exposure, meaning that any product liability claims will likely have to be paid from company funds and not by insurance.",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "regulatory",
+        "severity": "medium",
+        "description": "2025年6月推出Robotaxi服务后，公司正式进入自动网约车服务市场并计划大规模生产Cybercab，其成败取决于消费者对自动驾驶解决方案的接受和采用度。",
+        "evidence_quote": "Upon launching our Robotaxi service in June 2025, we also entered into the autonomous ride-hailing service market, and have plans to mass produce Cybercab, a purpose-built Robotaxi product. As we seek to expand the scope and geographical footprint of this business, our success will be dependent upon various factors, including the acceptance and adoption by consumers of autonomous driving solutions",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "stock",
+        "severity": "medium",
+        "description": "在过去的52周内，公司的普通股经历了每股$498.83的盘中交易高点和每股$214.25的低点。",
+        "evidence_quote": "Our common stock has experienced over the last 52 weeks an intra-day trading high of $498.83 per share and a low of $214.25 per share.",
+        "quote_verified": true,
+        "numbers_verified": true
       }
     ]
   }

@@ -134,5 +134,6 @@ blockquote { margin: 6px 0 0; padding-left: 12px; border-left: 2px solid var(--a
 }
 .tools { color: var(--muted); font-size: 13px; }
 .error { color: var(--high); }
+.unverified { color: var(--muted); }
 .chat form { position: sticky; bottom: 0; display: flex; gap: 8px; padding: 12px 0; background: var(--page); }
 .chat input { flex: 1; min-width: 0; font: inherit; font-size: 16px; color: var(--text); background: var(--surface); border: 1px solid var(--axis); border-radius: 8px; padding: 8px 12px; }

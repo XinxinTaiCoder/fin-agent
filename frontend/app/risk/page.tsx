@@ -25,6 +25,18 @@ const EVIDENCE: Record<string, { label: string; unit: "percent" | "multiple" }> 
   current: { label: "本年", unit: "percent" },
 };
 
+const SECTION_LABELS: Record<string, string> = {
+  risk_factors: "风险因素（Item 1A）",
+  financial_risk_note: "附注·金融风险管理",
+  financial_review: "管理层讨论与分析·财务回顾",
+  auditor_report: "审计报告",
+};
+
+function sectionSource(section: string, pages?: [number, number]): string {
+  const label = SECTION_LABELS[section] ?? section;
+  return pages ? `${label}，年报第 ${pages[0]}–${pages[1]} 页` : label;
+}
+
 const rank = (s: { severity: string }) => SEVERITY[s.severity]?.rank ?? 3;
 
 function Severity({ level }: { level: string }) {
@@ -49,9 +61,9 @@ export default async function RiskPage() {
   return (
     <>
       <h1>风险信号</h1>
-      <p className="muted">量化信号由固定规则计算；语义信号由模型从年报原文识别，附原文依据，请以原文为准。</p>
+      <p className="muted">量化信号由固定规则计算；语义信号由模型从年报原文识别，附原文引文和页码，引文会自动与原文逐字比对，请以原文为准。</p>
       <div className="risk-grid">
-        {risks.map(({ company, report }) => (
+        {risks.map(({ company, report, sections }) => (
           <section className="card" key={company.id}>
             <h2>
               <span className="dot" style={{ background: `var(--${company.id})` }} />
@@ -68,6 +80,7 @@ export default async function RiskPage() {
                   {report.auditor_opinion.material_weakness && "，内控存在重大缺陷"}
                 </p>
                 <p className="muted">关键审计事项：{report.auditor_opinion.key_audit_matters.join("；") || "无"}</p>
+                <p className="muted">来源：{sectionSource("auditor_report", sections.auditor_report)}</p>
 
                 <h3>量化信号</h3>
                 {report.quantitative_signals.length === 0 && <p className="muted">未触发任何规则。</p>}
@@ -84,18 +97,33 @@ export default async function RiskPage() {
 
                 <h3>语义信号</h3>
                 {Object.keys(report.narrative_signals).length === 0 && (
-                  <p className="muted">该年报没有找到独立的风险叙述章节，未做语义扫描。</p>
+                  <p className="muted">未做语义扫描。</p>
                 )}
                 <ul>
-                  {Object.values(report.narrative_signals)
-                    .flat()
+                  {Object.entries(report.narrative_signals)
+                    .flatMap(([section, signals]) => signals.map((s) => ({ ...s, section })))
                     .sort((a, b) => rank(a) - rank(b))
                     .map((s, i) => (
                       <li key={i}>
                         <Severity level={s.severity} /> {s.description}
                         <details>
-                          <summary>原文依据</summary>
+                          <summary>
+                            原文依据
+                            {(s.quote_verified === false || s.numbers_verified === false) && (
+                              <span className="unverified">
+                                （
+                                {[
+                                  s.quote_verified === false && "引文未能在原文中逐字核实",
+                                  s.numbers_verified === false && "描述中有数字未在原文中找到",
+                                ]
+                                  .filter(Boolean)
+                                  .join("；")}
+                                ）
+                              </span>
+                            )}
+                          </summary>
                           <blockquote>{s.evidence_quote}</blockquote>
+                          <p className="muted">{sectionSource(s.section, sections[s.section])}</p>
                         </details>
                       </li>
                     ))}

@@ -31,10 +31,21 @@ export type RiskReport = {
   };
   narrative_signals: Record<
     string,
-    { category: string; severity: string; description: string; evidence_quote: string }[]
+    {
+      category: string;
+      severity: string;
+      description: string;
+      evidence_quote: string;
+      quote_verified?: boolean;
+      numbers_verified?: boolean;
+    }[]
   >;
 };
-export type CompanyRisk = { company: Profile; report: RiskReport | null };
+export type CompanyRisk = {
+  company: Profile;
+  report: RiskReport | null;
+  sections: Record<string, [number, number]>;
+};
 
 const API_BASE = process.env.API_BASE ?? "http://127.0.0.1:8000";
 

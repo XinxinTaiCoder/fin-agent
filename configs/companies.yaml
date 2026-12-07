@@ -66,5 +66,11 @@ byd:
     # Titled "Audit Report / 審計報告" (not "Independent Auditor's Report" —
     # mainland/CAS-style phrasing even in this bilingual HK filing). Includes
     # Key Audit Matters. No standalone risk-factors narrative was found in
-    # this filing (gap — see docs/DESIGN.md).
+    # this filing; the Report of the Directors (p.116) points to the
+    # financial-risk note and government policy as the principal risks.
     auditor_report: [131, 140]
+    # MD&A financial review: margins, cash flow, capital structure, FX.
+    financial_review: [57, 59]
+    # Note X "Risks associated with financial instruments" (CAS counterpart
+    # of Xiaomi's IFRS financial risk management note).
+    financial_risk_note: [312, 321]

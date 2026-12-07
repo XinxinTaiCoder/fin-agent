@@ -1,4 +1,9 @@
 import json
+import re
+import time
+from functools import lru_cache
+
+import opencc
 from typing import Literal, Optional
 
 from pydantic import BaseModel
@@ -23,6 +28,10 @@ return a single JSON object with:
   array if nothing stands out beyond a routine unqualified opinion.
 - "summary": one or two plain-language sentences summarizing the opinion
 
+Write "key_audit_matters", "notable_disclosures" and "summary" in Simplified \
+Chinese (简体中文) — even when the report is in Traditional Chinese — keeping well-known English terms in parentheses where \
+helpful, e.g. "汽车质保准备金（Automotive Warranty Reserve）".
+
 Return ONLY the JSON object, no prose, no markdown code fences.
 
 --- AUDITOR'S REPORT TEXT ---
@@ -40,9 +49,15 @@ Return a JSON array. For each signal, return an object with:
   "cybersecurity", "liquidity", "fx_exposure", "credit_risk", etc.
 - "severity": "low", "medium", or "high" — based on how material this risk \
   appears to be to the company specifically, not how scary it sounds
-- "description": one-sentence plain-language description of the risk
-- "evidence_quote": a short (<40 word) verbatim quote from the text \
-  supporting this signal
+- "description": one-sentence plain-language description of the risk, \
+  written in Simplified Chinese (简体中文) — even when the source is in \
+  Traditional Chinese, never write 繁體字 in the description. Write any amount exactly as the \
+  source states it, with the source's own unit (e.g. "人民币110,699,472千元", \
+  "$8.18 billion") — do NOT convert units or round to 亿/万
+- "evidence_quote": a short (<40 word) quote copied EXACTLY from the text, \
+  in its original language, supporting this signal. Copy one contiguous \
+  passage character for character; do not translate, paraphrase or join \
+  separate passages with "..."
 
 Limit the output to the 5-10 MOST material signals — don't enumerate every \
 risk factor bullet point. Return ONLY the JSON array, no prose, no markdown \
@@ -68,6 +83,55 @@ class RiskNarrativeSignal(BaseModel):
     severity: Literal["low", "medium", "high"]
     description: str
     evidence_quote: str
+    # Whether evidence_quote was found in the source text. Models sometimes
+    # paraphrase or invent "quotes"; unverified ones are flagged in the UI.
+    quote_verified: bool = False
+    # Whether every number in the description also appears in the source.
+    numbers_verified: bool = False
+
+
+@lru_cache(maxsize=1)
+def _t2s() -> opencc.OpenCC:
+    return opencc.OpenCC("t2s")
+
+
+def to_simplified(text: str) -> str:
+    """The prompt asks for Simplified Chinese, but with a Traditional Chinese
+    source (BYD's HK filing) the model still slips into 繁體字. Convert
+    deterministically. Never apply this to evidence quotes, which must stay
+    verbatim."""
+    return _t2s().convert(text)
+
+
+def simplify_opinion(opinion: "AuditorOpinionReview") -> None:
+    opinion.summary = to_simplified(opinion.summary)
+    opinion.key_audit_matters = [to_simplified(m) for m in opinion.key_audit_matters]
+    opinion.notable_disclosures = [to_simplified(d) for d in opinion.notable_disclosures]
+
+
+def _squash(text: str) -> str:
+    # PDF extraction breaks lines and spaces differently from how a model
+    # copies text, so compare with all whitespace removed.
+    return re.sub(r"\s+", "", text).replace("’", "'").replace("“", '"').replace("”", '"')
+
+
+_NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
+
+
+def numbers_in_source(description: str, source: str) -> bool:
+    """Catch the model altering figures it restates (e.g. 14,925,006 -> 14,925,000)."""
+    digits_only = re.sub(r"[\s,]", "", source)
+    for number in _NUMBER.findall(description):
+        if number.replace(",", "").rstrip(".") not in digits_only:
+            return False
+    return True
+
+
+def quote_in_source(quote: str, source: str) -> bool:
+    haystack = _squash(source)
+    parts = [_squash(p) for p in re.split(r"\.\.\.|…", quote)]
+    parts = [p for p in parts if p]
+    return bool(parts) and all(p in haystack for p in parts)
 
 
 def _load_narrative_text(company_id: str, section: str) -> str:
@@ -75,27 +139,43 @@ def _load_narrative_text(company_id: str, section: str) -> str:
     return path.read_text(encoding="utf-8")
 
 
+def _invoke(provider: str, prompt: str) -> str:
+    # The extraction client has retries disabled (it runs its own loop), so
+    # retry transient connection/overload errors here.
+    llm = get_llm(provider)
+    for attempt in range(3):
+        try:
+            return llm.invoke(prompt).content
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(10 * (attempt + 1))
+
+
 def scan_auditor_report(company_id: str, provider: str = "gemini") -> AuditorOpinionReview:
     text = _load_narrative_text(company_id, "auditor_report")
-    llm = get_llm(provider)
-    response = llm.invoke(AUDITOR_REPORT_PROMPT.format(text=text))
-    parsed = _parse_json_object(response.content)
-    return AuditorOpinionReview(company_id=company_id, **parsed)
+    parsed = _parse_json_object(_invoke(provider, AUDITOR_REPORT_PROMPT.format(text=text)))
+    opinion = AuditorOpinionReview(company_id=company_id, **parsed)
+    simplify_opinion(opinion)
+    return opinion
 
 
 def scan_risk_narrative(
     company_id: str, section: str, provider: str = "gemini"
 ) -> list[RiskNarrativeSignal]:
     text = _load_narrative_text(company_id, section)
-    llm = get_llm(provider)
-    response = llm.invoke(RISK_NARRATIVE_PROMPT.format(section_label=section, text=text))
-    content = response.content.strip()
+    content = _invoke(provider, RISK_NARRATIVE_PROMPT.format(section_label=section, text=text)).strip()
     if content.startswith("```"):
         content = content.strip("`")
         if content.startswith("json"):
             content = content[4:]
     items = json.loads(content)
-    return [RiskNarrativeSignal(**item) for item in items]
+    signals = [RiskNarrativeSignal(**item) for item in items]
+    for signal in signals:
+        signal.description = to_simplified(signal.description)
+        signal.quote_verified = quote_in_source(signal.evidence_quote, text)
+        signal.numbers_verified = numbers_in_source(signal.description, text)
+    return signals
 
 
 if __name__ == "__main__":

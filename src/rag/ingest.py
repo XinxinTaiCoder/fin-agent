@@ -148,6 +148,8 @@ def _risk_report_documents(company_id: str, company: dict) -> list[dict]:
                 f"{company['name_zh']} {section} 语义风险信号 "
                 f"[{signal['severity']}] {signal['category']}: {signal['description']} "
                 f"原文依据: \"{signal['evidence_quote']}\""
+                + ("" if signal.get("quote_verified") else "（引文未在原文中逐字核实）")
+                + ("" if signal.get("numbers_verified") else "（描述中有数字未在原文中找到，以原文为准）")
             )
             docs.append(
                 {
@@ -176,6 +178,9 @@ def ingest_company(company_id: str) -> int:
         return 0
 
     collection = get_collection(FINANCIAL_COLLECTION)
+    # Replace, don't merge: a regenerated report can have fewer signals than
+    # before, and stale chunks would otherwise linger in search results.
+    collection.delete(where={"company_id": company_id})
     collection.upsert(
         ids=[d["id"] for d in docs],
         documents=[d["text"] for d in docs],
