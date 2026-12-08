@@ -1,0 +1,54 @@
+name: QA Eval
+
+# Regression check for the chatbot (evals/qa_eval.py): asks the live agent a
+# fixed set of questions and checks answers against numbers computed
+# deterministically by src.metrics.overview, so a prompt/model/tool change
+# that breaks an answer is caught instead of discovered by a user.
+#
+# Runs on push to main only when something that can change chatbot behavior
+# changed (not on every push — e.g. a frontend CSS tweak won't trigger this),
+# plus a manual button for running it anytime, optionally on a subset of
+# cases. Not run on every branch/PR push: each run costs ~2 Gemini free-tier
+# calls per case (~40 calls for the full suite), and the free tier's daily
+# quota is also what the deployed app's live users draw from.
+on:
+  workflow_dispatch:
+    inputs:
+      cases:
+        description: "只跑这些 case id（空格分隔的 evals/qa_eval.py 里的 Case.id），留空跑全部"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - "src/chatbot/**"
+      - "src/agent/**"
+      - "src/metrics/**"
+      - "docs/standards/**"
+      - "evals/**"
+      - "data/interim/**"
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - run: pip install -r requirements.txt
+
+      # data/vectorstore/ is gitignored (local ONNX embeddings aren't
+      # committed); rebuild it from the committed data/interim/ files, same
+      # as Dockerfile.backend does at image-build time.
+      - name: Build local vectorstore
+        run: PYTHONPATH=. python -m src.rag.ingest
+
+      - name: Run eval
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/
+          GEMINI_MODEL: gemini-2.5-flash
+        run: PYTHONPATH=. python -m evals.qa_eval ${{ github.event.inputs.cases }}
