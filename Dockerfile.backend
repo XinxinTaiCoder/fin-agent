@@ -1,0 +1,28 @@
+# FastAPI backend. Binds to 127.0.0.1 inside this container (see
+# src/api/__main__.py) — only the frontend container talks to it, over the
+# docker-compose network; nothing external reaches it directly.
+FROM python:3.13-slim
+
+WORKDIR /app
+
+# onnxruntime (pulled in by chromadb's local embedder) needs libgomp at
+# runtime; nothing else here needs compiling, so no -dev/build-essential.
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY configs/ configs/
+COPY docs/standards/ docs/standards/
+COPY data/interim/ data/interim/
+COPY src/ src/
+
+# Builds the local Chroma vectorstore from the already-extracted data/interim
+# files (chunking + local ONNX embedding only — no LLM call, no API key
+# needed at build time). Re-run manually after re-extracting a company's
+# data; this bakes in whatever data/interim/ contained at build time.
+RUN PYTHONPATH=. python -m src.rag.ingest
+
+EXPOSE 8000
+CMD ["python", "-m", "src.api"]
