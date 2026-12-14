@@ -1,0 +1,133 @@
+{
+  "company_id": "meituan",
+  "quantitative_signals": [
+    {
+      "code": "negative_free_cash_flow",
+      "severity": "medium",
+      "description": "自由现金流为负（经营现金流不足以覆盖资本开支）",
+      "fiscal_year": 2025,
+      "evidence": {
+        "free_cash_flow": -27085709.0
+      }
+    },
+    {
+      "code": "net_income_decline_yoy",
+      "severity": "high",
+      "description": "净利润同比下滑超过20%",
+      "fiscal_year": 2025,
+      "evidence": {
+        "net_income_yoy_growth": -1.6522439257222692
+      }
+    },
+    {
+      "code": "gross_margin_drop_yoy",
+      "severity": "medium",
+      "description": "毛利率同比下降超过3个百分点",
+      "fiscal_year": 2025,
+      "evidence": {
+        "gross_margin_delta": -0.0801883301525479,
+        "prior": 0.38444263194529477,
+        "current": 0.3042543017927469
+      }
+    }
+  ],
+  "auditor_opinion": {
+    "company_id": "meituan",
+    "opinion_type": "unqualified",
+    "going_concern_doubt": false,
+    "material_weakness": false,
+    "key_audit_matters": [
+      "收入确认（Revenue recognition）",
+      "商誉减值评估（Impairment assessments of goodwill）",
+      "未上市实体第三层级金融投资的公允价值计量（Fair value measurement of Level 3 financial investments in unlisted entities）"
+    ],
+    "notable_disclosures": [],
+    "summary": "审计师对美团2025年度合并财务报表出具了无保留意见（Unqualified opinion），认为其真实、公允地反映了集团的财务状况及经营成果。报告中列出的关键审计事项主要集中在收入确认、商誉减值以及第三层级金融资产的公允价值计量上，未发现持续经营重大疑虑或内控重大缺陷。"
+  },
+  "narrative_signals": {
+    "mdna": [
+      {
+        "category": "competition",
+        "severity": "high",
+        "description": "由于行业竞争加剧，公司增加了营销和推广力度并提高了骑手激励与福利，导致核心本地商业板块营业利润转为负值。",
+        "evidence_quote": "The operating profit and operating margin turned to negative, mainly due to the decreased gross profit margin as well as the increased spending related to user incentives, promotion and advertising as a result of our evolving business strategies to improve user transaction activity and engagement and strengthen brand awareness amid the intensified competition.",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "liquidity",
+        "severity": "high",
+        "description": "由于经营亏损以及营运资金净减少，公司在2025财年的经营活动现金流转为净流出人民币13,815,001千元。",
+        "evidence_quote": "For the year ended December 31, 2025, net cash flows used in operating activities was RMB13.8 billion, which was primarily attributable to our loss before income tax, as adjusted for (i) depreciation and amortisation, share-based compensation expenses and fair value changes and gains on treasury investments and other investments; and (ii) the net decrease in working capital commensurate with the business development.",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "supply_chain",
+        "severity": "medium",
+        "description": "为了在激烈的竞争中确保服务质量，即时配送交易数量的增加、更高的骑手激励以及丰富的骑手福利推高了营业成本。",
+        "evidence_quote": "The increase in amount was primarily due to the increased Number of On-demand Delivery transactions, higher courier incentives, expansion of our grocery retail businesses and overseas businesses.",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "credit_risk",
+        "severity": "low",
+        "description": "反映金融资产预期信用损失的变化，财务及合同资产减值损失净拨备在2025年第四季度有所上升。",
+        "evidence_quote": "Our net provisions for impairment losses on financial and contract assets increased to RMB438.6 million for the fourth quarter of 2025 from RMB292.8 million for the third quarter of 2025, which reflected the changes in expected credit losses for financial assets.",
+        "quote_verified": true,
+        "numbers_verified": true
+      },
+      {
+        "category": "key_person",
+        "severity": "medium",
+        "description": "由于公司加大对人工智能等企业级领域的投资以及员工福利费用的增加，研发费用出现了上升。",
+        "evidence_quote": "Both the increases in amount and as a percentage of revenues were primarily driven by the increased corporate-level investments in AI and the increased employee benefits expenses.",
+        "quote_verified": true,
+        "numbers_verified": true
+      }
+    ],
+    "financial_risk_note": [
+      {
+        "category": "credit_risk",
+        "severity": "medium",
+        "description": "集团面临贷款 receivables 的信用风险，截至2025年12月31日，贷款 receivables 总账面价值达人民币19,499,539千元，其中已核销金额为人民币457,495千元。",
+        "evidence_quote": "Gross carrying amount as of December 31, 2025: 19,499,539 RMB’000",
+        "quote_verified": false,
+        "numbers_verified": true
+      },
+      {
+        "category": "fx_exposure",
+        "severity": "medium",
+        "description": "为了管理外汇风险，集团签订了名义金额达人民币27,010,119千元的固定对固定交叉货币利率互换协议。",
+        "evidence_quote": "Notional amount: 27,010,119 RMB’000",
+        "quote_verified": false,
+        "numbers_verified": true
+      },
+      {
+        "category": "liquidity",
+        "severity": "high",
+        "description": "集团面临显著的流动性风险，截至2025年12月31日，非衍生金融负债的合同未折现现金流总额高达人民币189,464,140千元。",
+        "evidence_quote": "Total undiscounted non-derivative financial liabilities of RMB189,464,140 thousand as of December 31, 2025.",
+        "quote_verified": false,
+        "numbers_verified": true
+      },
+      {
+        "category": "liquidity",
+        "severity": "high",
+        "description": "集团的债务负担较重，截至2025年12月31日，应付票据的合同未折现现金流总额达到人民币69,055,474千元。",
+        "evidence_quote": "Notes payable total contractual undiscounted cash flows of RMB69,055,474 thousand as of December 31, 2025.",
+        "quote_verified": false,
+        "numbers_verified": true
+      },
+      {
+        "category": "credit_risk",
+        "severity": "medium",
+        "description": "贷款 receivables 的损失准备金在2025年发生变动，截至2025年12月31日，各项阶段的损失准备金总额为人民币531,974千元。",
+        "evidence_quote": "Loss allowance as of December 31, 2025: (531,974) RMB’000",
+        "quote_verified": false,
+        "numbers_verified": true
+      }
+    ]
+  }
+}

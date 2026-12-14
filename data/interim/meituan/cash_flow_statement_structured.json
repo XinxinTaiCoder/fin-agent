@@ -1,0 +1,298 @@
+{
+  "company_id": "meituan",
+  "statement": "cash_flow_statement",
+  "periods": [
+    {
+      "key": "P1",
+      "label_in_source": "2025",
+      "period_end_date": "2025-12-31",
+      "fiscal_year": 2025,
+      "period_type": "annual",
+      "period_basis": "ytd",
+      "period_months": 12,
+      "is_comparative": false
+    },
+    {
+      "key": "P2",
+      "label_in_source": "2024",
+      "period_end_date": "2024-12-31",
+      "fiscal_year": 2024,
+      "period_type": "annual",
+      "period_basis": "ytd",
+      "period_months": 12,
+      "is_comparative": true
+    }
+  ],
+  "line_items": [
+    {
+      "label_original": "Cash (used in)/generated from operations",
+      "label_standard": "cash_generated_from_operations",
+      "is_canonical": false,
+      "values": {
+        "P1": -13119653.0,
+        "P2": 57936420.0
+      }
+    },
+    {
+      "label_original": "Income tax paid",
+      "label_standard": "income_tax_paid",
+      "is_canonical": false,
+      "values": {
+        "P1": -695348.0,
+        "P2": -789636.0
+      }
+    },
+    {
+      "label_original": "Net cash flows (used in)/generated from operating activities",
+      "label_standard": "cfo",
+      "is_canonical": true,
+      "values": {
+        "P1": -13815001.0,
+        "P2": 57146784.0
+      }
+    },
+    {
+      "label_original": "Purchases or prepayments of property, plant and equipment and intangible assets",
+      "label_standard": "capex",
+      "is_canonical": true,
+      "values": {
+        "P1": -13270708.0,
+        "P2": -10999490.0
+      }
+    },
+    {
+      "label_original": "Proceeds from disposals of property, plant and equipment and intangible assets",
+      "label_standard": "proceeds_from_property_plant_equipment_disposals",
+      "is_canonical": false,
+      "values": {
+        "P1": 439930.0,
+        "P2": 897206.0
+      }
+    },
+    {
+      "label_original": "Purchases of treasury investments and others",
+      "label_standard": "purchases_of_treasury_investments",
+      "is_canonical": false,
+      "values": {
+        "P1": -84812835.0,
+        "P2": -216575232.0
+      }
+    },
+    {
+      "label_original": "Sales or maturities of treasury investments and others",
+      "label_standard": "sales_or_maturities_of_treasury_investments",
+      "is_canonical": false,
+      "values": {
+        "P1": 127476188.0,
+        "P2": 233047082.0
+      }
+    },
+    {
+      "label_original": "Gains received from treasury investments and other financial instruments",
+      "label_standard": "gains_from_treasury_investments",
+      "is_canonical": false,
+      "values": {
+        "P1": 3143852.0,
+        "P2": 4245488.0
+      }
+    },
+    {
+      "label_original": "Proceeds from disposals of investments in associates and others",
+      "label_standard": "proceeds_from_disposals_of_investments",
+      "is_canonical": false,
+      "values": {
+        "P1": 956884.0,
+        "P2": 1814238.0
+      }
+    },
+    {
+      "label_original": "Purchases or prepayments of other financial investments at fair value",
+      "label_standard": "purchases_of_financial_investments",
+      "is_canonical": false,
+      "values": {
+        "P1": -4011142.0,
+        "P2": -2149038.0
+      }
+    },
+    {
+      "label_original": "Acquisitions of businesses, net of cash acquired",
+      "label_standard": "acquisitions_of_businesses",
+      "is_canonical": false,
+      "values": {
+        "P1": -96246.0,
+        "P2": -36158.0
+      }
+    },
+    {
+      "label_original": "Net cash inflow/(outflow) arising from disposals or deemed disposals of subsidiaries",
+      "label_standard": "disposal_of_subsidiaries",
+      "is_canonical": false,
+      "values": {
+        "P1": 1622.0,
+        "P2": -150977.0
+      }
+    },
+    {
+      "label_original": "Dividends received",
+      "label_standard": "dividends_received",
+      "is_canonical": false,
+      "values": {
+        "P1": 164484.0,
+        "P2": 111949.0
+      }
+    },
+    {
+      "label_original": "Payments for loans to investees or others",
+      "label_standard": "loans_to_investees",
+      "is_canonical": false,
+      "values": {
+        "P1": -230000.0,
+        "P2": 0.0
+      }
+    },
+    {
+      "label_original": "Loans repayments from investees or others",
+      "label_standard": "loan_repayments_from_investees",
+      "is_canonical": false,
+      "values": {
+        "P1": 10839.0,
+        "P2": 184.0
+      }
+    },
+    {
+      "label_original": "Net cash flows generated from investing activities",
+      "label_standard": "cfi",
+      "is_canonical": true,
+      "values": {
+        "P1": 29772868.0,
+        "P2": 10205252.0
+      }
+    },
+    {
+      "label_original": "Proceeds from borrowings and notes payable",
+      "label_standard": "proceeds_from_borrowings",
+      "is_canonical": true,
+      "values": {
+        "P1": 42232270.0,
+        "P2": 20262380.0
+      }
+    },
+    {
+      "label_original": "Repayments of borrowings and notes payable",
+      "label_standard": "repayment_of_borrowings",
+      "is_canonical": true,
+      "values": {
+        "P1": -5344353.0,
+        "P2": -21491985.0
+      }
+    },
+    {
+      "label_original": "Redemption of notes payable",
+      "label_standard": "redemption_of_notes_payable",
+      "is_canonical": false,
+      "values": {
+        "P1": -10719867.0,
+        "P2": 0.0
+      }
+    },
+    {
+      "label_original": "Finance costs paid",
+      "label_standard": "finance_costs_paid",
+      "is_canonical": false,
+      "values": {
+        "P1": -1281447.0,
+        "P2": -427053.0
+      }
+    },
+    {
+      "label_original": "Proceeds from exercise of share options",
+      "label_standard": "proceeds_from_share_options",
+      "is_canonical": false,
+      "values": {
+        "P1": 55496.0,
+        "P2": 152038.0
+      }
+    },
+    {
+      "label_original": "Payments of lease liabilities",
+      "label_standard": "payments_of_lease_liabilities",
+      "is_canonical": false,
+      "values": {
+        "P1": -3334579.0,
+        "P2": -3097904.0
+      }
+    },
+    {
+      "label_original": "Receipt amount in other financial liabilities",
+      "label_standard": "receipt_from_financial_liabilities",
+      "is_canonical": false,
+      "values": {
+        "P1": 0.0,
+        "P2": 280670.0
+      }
+    },
+    {
+      "label_original": "Dividends paid to non-controlling interests",
+      "label_standard": "dividends_paid_to_non_controlling_interests",
+      "is_canonical": false,
+      "values": {
+        "P1": 0.0,
+        "P2": -3185.0
+      }
+    },
+    {
+      "label_original": "Repurchase or cancellation of ordinary shares",
+      "label_standard": "share_repurchase",
+      "is_canonical": true,
+      "values": {
+        "P1": -364843.0,
+        "P2": -26089621.0
+      }
+    },
+    {
+      "label_original": "Net cash flows generated from/(used in) financing activities",
+      "label_standard": "cff",
+      "is_canonical": true,
+      "values": {
+        "P1": 21242677.0,
+        "P2": -30414660.0
+      }
+    },
+    {
+      "label_original": "Net increase in cash and cash equivalents",
+      "label_standard": "net_change_in_cash",
+      "is_canonical": true,
+      "values": {
+        "P1": 37200544.0,
+        "P2": 36937376.0
+      }
+    },
+    {
+      "label_original": "Cash and cash equivalents at the beginning of the year",
+      "label_standard": "cash_beginning_of_period",
+      "is_canonical": true,
+      "values": {
+        "P1": 70834097.0,
+        "P2": 33339754.0
+      }
+    },
+    {
+      "label_original": "Exchange (losses)/gains on cash and cash equivalents",
+      "label_standard": "effect_of_exchange_rate_changes",
+      "is_canonical": true,
+      "values": {
+        "P1": -1263275.0,
+        "P2": 556967.0
+      }
+    },
+    {
+      "label_original": "Cash and cash equivalents at the end of the year",
+      "label_standard": "cash_end_of_period",
+      "is_canonical": true,
+      "values": {
+        "P1": 106771366.0,
+        "P2": 70834097.0
+      }
+    }
+  ]
+}

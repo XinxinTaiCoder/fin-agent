@@ -45,7 +45,7 @@ def _unknown_company(company_id: str) -> str | None:
 def get_metrics(company_id: str = "", fiscal_year: int = 2025) -> str:
     """获取已计算好的财务指标：营收、净利润、现金流、研发费用、总资产（均已折算为美元），
     以及毛利率、净利率、ROE、资产负债率、流动比率、同比增速等。
-    company_id 填 'tesla'/'xiaomi'/'byd'；留空返回三家公司，用于跨公司对比。"""
+    company_id 填 'tesla'/'xiaomi'/'byd'/'meituan'；留空返回全部公司，用于跨公司对比。"""
     if error := _unknown_company(company_id):
         return error
     blocks = []
@@ -66,7 +66,7 @@ def get_metrics(company_id: str = "", fiscal_year: int = 2025) -> str:
 
 @tool
 def get_risk_signals(company_id: str) -> str:
-    """获取一家公司（'tesla'/'xiaomi'/'byd'）的完整风险报告：量化规则信号、审计意见、
+    """获取一家公司（'tesla'/'xiaomi'/'byd'/'meituan'）的完整风险报告：量化规则信号、审计意见、
     年报叙述章节中的语义风险信号及原文依据。"""
     if error := _unknown_company(company_id):
         return error
@@ -79,7 +79,7 @@ def get_risk_signals(company_id: str) -> str:
 @tool
 def search_financial_data(query: str, company_id: str = "") -> str:
     """语义检索年报原文片段、报表科目的原始名称与原币种数值。用于 get_metrics 没有覆盖的
-    具体科目或需要引用原文的问题。company_id 可选 'tesla'/'xiaomi'/'byd'，留空搜索全部。"""
+    具体科目或需要引用原文的问题。company_id 可选 'tesla'/'xiaomi'/'byd'/'meituan'，留空搜索全部。"""
     if error := _unknown_company(company_id):
         return error
     where = {"company_id": company_id} if company_id else None

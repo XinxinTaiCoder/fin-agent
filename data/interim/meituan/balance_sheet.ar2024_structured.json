@@ -1,0 +1,433 @@
+{
+  "company_id": "meituan",
+  "statement": "balance_sheet",
+  "periods": [
+    {
+      "key": "P1",
+      "label_in_source": "2024",
+      "period_end_date": "2024-12-31",
+      "fiscal_year": 2024,
+      "period_type": "annual",
+      "period_basis": "point_in_time",
+      "period_months": null,
+      "is_comparative": false
+    },
+    {
+      "key": "P2",
+      "label_in_source": "2023",
+      "period_end_date": "2023-12-31",
+      "fiscal_year": 2023,
+      "period_type": "annual",
+      "period_basis": "point_in_time",
+      "period_months": null,
+      "is_comparative": true
+    }
+  ],
+  "line_items": [
+    {
+      "label_original": "Property, plant and equipment",
+      "label_standard": "ppe_net",
+      "is_canonical": true,
+      "values": {
+        "P1": 30238782.0,
+        "P2": 25977845.0
+      }
+    },
+    {
+      "label_original": "Intangible assets",
+      "label_standard": "intangible_assets",
+      "is_canonical": true,
+      "values": {
+        "P1": 30230342.0,
+        "P2": 30397947.0
+      }
+    },
+    {
+      "label_original": "Deferred tax assets",
+      "label_standard": "deferred_tax_assets",
+      "is_canonical": true,
+      "values": {
+        "P1": 1925046.0,
+        "P2": 1914449.0
+      }
+    },
+    {
+      "label_original": "Long-term treasury investments",
+      "label_standard": "long_term_investments",
+      "is_canonical": true,
+      "values": {
+        "P1": 7528508.0,
+        "P2": 8527142.0
+      }
+    },
+    {
+      "label_original": "Other financial investments at fair value through profit or loss",
+      "label_standard": "other_non_current_financial_investments_fvpl",
+      "is_canonical": false,
+      "values": {
+        "P1": 17776330.0,
+        "P2": 18481104.0
+      }
+    },
+    {
+      "label_original": "Investments accounted for using the equity method",
+      "label_standard": "investments_in_associates_and_joint_ventures",
+      "is_canonical": false,
+      "values": {
+        "P1": 19800129.0,
+        "P2": 18289183.0
+      }
+    },
+    {
+      "label_original": "Other financial investments at fair value through other comprehensive income",
+      "label_standard": "other_non_current_financial_investments_fvoci",
+      "is_canonical": false,
+      "values": {
+        "P1": 3732341.0,
+        "P2": 2314536.0
+      }
+    },
+    {
+      "label_original": "Prepayments, deposits and other assets",
+      "label_standard": "prepaid_expenses",
+      "is_canonical": true,
+      "values": {
+        "P1": 3388578.0,
+        "P2": 4011247.0
+      }
+    },
+    {
+      "label_original": "(subtotal) Non-current assets",
+      "label_standard": "total_non_current_assets",
+      "is_canonical": true,
+      "values": {
+        "P1": 114620056.0,
+        "P2": 109913453.0
+      }
+    },
+    {
+      "label_original": "Inventories",
+      "label_standard": "inventories",
+      "is_canonical": true,
+      "values": {
+        "P1": 1734124.0,
+        "P2": 1304595.0
+      }
+    },
+    {
+      "label_original": "Trade receivables",
+      "label_standard": "accounts_receivable",
+      "is_canonical": true,
+      "values": {
+        "P1": 2653046.0,
+        "P2": 2742999.0
+      }
+    },
+    {
+      "label_original": "Prepayments, deposits and other assets",
+      "label_standard": "other_current_assets",
+      "is_canonical": true,
+      "values": {
+        "P1": 17554813.0,
+        "P2": 14534923.0
+      }
+    },
+    {
+      "label_original": "Short-term treasury investments",
+      "label_standard": "short_term_investments",
+      "is_canonical": true,
+      "values": {
+        "P1": 97409161.0,
+        "P2": 111820679.0
+      }
+    },
+    {
+      "label_original": "Restricted cash",
+      "label_standard": "restricted_cash",
+      "is_canonical": false,
+      "values": {
+        "P1": 19549620.0,
+        "P2": 19373229.0
+      }
+    },
+    {
+      "label_original": "Cash and cash equivalents",
+      "label_standard": "cash_and_equivalents",
+      "is_canonical": true,
+      "values": {
+        "P1": 70834097.0,
+        "P2": 33339754.0
+      }
+    },
+    {
+      "label_original": "(subtotal) Current assets",
+      "label_standard": "total_current_assets",
+      "is_canonical": true,
+      "values": {
+        "P1": 209734861.0,
+        "P2": 183116179.0
+      }
+    },
+    {
+      "label_original": "Total assets",
+      "label_standard": "total_assets",
+      "is_canonical": true,
+      "values": {
+        "P1": 324354917.0,
+        "P2": 293029632.0
+      }
+    },
+    {
+      "label_original": "Share capital",
+      "label_standard": "share_capital",
+      "is_canonical": true,
+      "values": {
+        "P1": 404.0,
+        "P2": 418.0
+      }
+    },
+    {
+      "label_original": "Share premium",
+      "label_standard": "capital_reserve",
+      "is_canonical": true,
+      "values": {
+        "P1": 308861196.0,
+        "P2": 325578612.0
+      }
+    },
+    {
+      "label_original": "Treasury shares",
+      "label_standard": "treasury_shares",
+      "is_canonical": true,
+      "values": {
+        "P1": null,
+        "P2": null
+      }
+    },
+    {
+      "label_original": "Shares held for shares award scheme",
+      "label_standard": "shares_held_for_award_scheme",
+      "is_canonical": false,
+      "values": {
+        "P1": null,
+        "P2": null
+      }
+    },
+    {
+      "label_original": "Other reserves",
+      "label_standard": "other_reserves",
+      "is_canonical": false,
+      "values": {
+        "P1": 3603145.0,
+        "P2": 2051062.0
+      }
+    },
+    {
+      "label_original": "Accumulated losses",
+      "label_standard": "retained_earnings",
+      "is_canonical": true,
+      "values": {
+        "P1": -139801785.0,
+        "P2": -175616885.0
+      }
+    },
+    {
+      "label_original": "Equity attributable to equity holders of the Company",
+      "label_standard": "total_equity_attributable_to_parent",
+      "is_canonical": true,
+      "values": {
+        "P1": 172662960.0,
+        "P2": 152013207.0
+      }
+    },
+    {
+      "label_original": "Non-controlling interests",
+      "label_standard": "noncontrolling_interest",
+      "is_canonical": true,
+      "values": {
+        "P1": -58882.0,
+        "P2": -56840.0
+      }
+    },
+    {
+      "label_original": "Total equity",
+      "label_standard": "total_equity",
+      "is_canonical": true,
+      "values": {
+        "P1": 172604078.0,
+        "P2": 151956367.0
+      }
+    },
+    {
+      "label_original": "Deferred tax liabilities",
+      "label_standard": "deferred_tax_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 1480825.0,
+        "P2": 968230.0
+      }
+    },
+    {
+      "label_original": "Financial liabilities at fair value through profit or loss",
+      "label_standard": "financial_liabilities_fvpl",
+      "is_canonical": false,
+      "values": {
+        "P1": null,
+        "P2": 378720.0
+      }
+    },
+    {
+      "label_original": "Borrowings",
+      "label_standard": "long_term_borrowings",
+      "is_canonical": true,
+      "values": {
+        "P1": 1175045.0,
+        "P2": 610103.0
+      }
+    },
+    {
+      "label_original": "Notes payable",
+      "label_standard": "notes_payable",
+      "is_canonical": true,
+      "values": {
+        "P1": 38009069.0,
+        "P2": 34610966.0
+      }
+    },
+    {
+      "label_original": "Lease liabilities",
+      "label_standard": "non_current_lease_liabilities",
+      "is_canonical": false,
+      "values": {
+        "P1": 3134776.0,
+        "P2": 3598252.0
+      }
+    },
+    {
+      "label_original": "Other non-current liabilities",
+      "label_standard": "other_non_current_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 15484.0,
+        "P2": 32899.0
+      }
+    },
+    {
+      "label_original": "(subtotal) Non-current liabilities",
+      "label_standard": "total_non_current_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 43815199.0,
+        "P2": 40199170.0
+      }
+    },
+    {
+      "label_original": "Trade payables",
+      "label_standard": "accounts_payable",
+      "is_canonical": true,
+      "values": {
+        "P1": 25193149.0,
+        "P2": 22980506.0
+      }
+    },
+    {
+      "label_original": "Payables to merchants",
+      "label_standard": "payables_to_merchants",
+      "is_canonical": false,
+      "values": {
+        "P1": 25131850.0,
+        "P2": 23798004.0
+      }
+    },
+    {
+      "label_original": "Advances from transacting users",
+      "label_standard": "contract_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 11147206.0,
+        "P2": 8547635.0
+      }
+    },
+    {
+      "label_original": "Other payables and accruals",
+      "label_standard": "other_current_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 21340998.0,
+        "P2": 17942215.0
+      }
+    },
+    {
+      "label_original": "Borrowings",
+      "label_standard": "short_term_borrowings",
+      "is_canonical": true,
+      "values": {
+        "P1": 1079.0,
+        "P2": 19321793.0
+      }
+    },
+    {
+      "label_original": "Notes payable",
+      "label_standard": "current_notes_payable",
+      "is_canonical": false,
+      "values": {
+        "P1": 16567532.0,
+        "P2": null
+      }
+    },
+    {
+      "label_original": "Deferred revenues",
+      "label_standard": "deferred_revenues",
+      "is_canonical": false,
+      "values": {
+        "P1": 5724688.0,
+        "P2": 5598132.0
+      }
+    },
+    {
+      "label_original": "Lease liabilities",
+      "label_standard": "current_lease_liabilities",
+      "is_canonical": false,
+      "values": {
+        "P1": 2622066.0,
+        "P2": 2479785.0
+      }
+    },
+    {
+      "label_original": "Income tax liabilities",
+      "label_standard": "income_tax_liabilities",
+      "is_canonical": false,
+      "values": {
+        "P1": 207072.0,
+        "P2": 206025.0
+      }
+    },
+    {
+      "label_original": "(subtotal) Current liabilities",
+      "label_standard": "total_current_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 107935640.0,
+        "P2": 100874095.0
+      }
+    },
+    {
+      "label_original": "Total liabilities",
+      "label_standard": "total_liabilities",
+      "is_canonical": true,
+      "values": {
+        "P1": 151750839.0,
+        "P2": 141073265.0
+      }
+    },
+    {
+      "label_original": "Total equity and liabilities",
+      "label_standard": "total_liabilities_and_equity",
+      "is_canonical": true,
+      "values": {
+        "P1": 324354917.0,
+        "P2": 293029632.0
+      }
+    }
+  ]
+}

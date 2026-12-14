@@ -1,0 +1,325 @@
+{
+  "company_id": "meituan",
+  "statement": "income_statement",
+  "periods": [
+    {
+      "key": "P1",
+      "label_in_source": "2024",
+      "period_end_date": "2024-12-31",
+      "fiscal_year": 2024,
+      "period_type": "annual",
+      "period_basis": "ytd",
+      "period_months": 12,
+      "is_comparative": false
+    },
+    {
+      "key": "P2",
+      "label_in_source": "2023",
+      "period_end_date": "2023-12-31",
+      "fiscal_year": 2023,
+      "period_type": "annual",
+      "period_basis": "ytd",
+      "period_months": 12,
+      "is_comparative": true
+    }
+  ],
+  "line_items": [
+    {
+      "label_original": "Revenues",
+      "label_standard": "revenue",
+      "is_canonical": true,
+      "values": {
+        "P1": 337591576.0,
+        "P2": 276744954.0
+      }
+    },
+    {
+      "label_original": "Including: Interest revenue",
+      "label_standard": "interest_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 1964341.0,
+        "P2": 1449743.0
+      }
+    },
+    {
+      "label_original": "Cost of revenues",
+      "label_standard": "cost_of_revenue",
+      "is_canonical": true,
+      "values": {
+        "P1": -207806982.0,
+        "P2": -179553793.0
+      }
+    },
+    {
+      "label_original": "Gross profit",
+      "label_standard": "gross_profit",
+      "is_canonical": true,
+      "values": {
+        "P1": 129784594.0,
+        "P2": 97191161.0
+      }
+    },
+    {
+      "label_original": "Selling and marketing expenses",
+      "label_standard": "selling_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": -63975235.0,
+        "P2": -58616997.0
+      }
+    },
+    {
+      "label_original": "Research and development expenses",
+      "label_standard": "rd_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": -21053601.0,
+        "P2": -21201005.0
+      }
+    },
+    {
+      "label_original": "General and administrative expenses",
+      "label_standard": "admin_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": -10729203.0,
+        "P2": -9372067.0
+      }
+    },
+    {
+      "label_original": "Net provisions for impairment losses on financial and contract assets",
+      "label_standard": "net_provisions_for_impairment_losses",
+      "is_canonical": false,
+      "values": {
+        "P1": -897505.0,
+        "P2": -1135405.0
+      }
+    },
+    {
+      "label_original": "Fair value changes of other financial investments at fair value through profit or loss",
+      "label_standard": "fair_value_changes_financial_investments",
+      "is_canonical": false,
+      "values": {
+        "P1": 140921.0,
+        "P2": 234227.0
+      }
+    },
+    {
+      "label_original": "Other gains, net",
+      "label_standard": "other_operating_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 3574985.0,
+        "P2": 6315473.0
+      }
+    },
+    {
+      "label_original": "Operating profit",
+      "label_standard": "operating_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 36844956.0,
+        "P2": 13415387.0
+      }
+    },
+    {
+      "label_original": "Finance income",
+      "label_standard": "interest_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 1291807.0,
+        "P2": 818986.0
+      }
+    },
+    {
+      "label_original": "Finance costs",
+      "label_standard": "interest_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": -1337038.0,
+        "P2": -1425157.0
+      }
+    },
+    {
+      "label_original": "Share of profits of investments accounted for using the equity method",
+      "label_standard": "investment_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 1185704.0,
+        "P2": 1212652.0
+      }
+    },
+    {
+      "label_original": "Profit before income tax",
+      "label_standard": "income_before_tax",
+      "is_canonical": true,
+      "values": {
+        "P1": 37985429.0,
+        "P2": 14021868.0
+      }
+    },
+    {
+      "label_original": "Income tax expenses",
+      "label_standard": "income_tax_expense",
+      "is_canonical": true,
+      "values": {
+        "P1": -2177107.0,
+        "P2": -164537.0
+      }
+    },
+    {
+      "label_original": "Profit for the year",
+      "label_standard": "net_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 35808322.0,
+        "P2": 13857331.0
+      }
+    },
+    {
+      "label_original": "Equity holders of the Company",
+      "label_standard": "net_income_attributable_to_parent",
+      "is_canonical": true,
+      "values": {
+        "P1": 35807179.0,
+        "P2": 13855828.0
+      }
+    },
+    {
+      "label_original": "Non-controlling interests",
+      "label_standard": "net_income_attributable_to_nci",
+      "is_canonical": true,
+      "values": {
+        "P1": 1143.0,
+        "P2": 1503.0
+      }
+    },
+    {
+      "label_original": "Basic earnings per share (RMB)",
+      "label_standard": "eps_basic",
+      "is_canonical": true,
+      "values": {
+        "P1": 5.85,
+        "P2": 2.23
+      }
+    },
+    {
+      "label_original": "Diluted earnings per share (RMB)",
+      "label_standard": "eps_diluted",
+      "is_canonical": true,
+      "values": {
+        "P1": 5.66,
+        "P2": 2.11
+      }
+    },
+    {
+      "label_original": "Share of other comprehensive (loss)/income of investments accounted for using the equity method",
+      "label_standard": "share_of_oci_of_associates",
+      "is_canonical": false,
+      "values": {
+        "P1": -4218.0,
+        "P2": 5192.0
+      }
+    },
+    {
+      "label_original": "Fair value changes of debt instruments at fair value through other comprehensive income",
+      "label_standard": "fv_changes_debt_instruments_oci",
+      "is_canonical": false,
+      "values": {
+        "P1": 74913.0,
+        "P2": 334551.0
+      }
+    },
+    {
+      "label_original": "Net provisions for impairment losses on debt instruments at fair value through other comprehensive income",
+      "label_standard": "impairment_debt_instruments_oci",
+      "is_canonical": false,
+      "values": {
+        "P1": 4675.0,
+        "P2": 142190.0
+      }
+    },
+    {
+      "label_original": "Net movement for net investment hedges",
+      "label_standard": "net_movement_net_investment_hedges",
+      "is_canonical": false,
+      "values": {
+        "P1": 351737.0,
+        "P2": 0.0
+      }
+    },
+    {
+      "label_original": "Currency translation differences",
+      "label_standard": "currency_translation_differences",
+      "is_canonical": false,
+      "values": {
+        "P1": -3553277.0,
+        "P2": -1577819.0
+      }
+    },
+    {
+      "label_original": "Share of other comprehensive income of investments accounted for using the equity method (non-recycling)",
+      "label_standard": "share_of_oci_non_recycling",
+      "is_canonical": false,
+      "values": {
+        "P1": 2038.0,
+        "P2": 36880.0
+      }
+    },
+    {
+      "label_original": "Fair value changes of other financial investments at fair value through other comprehensive income",
+      "label_standard": "fv_changes_equity_investments_oci",
+      "is_canonical": false,
+      "values": {
+        "P1": 493470.0,
+        "P2": -426513.0
+      }
+    },
+    {
+      "label_original": "Currency translation differences (non-recycling)",
+      "label_standard": "currency_translation_differences_non_recycling",
+      "is_canonical": false,
+      "values": {
+        "P1": 4490470.0,
+        "P2": 1852874.0
+      }
+    },
+    {
+      "label_original": "Other comprehensive income for the year",
+      "label_standard": "other_comprehensive_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 1859808.0,
+        "P2": 367355.0
+      }
+    },
+    {
+      "label_original": "Total comprehensive income for the year",
+      "label_standard": "total_comprehensive_income",
+      "is_canonical": true,
+      "values": {
+        "P1": 37668130.0,
+        "P2": 14224686.0
+      }
+    },
+    {
+      "label_original": "Total comprehensive income for the year attributable to Equity holders of the Company",
+      "label_standard": "total_comprehensive_income_attributable_to_parent",
+      "is_canonical": false,
+      "values": {
+        "P1": 37666987.0,
+        "P2": 14223183.0
+      }
+    },
+    {
+      "label_original": "Total comprehensive income for the year attributable to Non-controlling interests",
+      "label_standard": "total_comprehensive_income_attributable_to_nci",
+      "is_canonical": false,
+      "values": {
+        "P1": 1143.0,
+        "P2": 1503.0
+      }
+    }
+  ]
+}

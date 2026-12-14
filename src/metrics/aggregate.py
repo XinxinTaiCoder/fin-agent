@@ -1,4 +1,4 @@
-from src.ingestion.loader import PROJECT_ROOT
+from src.ingestion.loader import PROJECT_ROOT, report_sources
 from src.metrics.schema import StructuredStatement
 
 STATEMENTS = ("income_statement", "balance_sheet", "cash_flow_statement")
@@ -19,8 +19,8 @@ ALWAYS_POSITIVE_MAGNITUDE_FIELDS = {
 }
 
 
-def load_statement(company_id: str, statement: str) -> StructuredStatement:
-    path = PROJECT_ROOT / "data" / "interim" / company_id / f"{statement}_structured.json"
+def load_statement(company_id: str, statement: str, suffix: str = "") -> StructuredStatement:
+    path = PROJECT_ROOT / "data" / "interim" / company_id / f"{statement}{suffix}_structured.json"
     return StructuredStatement.model_validate_json(path.read_text(encoding="utf-8"))
 
 
@@ -34,8 +34,21 @@ def load_company_facts_by_fiscal_year(company_id: str) -> dict[int, dict[str, fl
     a discrete quarter and a YTD cumulative figure for the same fiscal year.
     """
     facts: dict[int, dict[str, float]] = {}
+    # Primary filing first. A supplementary (older) filing only adds fiscal
+    # years the primary one lacks: where both report a year, the newer
+    # filing's figures win, since they include any restatement.
+    for suffix, _report in report_sources(company_id):
+        source = _facts_from_filing(company_id, suffix)
+        for year, fields in source.items():
+            if year not in facts:
+                facts[year] = fields
+    return facts
+
+
+def _facts_from_filing(company_id: str, suffix: str) -> dict[int, dict[str, float]]:
+    facts: dict[int, dict[str, float]] = {}
     for statement in STATEMENTS:
-        parsed = load_statement(company_id, statement)
+        parsed = load_statement(company_id, statement, suffix)
         period_key_to_year = {p.key: p.fiscal_year for p in parsed.periods}
         for item in parsed.line_items:
             if not item.is_canonical:

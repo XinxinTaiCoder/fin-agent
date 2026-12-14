@@ -1,0 +1,858 @@
+Meituan  2025 Annual Report
+252 
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+2 
+SUMMARY OF ACCOUNTING POLICIES (Continued)
+2.2 Summary of other accounting policies (Continued)
+2.2.14 Government subsidies
+Subsidies from the government are recognised at their fair value where there is a reasonable 
+assurance that the subsidies will be received and the Group will comply with all attached 
+conditions. Under these circumstances, the subsidies are recognised as income or matched with 
+the associated costs which the subsidies are intended to compensate.
+3 
+FINANCIAL RISK MANAGEMENT
+The Group’s activities expose it to a variety of financial risks: market risk (including foreign exchange risk, 
+cash flow and fair value interest rate risk, and price risk), credit risk and liquidity risk. The Group’s overall 
+risk management programme focuses on the unpredictability of financial markets and seeks to minimise 
+potential adverse effects on the Group’s financial performance. Risk management is carried out by the senior 
+management of the Group.
+3.1 Financial risk factors
+3.1.1 Market risk
+(a) 
+Foreign exchange risk
+Foreign exchange risk arises when future commercial transactions or recognised assets and 
+liabilities are denominated in a currency that is not the Group entities’ functional currency or 
+from certain net investments in foreign operations. The functional currency of the Company 
+is USD whereas the functional currency of its subsidiaries operating in various countries and 
+regions is primarily their local legal currencies.
+The Group manages its foreign exchange risk by performing regular reviews of the Group’s 
+net foreign exchange exposures and tries to minimise these exposures through natural 
+hedges, wherever possible. The Group operates mainly in the PRC with most of the 
+transactions settled in RMB. The management considers that the business is not exposed to 
+any significant foreign exchange risk as there are no significant financial assets or liabilities of 
+the Group denominated in the currencies other than the respective functional currencies of 
+the Group’s entities.
+
+
+Meituan  2025 Annual Report
+253   
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.1 Market risk (Continued)
+(a) 
+Foreign exchange risk (Continued)
+In order to better manage the foreign exchange risk of certain net investments in major 
+foreign operations in the PRC, the Group enters into fixed-fixed cross currency interest 
+rate swaps (the “CCIRSs”) to buy USD for RMB and applies hedge accounting. There is an 
+economic relationship between the hedged items and the hedging instruments as the net 
+investment’s translation risk will be mitigated by the forward foreign exchange risk of the 
+CCIRSs. The Group does not hedge 100% of its net investments in foreign operations, and 
+so the hedged items are identified as a portion of the outstanding net investments in foreign 
+operations up to the notional and interest amount of the CCIRSs.
+No ineffectiveness is expected unless changes in circumstances affect the foreign operations 
+such that the critical terms of the hedging instruments no longer match exactly with the 
+hedged items, the Group uses the hypothetical derivative method to assess effectiveness. 
+Hedge ineffectiveness in relation to the CCIRSs was negligible for 2025.
+The effects of the foreign currency-related hedging instruments on the Group’s financial 
+position and performance are as follows:
+2025
+2024
+RMB’000
+RMB’000
+ 
+ 
+ 
+Carrying amount included in 
+ Other non-current liabilities
+530,735
+–
+Carrying amount included in 
+ non-current portion of Prepayments, 
+ deposits and other assets (Note 22)
+–
+420,579
+Notional amount
+27,010,119
+17,645,090
+Maturity date
+April 2, 2028-
+November 5, 2032
+April 2, 2028,
+October 2, 2029
+Hedge ratio
+1:1
+1:1
+Change in fair value of forward foreign 
+ exchange rate of hedging 
+ instruments recognised in OCI for 
+ the year (Note 27)
+(1,497,573)
+228,087
+Change in value of hedged items 
+ used to determine hedge 
+ effectiveness for the year
+1,497,573
+(228,087)
+Weighted average hedged foreign 
+ exchange rate for the outstanding 
+ hedge instruments (including 
+ forward points)
+RMB7.0645:USD1.0000
+RMB7.0580:USD1.0000
+As of December 31, 2025, the Group considered that any reasonable changes in foreign 
+exchange rates between currencies other than RMB and USD would not result in a significant 
+change in the Group’s results. Accordingly, no sensitivity analysis is presented for such 
+foreign exchange risk.
+
+
+Meituan  2025 Annual Report
+254 
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.1 Market risk (Continued)
+(b) 
+Cash flow and fair value interest rate risk
+The Group’s income and operating cash flows are substantially independent of changes in 
+market interest rates and the Group has no significant interest-bearing assets except for 
+cash and cash equivalents, restricted cash, loan receivables and treasury investments at 
+amortised cost, and details of which have been disclosed in Note 25, Note 22(a) and Note 
+21.
+The Group’s exposure to changes in interest rates is also attributable to its borrowings and 
+notes payable, details of which have been disclosed in Note 31 and Note 32. Borrowings 
+and notes payable carried at floating rates expose the Group to cash flow interest rate risk 
+whereas those carried at fixed rates expose the Group to fair value interest rate risk.
+As of December 31, 2025, the Group’s notes payable were carried at fixed rates, and the 
+Group’s borrowings were partially carried at floating rates, based on a downward adjustment 
+from the Loan Prime Rate (“LPR”).
+(c) 
+Price risk
+The Group is exposed to price risk in respect of financial assets measured at fair value 
+held by the Group. The Group is not exposed to commodity price risk. To manage its price 
+risk arising from the financial assets, the Group diversifies its portfolio. Each investment 
+is managed by senior management on a case by case basis. The sensitivity analysis is 
+performed by management (Note 3.3.4).
+3.1.2 Credit risk
+The Group is exposed to credit risk in relation to certain financial and contract assets, of which 
+the carrying amounts represent the Group’s maximum exposure to the credit risk. The ECL arising 
+from the credit risk are presented as “Net provisions for impairment losses on financial and 
+contract assets” in the consolidated income statement.
+
+
+Meituan  2025 Annual Report
+255   
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.2 Credit risk (Continued)
+(a) 
+Cash and cash equivalents, restricted cash and treasury investments
+To manage credit risk arising from cash and cash equivalents, restricted cash and treasury 
+investments, the Group only transacts with state-owned or reputable financial institutions. 
+There has been no recent history of default in relation to these institutions. These instruments 
+are considered to have a low credit risk and the counterparty has a strong capacity to 
+meet its contractual cash flows obligations in the near term. The identified credit losses are 
+immaterial.
+(b) 
+Trade receivables and contract assets
+To manage credit risk arising from trade receivables and contract assets, the Group has 
+policies in place to ensure that credit terms are made to counterparties with an appropriate 
+credit history and the management performs ongoing credit evaluations of its counterparties. 
+The credit period granted to the customers is usually no more than 180 days considering 
+their financial position, past experience and other factors.
+The contract assets relate to unbilled work in progress and have substantially the same risk 
+characteristics as the trade receivables for the same types of contracts. To measure the 
+ECL, trade receivables and contract assets have been grouped based on shared credit risk 
+characteristics and the days past due.
+The Group applies the IFRS 9 simplified approach to measure ECL which uses lifetime 
+expected loss allowance for all trade receivables and contract assets. The expected loss 
+rates are based on the payment profiles of sales over a period of 36 months or enough 
+credit cycle for those new lines of business and the corresponding historical credit losses 
+experienced within this period. The Group identifies the per capita disposable income of 
+urban residents and the total retail sales of consumer goods of the countries to be the most 
+relevant factors, and accordingly adjusts the historical loss rates based on expected changes 
+in these factors to reflect current and forward-looking information on macroeconomic factors 
+affecting the ability of the customers to settle the financial assets.
+Trade receivables are written off when there is no reasonable expectation of recovery with 
+indicators including, amongst others, the failure of a debtor to engage in a repayment plan 
+with the Group, and a failure to make contractual payments after exhausting all practical 
+recovery efforts. Subsequent recoveries of amounts previously written off are credited 
+against the same line item. Details of the allowance for impairment of trade receivables are 
+disclosed in Note 24.
+
+
+Meituan  2025 Annual Report
+256 
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.2 Credit risk (Continued)
+(c) 
+Loan receivables
+To manage credit risk arising from loan receivables, standardised credit management 
+procedures are performed. For pre-approval investigation, the Group optimises the review 
+process using big data technology through its platform and system, including credit analysis, 
+assessment of collectability of borrowers, monitoring the cash flows status of the merchants, 
+possibility of misconduct and fraudulent activities. In terms of credit examining management, 
+specific policies and procedures are established to assess loans offering. For subsequent 
+monitoring, the Group monitors the cash flows and operation status of each borrower. Once 
+the loan is issued, all borrowers will be assessed by fraud examination model to prevent 
+fraudulent behaviours. In post-loan supervision, the Group establishes risk monitoring alert 
+system through periodical monitoring. The estimation of credit exposure for risk management 
+purposes is complex and requires use of models as the exposure varies with changes in 
+market conditions, expected cash flows and passage of time. The assessment of credit risk 
+of a portfolio of assets entails further estimations as to the likelihood of defaults occurring, 
+and to the associated loss ratios once defaulted. The Group measures credit risk using 
+Probability of Default (“PD”), Exposure at Default (“EAD”) and Loss Given Default (“LGD”). 
+This is consistent with the general approach used for the purpose of measuring ECL under 
+IFRS 9.
+(i) 
+ECL model for loan receivables:
+The impairment of loan receivables was provided based on the “three-stages” model 
+by referring to the changes in credit quality since initial recognition.
+• 
+The loan receivables that are not credit-impaired on initial recognition are 
+classified in “Stage 1” and have its credit risk continuously monitored by the 
+Group. The ECL is measured on a 12-month basis.
+• 
+If an SICR (as defined below) since initial recognition is identified, the loan 
+receivables are moved to “Stage 2” but are not yet deemed to be credit-impaired. 
+The ECL is measured on lifetime basis.
+• 
+If the loan receivables are credit-impaired (as defined below), then they are moved 
+to “Stage 3”. The ECL is measured on lifetime basis.
+
+
+Meituan  2025 Annual Report
+257   
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.2 Credit risk (Continued)
+(c) 
+Loan receivables (Continued)
+(i) 
+ECL model for loan receivables: (Continued)
+• 
+In Stages 1 and 2, interest revenue is calculated on the gross carrying amount 
+(without deducting the loss allowance). If in Stage 3, the Group is required to 
+calculate the interest revenue by applying the effective interest rate method 
+in subsequent reporting periods to the amortised cost of the loan receivables 
+(the gross carrying amount net of loss allowance) other than the gross carrying 
+amount.
+The key judgements and assumptions adopted by the Group in addressing the 
+requirements of the standard are discussed below:
+• 
+Significant increase in credit risk (SICR)
+The Group considers loan receivables to have experienced an SICR if the 
+borrower is past due more than 1 day on its contractual payments.
+• 
+Definition of default and credit-impaired assets
+The Group defines a financial instrument as in default and credit-impaired, when 
+the borrower is more than 90 days past due on its contractual payments. This has 
+been applied to all loan receivables held by the Group.
+• 
+Measuring ECL – Explanation of inputs, assumptions and estimation techniques
+The ECL is measured on either a 12-month or lifetime basis depending on 
+whether an SICR has occurred since initial recognition or whether an asset is 
+considered to be credit-impaired. ECL are the discounted product of the PD, 
+EAD, and LGD.
+The ECL is determined by projecting the PD, EAD and LGD for each future month 
+and for each portfolio and these three components are multiplied together. This 
+effectively calculates an ECL for each future month, which is then discounted 
+back to the reporting period end and summarised. The discount rate used in the 
+ECL calculation is the original effective interest rate or an approximation thereof.
+
+
+Meituan  2025 Annual Report
+258 
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.2 Credit risk (Continued)
+(c) 
+Loan receivables (Continued)
+(i) 
+ECL model for loan receivables: (Continued)
+• 
+Forward-looking information incorporated in the ECL models
+The calculation of ECL incorporates forward-looking information. The Group has 
+performed historical analysis and identified the per capita disposable income of 
+urban residents as the key economic variables impacting credit risk and ECL.
+As with any economic forecasts, the projections and likelihoods of occurrence 
+are subject to a high degree of inherent uncertainty and therefore the actual 
+outcomes may be significantly different to those projected. The Group considers 
+these forecasts to represent its best estimate of the possible outcomes and 
+has analysed the non-linearities and asymmetries within the Group’s different 
+portfolios to establish that the chosen scenarios are appropriately representative 
+of the range of possible scenarios.
+• 
+Grouping of instruments for losses measured on a collective basis
+For ECL provisions modeled on a collective basis, a grouping of exposures is 
+performed on the basis of shared risk characteristics, such that risk exposures 
+within a group are homogeneous.
+(ii) 
+Loss allowance
+The loss allowance recognised in the reporting period is impacted by a variety of 
+factors, as described below:
+• 
+Transfers between Stage 1, Stage 2 or Stage 3 due to loan receivables 
+experiencing significant increases (or decreases) of credit risk in the reporting 
+period, and the subsequent “step up” (or “step down”) between 12-month and 
+lifetime ECL;
+
+
+Meituan  2025 Annual Report
+259   
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.2 Credit risk (Continued)
+(c) 
+Loan receivables (Continued)
+(ii) 
+Loss allowance (Continued)
+• 
+Increases of loss allowance for new financial instruments recognised, as well as 
+decreases due to loan receivables derecognition in the reporting period;
+• 
+Loan receivables derecognised and write-offs of loss allowance related to assets 
+that were written off during the reporting period, and the subsequent recovery; 
+and
+• 
+Changes in the inputs, assumptions and estimation techniques of ECL calculation 
+during the reporting period.
+The gross carrying amount of the loan receivables explains their significance to the 
+changes in the loss allowance as discussed above:
+Stage 1
+Stage 2
+Stage 3
+Total
+12-month ECL
+Lifetime ECL
+Lifetime ECL
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+ 
+ 
+ 
+ 
+ 
+Gross carrying amount as of 
+ January 1, 2025
+9,721,105
+93,717
+57,315
+9,872,137
+Transfers:
+ Transfer from Stage 1 to Stage 2
+(255,190)
+255,190
+–
+–
+ Transfer from Stage 1 to Stage 3
+(400,443)
+–
+400,443
+–
+ Transfer from Stage 2 to Stage 1
+136
+(136)
+–
+–
+ Transfer from Stage 2 to Stage 3
+–
+(98,742)
+98,742
+–
+Net increases/(decreases)
+10,106,885
+(18,913)
+(76,802)
+10,011,170
+Write-offs
+–
+–
+(457,495)
+(457,495)
+Recovered after written off
+–
+–
+73,727
+73,727
+Gross carrying amount as of 
+ December 31, 2025
+19,172,493
+231,116
+95,930
+19,499,539
+
+
+Meituan  2025 Annual Report
+260 
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.2 Credit risk (Continued)
+(c) 
+Loan receivables (Continued)
+(ii) 
+Loss allowance (Continued)
+Stage 1
+Stage 2
+Stage 3
+Total
+12-month ECL
+Lifetime ECL
+Lifetime ECL
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+ 
+ 
+ 
+ 
+ 
+Gross carrying amount as of 
+ January 1, 2024
+8,372,567
+49,109
+17,698
+8,439,374
+Transfers:
+ Transfer from Stage 1 to Stage 2
+(183,141)
+183,141
+–
+–
+ Transfer from Stage 1 to Stage 3
+(420,861)
+–
+420,861
+–
+ Transfer from Stage 2 to Stage 1
+235
+(235)
+–
+–
+ Transfer from Stage 2 to Stage 3
+–
+(223,944)
+223,944
+–
+Net increases/(decreases)
+1,952,305
+85,646
+(20,335)
+2,017,616
+Write-offs
+–
+–
+(650,485)
+(650,485)
+Recovered after written off
+–
+–
+65,632
+65,632
+Gross carrying amount as of 
+ December 31, 2024
+9,721,105
+93,717
+57,315
+9,872,137
+
+
+Meituan  2025 Annual Report
+261   
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.2 Credit risk (Continued)
+(c) 
+Loan receivables (Continued)
+(ii) 
+Loss allowance (Continued)
+The following table explains the changes in the loss allowance for loan receivables 
+between the beginning and the end of the reporting period due to these factors:
+Stage 1
+Stage 2
+Stage 3
+Total
+12-month ECL
+Lifetime ECL
+Lifetime ECL
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+ 
+ 
+ 
+ 
+ 
+Loss allowance as of 
+ January 1, 2025
+(334,637)
+(51,336)
+(31,329)
+(417,302)
+Transfers:
+ Transfer from Stage 1 to Stage 2
+6,941
+(126,141)
+–
+(119,200)
+ Transfer from Stage 1 to Stage 3
+10,892
+–
+(208,571)
+(197,679)
+ Transfer from Stage 2 to Stage 1
+(4)
+67
+–
+63
+ Transfer from Stage 2 to Stage 3
+–
+48,808
+(51,430)
+(2,622)
+Net (increases)/decreases
+(274,907)
+9,349
+40,001
+(225,557)
+Write-offs
+–
+–
+457,495
+457,495
+Recovered after written off
+–
+–
+(73,727)
+(73,727)
+Changes in ECL measurement
+209,099
+17,386
+(179,930)
+46,555
+Loss allowance as of 
+ December 31, 2025
+(382,616)
+(101,867)
+(47,491)
+(531,974)
+
+
+Meituan  2025 Annual Report
+262 
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.2 Credit risk (Continued)
+(c) 
+Loan receivables (Continued)
+(ii) 
+Loss allowance (Continued)
+Stage 1
+Stage 2
+Stage 3
+Total
+12-month ECL
+Lifetime ECL
+Lifetime ECL
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+ 
+ 
+ 
+ 
+ 
+Loss allowance as of 
+ January 1, 2024
+(275,143)
+(103,043)
+(54,066)
+(432,252)
+Transfers:
+ Transfer from Stage 1 to Stage 2
+6,161
+(116,518)
+–
+(110,357)
+ Transfer from Stage 1 to Stage 3
+14,159
+–
+(288,309)
+(274,150)
+ Transfer from Stage 2 to Stage 1
+(8)
+150
+–
+142
+ Transfer from Stage 2 to Stage 3
+–
+142,476
+(153,412)
+(10,936)
+Net (increases)/decreases
+(65,682)
+4,734
+46,784
+(14,164)
+Write-offs
+–
+–
+650,485
+650,485
+Recovered after written off
+–
+–
+(65,632)
+(65,632)
+Changes in ECL measurement
+(14,124)
+20,865
+(167,179)
+(160,438)
+Loss allowance as of 
+ December 31, 2024
+(334,637)
+(51,336)
+(31,329)
+(417,302)
+(iii) 
+Write-off policy
+The Group writes off loan receivables, in whole or in part, when it has exhausted all 
+practical recovery efforts and has concluded there is no reasonable expectation of 
+recovery. Indicators that there is no reasonable expectation of recovery include ceasing 
+enforcement activity.
+The Group may write off loan receivables that are still subject to enforcement activity.
+(iv) 
+Modification
+The Group rarely modifies the terms of loans provided to customers due to commercial 
+renegotiations, or for distressed loans, with a view to maximising recovery. The Group 
+considers the impact from such modification is not significant.
+
+
+Meituan  2025 Annual Report
+263   
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.1 Financial risk factors (Continued)
+3.1.3 Liquidity risk
+The Group aims to maintain sufficient cash and cash equivalents. Due to the dynamic nature of the 
+underlying businesses, the policy of the Group is to regularly monitor the Group’s liquidity risk and 
+to maintain adequate cash and cash equivalents or to adjust financing arrangements to meet the 
+Group’s liquidity requirements.
+The Group analyses its non-derivative financial liabilities into relevant maturity grouping based 
+on the remaining year at each reporting period end to the contractual maturity date. The amount 
+disclosed in the table is the contractual undiscounted cash flows.
+Less than
+1 year
+Between 1 
+and 2 years
+Between 2 
+and 5 years
+Over 
+5 years
+Total
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+ 
+ 
+ 
+ 
+ 
+ 
+As of December 31, 2025
+Trade payables
+34,571,567
+–
+–
+–
+34,571,567
+Payables to merchants
+29,197,500
+–
+–
+–
+29,197,500
+Advances from transacting users
+12,031,200
+–
+–
+–
+12,031,200
+Other payables and accruals (excluding 
+ non-financial liabilities items)
+14,036,248
+–
+–
+–
+14,036,248
+Borrowings
+3,975,886
+673,842
+17,696,586
+1,625,273
+23,971,587
+Notes payable
+12,555,756
+2,087,139
+32,744,607
+21,667,972
+69,055,474
+Lease liabilities
+2,860,453
+1,462,642
+2,008,972
+268,497
+6,600,564
+109,228,610
+4,223,623
+52,450,165
+23,561,742
+189,464,140
+Less than
+1 year
+Between 1 
+and 2 years
+Between 2 
+and 5 years
+Over 
+5 years
+Total
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+RMB’000
+ 
+ 
+ 
+ 
+ 
+ 
+As of December 31, 2024
+Trade payables
+25,193,149
+–
+–
+–
+25,193,149
+Payables to merchants
+25,131,850
+–
+–
+–
+25,131,850
+Advances from transacting users
+11,147,206
+–
+–
+–
+11,147,206
+Other payables and accruals (excluding 
+ non-financial liabilities items)
+12,458,322
+–
+–
+–
+12,458,322
+Borrowings
+35,865
+37,411
+363,358
+1,017,563
+1,454,197
+Notes payable
+17,596,712
+12,217,965
+21,021,157
+9,415,936
+60,251,770
+Lease liabilities
+2,771,887
+1,679,424
+1,562,094
+28,120
+6,041,525
+94,334,991
+13,934,800
+22,946,609
+10,461,619
+141,678,019
+
+
+Meituan  2025 Annual Report
+264 
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+3 
+FINANCIAL RISK MANAGEMENT (Continued)
+3.2 Capital management
+The Group’s objectives when managing capital are to:
+• 
+Safeguard its ability to continue as a going concern, so that it can continue to provide returns for 
+shareholders and benefits for other stakeholders; and
+• 
+Maintain an optimal capital structure to reduce the cost of capital.
+In order to maintain or adjust the capital structure, the Group may adjust the amount of dividends paid 
+to Shareholders, return capital to Shareholders, issue new shares or sell assets to reduce debt.
+The Group monitors capital (including share capital, share premium, treasury shares and shares held for 
+shares award scheme) by regularly reviewing the capital structure. As a part of this review, the Group 
+considers the cost of capital and the risks associated with the issued share capital. In the opinion of the 
+Directors of the Company, the Group’s capital risk is low.
+3.3 Fair value estimation
+3.3.1 Fair value hierarchy
+This section explains the judgements and estimates made in determining the fair values of the 
+financial instruments that are recognised and measured at fair value in the consolidated financial 
+statements. To provide an indication about the reliability of the inputs used in determining the fair 
+values, the Group has classified its financial instruments into three levels prescribed under the 
+accounting standards.
+The Group analyses its financial instruments carried at fair values by level of the inputs to valuation 
+techniques used to measure the fair values. Such inputs are categorised into three levels within a 
+fair value hierarchy as follows:
+• 
+Level 1: unadjusted quoted prices in active markets for identical assets or liabilities
+• 
+Level 2: inputs other than quoted prices included within level 1 that are observable for the 
+assets or liabilities, either directly (that is, as prices) or indirectly (that is, derived from prices)
+• 
+Level 3: inputs for the assets or liabilities that are not based on observable market data (that 
+is, unobservable inputs)

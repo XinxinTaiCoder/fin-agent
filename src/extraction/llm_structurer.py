@@ -60,7 +60,21 @@ One entry per line item in the table, each an object with:
   vocabulary below. If nothing fits well, invent a short snake_case name \
   instead and set "is_canonical" to false — do not force a bad match.
 - "is_canonical": true if label_standard is one of the vocabulary fields \
-  below, false if you invented a name because nothing fit
+  below, false if you invented a name because nothing fit. Judge by \
+  meaning, not wording: "Accumulated losses" is retained_earnings, \
+  "Borrowings" under current liabilities is short_term_borrowings. A line \
+  that only partly overlaps a field (e.g. "Restricted cash" vs \
+  cash_and_equivalents) gets an invented name instead.
+
+Rules:
+- Each vocabulary field is used by AT MOST ONE line item. When two lines \
+  would fit the same field (e.g. "Notes payable" under both non-current \
+  and current liabilities), give it to the line whose section matches the \
+  field and invent names for the others.
+- Subtotal rows are line items even when the source row has no label \
+  (only numbers right after a group of items, e.g. under "Current \
+  assets"). Name them from the group they total — label_original \
+  "(subtotal) Current assets", label_standard total_current_assets.
 - "values": an object mapping each period "key" (from the periods list \
   above) to its numeric value for that line item (as a number, not a \
   string; strip currency symbols/commas; parenthesized numbers are negative)
@@ -107,9 +121,11 @@ def _parse_json_object(content: str) -> dict:
 
 
 def structure_statement(
-    company_id: str, statement: str, provider: str = "glm"
+    company_id: str, statement: str, provider: str = "glm", suffix: str = ""
 ) -> StructuredStatement:
-    markdown_path = PROJECT_ROOT / "data" / "interim" / company_id / f"{statement}.md"
+    """`suffix` selects a supplementary filing's Markdown (see
+    loader.report_sources); "" is the primary filing."""
+    markdown_path = PROJECT_ROOT / "data" / "interim" / company_id / f"{statement}{suffix}.md"
     markdown = markdown_path.read_text(encoding="utf-8")
 
     prompt = PROMPT_TEMPLATE.format(

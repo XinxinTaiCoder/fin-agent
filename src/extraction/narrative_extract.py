@@ -1,6 +1,6 @@
 import pymupdf
 
-from src.ingestion.loader import PROJECT_ROOT, get_company, get_raw_report_path
+from src.ingestion.loader import PROJECT_ROOT, get_company, get_raw_report_path, load_companies
 
 
 def extract_narrative_text(company_id: str, section: str) -> str:
@@ -30,6 +30,8 @@ def write_interim_narrative(company_id: str) -> list:
 
 
 if __name__ == "__main__":
-    for company_id in ("tesla", "xiaomi", "byd"):
+    import sys
+
+    for company_id in sys.argv[1:] or load_companies():
         paths = write_interim_narrative(company_id)
         print(f"{company_id}: wrote {len(paths)} files -> {[str(p) for p in paths]}")

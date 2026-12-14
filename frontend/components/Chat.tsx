@@ -18,9 +18,10 @@ const TOOL_LABELS: Record<string, string> = {
   search_financial_data: "检索年报",
   search_accounting_standards: "检索会计准则",
 };
-const COMPANY_NAMES: Record<string, string> = { tesla: "特斯拉", xiaomi: "小米", byd: "比亚迪" };
+const COMPANY_NAMES: Record<string, string> = { tesla: "特斯拉", xiaomi: "小米", byd: "比亚迪", meituan: "美团" };
 const EXAMPLES = [
-  "三家公司2025年谁的毛利率最高？",
+  "美团2025年为什么由盈转亏？",
+  "2025年哪家公司的毛利率最高？",
   "比亚迪有哪些财务风险？",
   "为什么比亚迪的利润表没有毛利润这一行？",
 ];

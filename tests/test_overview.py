@@ -33,7 +33,7 @@ def test_committed_index_loads_consistently_under_concurrent_use():
         loaded = list(pool.map(lambda _: index._load("financial_reports"), range(8)))
     docs, vectors = loaded[0]
     assert len(docs) == len(vectors) > 0
-    assert {d["metadata"]["company_id"] for d in docs} == {"tesla", "xiaomi", "byd"}
+    assert {d["metadata"]["company_id"] for d in docs} == {"tesla", "xiaomi", "byd", "meituan"}
 
 
 if __name__ == "__main__":

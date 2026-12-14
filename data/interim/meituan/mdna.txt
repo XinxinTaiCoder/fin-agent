@@ -1,0 +1,1303 @@
+Meituan  2025 Annual Report
+14 
+MANAGEMENT DISCUSSION AND ANALYSIS
+The Fourth Quarter of 2025 Compared to the Fourth Quarter of 2024
+The following table sets forth the comparative figures for the fourth quarter of 2025 and 2024:
+Unaudited
+Three Months Ended
+December 31,
+2025
+December 31,
+2024
+(RMB in thousands)
+Revenues
+92,096,429
+88,487,296
+ Including: Interest revenue
+545,331
+394,119
+ Cost of revenues
+(67,969,156)
+(55,043,149)
+Gross profit
+24,127,273
+33,444,147
+ Selling and marketing expenses
+(31,725,691)
+(17,301,322)
+ Research and development expenses
+(7,029,303)
+(5,420,285)
+ General and administrative expenses
+(3,652,661)
+(2,938,189)
+ Net provisions for impairment losses on financial
+  and contract assets
+(438,565)
+(170,390)
+ Fair value changes of other financial investments at
+  fair value through profit or loss
+1,496,964
+12,835
+ Other gains/(losses), net
+1,147,736
+(933,297)
+ 
+ 
+Operating (loss)/profit
+(16,074,247)
+6,693,499
+ Finance income
+498,498
+354,470
+ Finance costs
+(567,481)
+(468,151)
+ Share of (losses)/profits of investments accounted 
+  for using the equity method
+(38,325)
+316,482
+ 
+ 
+(Loss)/profit before income tax
+(16,181,555)
+6,896,300
+ Income tax credits/(expenses)
+1,037,273
+(674,249)
+ 
+ 
+(Loss)/profit for the period
+(15,144,282)
+6,222,051
+ 
+ 
+Non-IFRS Accounting Standards measures:
+ Adjusted EBITDA
+(14,024,955)
+11,522,592
+ Adjusted net (loss)/profit
+(15,079,906)
+9,848,538
+
+
+Meituan  2025 Annual Report
+15   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Revenues
+Our revenues increased by 4.1% to RMB92.1 billion for the fourth quarter of 2025 from RMB88.5 billion for the 
+same period of 2024.
+The following table sets forth our revenues by segment and type for the fourth quarter of 2025 and 2024:
+Unaudited
+Three Months Ended December 31, 2025
+Core Local
+Commerce
+New
+Initiatives
+Total
+(RMB in thousands)
+Revenues
+ Delivery services
+23,594,886
+–
+23,594,886
+ Commission
+23,778,171
+1,939,056
+25,717,227
+ Online marketing services
+13,136,940
+138,186
+13,275,126
+ Other services and sales
+  (including interest revenue)
+4,324,636
+25,184,554
+29,509,190
+ 
+ 
+ 
+Total
+64,834,633
+27,261,796
+92,096,429
+ 
+ 
+ 
+Unaudited
+Three Months Ended December 31, 2024
+Core Local
+Commerce
+New
+Initiatives
+Total
+ 
+(RMB in thousands)
+Revenues
+ Delivery services
+26,194,820
+–
+26,194,820
+ Commission
+24,066,077
+902,420
+24,968,497
+ Online marketing services
+12,842,276
+108,230
+12,950,506
+ Other services and sales
+  (including interest revenue)
+2,463,659
+21,909,814
+24,373,473
+ 
+ 
+ 
+Total
+65,566,832
+22,920,464
+88,487,296
+ 
+ 
+ 
+
+
+Meituan  2025 Annual Report
+16 
+MANAGEMENT DISCUSSION AND ANALYSIS
+Our revenues from the Core Local Commerce segment decreased by 1.1% to RMB64.8 billion for the fourth quarter 
+of 2025 from RMB65.6 billion for the same period of 2024. The solid growth of number of transactions and GTV 
+was recorded, which was driven by a sequential growth in annual purchase frequency, coupled with cross-selling 
+among our different services. The modest decline in our revenues was primarily driven by the elevated incentives 
+deducted from revenues, as we enhanced marketing and promotional efforts to strengthen brand awareness and 
+price competitiveness, thereby continuously improving user transaction activity and engagement in response to the 
+intensified competition.
+Our revenues from the New Initiatives segment increased by 18.9% to RMB27.3 billion for the fourth quarter of 
+2025 from RMB22.9 billion for the same period of 2024, despite the impact of discontinuation for Meituan Select (“美
+团優選”).
+Costs and Expenses
+The following table sets forth a breakdown of our costs and expenses by function for the periods indicated:
+Unaudited
+Three Months Ended
+December 31, 2025
+December 31, 2024
+Amount
+As a
+percentage
+of revenues
+Amount
+As a
+percentage
+of revenues
+(RMB in thousands, except for percentages)
+Costs and Expenses:
+ Cost of revenues
+67,969,156
+73.8%
+55,043,149
+62.2%
+ Selling and marketing expenses
+31,725,691
+34.4%
+17,301,322
+19.6%
+ Research and development expenses
+7,029,303
+7.6%
+5,420,285
+6.1%
+ General and administrative expenses
+3,652,661
+4.0%
+2,938,189
+3.3%
+
+
+Meituan  2025 Annual Report
+17   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Cost of Revenues
+Our cost of revenues increased by 23.5% to RMB68.0 billion for the fourth quarter of 2025 from RMB55.0 billion 
+for the same period of 2024, and increased by 11.6 percentage points to 73.8% from 62.2% as a percentage of 
+revenues on a year-over-year basis. The increase in amount was primarily due to the increased Number of On-
+demand Delivery transactions, higher courier incentives, expansion of our grocery retail businesses and overseas 
+businesses. The increase in cost of revenues as a percentage of revenues was mainly due to more incentives 
+deducted from revenues, higher courier incentives and enriched benefits for couriers to ensure service quality 
+amid the intensified competition, together with the more investments in overseas businesses, partially offset by the 
+improved operating efficiency of grocery retail businesses.
+Selling and Marketing Expenses
+Our selling and marketing expenses increased by 83.4% to RMB31.7 billion for the fourth quarter of 2025 from 
+RMB17.3 billion for the fourth quarter of 2024, and increased by 14.8 percentage points to 34.4% from 19.6% as a 
+percentage of revenues on a year-over-year basis. Both the increases in amount and as a percentage of revenues 
+were primarily driven by our enhancing marketing and promotional efforts to strengthen brand awareness and price 
+competitiveness, thereby continuously improving user transaction activity and engagement in response to the 
+intensified competition.
+Research and Development Expenses
+Our research and development expenses increased by 29.7% to RMB7.0 billion for the fourth quarter of 2025 from 
+RMB5.4 billion for the fourth quarter of 2024, and increased by 1.5 percentage points to 7.6% from 6.1% as a 
+percentage of revenues on a year-over-year basis. Both the increases in amount and as a percentage of revenues 
+were primarily driven by the increased corporate-level investments in AI and the increased employee benefits 
+expenses.
+General and Administrative Expenses
+Our general and administrative expenses increased by 24.3% to RMB3.7 billion for the fourth quarter of 2025 
+from RMB2.9 billion for the same period of 2024, and increased by 0.7 percentage points to 4.0% from 3.3% as a 
+percentage of revenues on a year-over-year basis. Both the increases in amount and as a percentage of revenues 
+were primarily driven by the increases in tax surcharge expenses commensurate with business scale, as well as 
+increased overseas operational expenses.
+
+
+Meituan  2025 Annual Report
+18 
+MANAGEMENT DISCUSSION AND ANALYSIS
+Net Provisions for Impairment Losses on Financial and Contract Assets
+Our net provisions for impairment losses on financial and contract assets increased to RMB438.6 million for the 
+fourth quarter of 2025 from RMB170.4 million for the same period of 2024, which reflected the changes in expected 
+credit losses for financial assets.
+Fair Value Changes of Other Financial Investments at Fair Value Through Profit or Loss
+Our fair value changes of other financial investments at fair value through profit or loss increased to a gain of 
+RMB1.5 billion for the fourth quarter of 2025 from a gain of RMB12.8 million for the same period of 2024, which was 
+driven by the fluctuation in the fair value of our investment portfolios.
+Other Gains/(Losses), Net
+Our other gains/(losses), net changed to a gain of RMB1.1 billion for the fourth quarter of 2025 from a loss of 
+RMB933.3 million for the same period of 2024, which was primarily due to the shift in foreign exchange from a loss 
+to a gain.
+Operating (Loss)/Profit
+As a result of the foregoing, our operating loss and operating margin for the fourth quarter of 2025 were RMB16.1 
+billion and negative 17.5% respectively, compared to operating profit of RMB6.7 billion and operating margin of 7.6% 
+for the same period of 2024.
+Operating (loss)/profit and operating margin by segment are set forth in the table below:
+Unaudited
+Three Months Ended
+December 31, 2025
+December 31, 2024
+Amount
+As a
+percentage
+of revenues
+Amount
+As a
+percentage
+of revenues
+(RMB in thousands, except for percentages)
+Core Local Commerce
+(10,045,683)
+(15.5%)
+12,900,327
+19.7%
+New Initiatives
+(4,649,846)
+(17.1%)
+(2,176,014)
+(9.5%)
+Unallocated items
+(1,378,718)
+NA
+(4,030,814)
+NA
+ Including: Share-based compensation expenses
+(1,348,299)
+NA
+(1,772,332)
+NA
+Total operating (loss)/profit
+(16,074,247)
+(17.5%)
+6,693,499
+7.6%
+ 
+ 
+
+
+Meituan  2025 Annual Report
+19   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Our operating loss from the Core Local Commerce segment was RMB10.0 billion for the fourth quarter of 2025, 
+compared to operating profit of RMB12.9 billion for the same period of 2024. The operating margin for this segment 
+was negative 15.5% for the fourth quarter of 2025, compared to positive 19.7% for the same period of 2024. 
+The operating profit and operating margin turned to negative, mainly due to the decreased gross profit margin as 
+well as the increased spending related to user incentives, promotion and advertising as a result of our evolving 
+business strategies to improve user transaction activity and engagement and strengthen brand awareness amid the 
+intensified competition.
+Our operating loss from the New Initiatives segment increased to RMB4.6 billion for the fourth quarter of 2025 from 
+RMB2.2 billion for the same period of 2024, and the operating margin for this segment decreased by 7.6 percentage 
+points to negative 17.1% from negative 9.5% on a year-over-year basis. The increases in both operating loss and 
+operating loss ratio were primarily driven by more investments in our overseas businesses, partially offset by our 
+efforts in improving operating efficiency in our grocery retail businesses.
+Our operating loss from the unallocated items decreased to RMB1.4 billion for the fourth quarter of 2025 from 
+RMB4.0 billion for the same period of 2024, which was primarily due to the favorable shift in foreign exchange 
+gains/(losses) from loss to gain and the fair value appreciation of our investment portfolios, partially offset by more 
+investments at corporate level for AI and others.
+Share of (Losses)/Profits of Investments Accounted for Using the Equity Method
+Our share of (losses)/profits of investments accounted for using the equity method changed to a loss of RMB38.3 
+million for the fourth quarter of 2025 from a profit of RMB316.5 million for the same period of 2024, as a result of 
+the fluctuation in financial results of our investees.
+Income Tax Credits/(Expenses)
+We had income tax credits of RMB1.0 billion for the fourth quarter of 2025, compared to income tax expenses of 
+RMB674.2 million for the same period of 2024. The change was primarily attributable to the increase of deferred 
+income tax credit recognized on tax losses.
+(Loss)/Profit for the Period
+As a result of the foregoing, we recorded a loss of RMB15.1 billion for the fourth quarter of 2025, compared to a 
+profit of RMB6.2 billion for the same period of 2024.
+
+
+Meituan  2025 Annual Report
+20 
+MANAGEMENT DISCUSSION AND ANALYSIS
+The Fourth Quarter of 2025 Compared to the Third Quarter of 2025
+The following table sets forth the comparative figures for the fourth quarter of 2025 and the third quarter of 2025:
+Unaudited
+Three Months Ended
+December 31,
+2025
+September 30,
+2025
+(RMB in thousands)
+Revenues
+92,096,429
+95,061,955
+ Including: Interest revenue
+545,331
+452,134
+ Cost of revenues
+(67,969,156)
+(70,307,050)
+Gross profit
+24,127,273
+24,754,905
+ Selling and marketing expenses
+(31,725,691)
+(33,840,668)
+ Research and development expenses
+(7,029,303)
+(6,936,845)
+ General and administrative expenses
+(3,652,661)
+(2,957,804)
+ Net provisions for impairment losses on financial and
+  contract assets
+(438,565)
+(292,777)
+ Fair value changes of other financial investments
+  at fair value through profit or loss
+1,496,964
+(389,928)
+ Other gains/(losses), net
+1,147,736
+(96,233)
+Operating loss
+(16,074,247)
+(19,759,350)
+ Finance income
+498,498
+513,372
+ Finance costs
+(567,481)
+(413,987)
+ Share of (losses)/profits of investments accounted 
+  for using the equity method
+(38,325)
+9,541
+Loss before income tax
+(16,181,555)
+(19,650,424)
+ Income tax credits
+1,037,273
+1,018,336
+Loss for the period
+(15,144,282)
+(18,632,088)
+Non-IFRS Accounting Standards measures:
+ Adjusted EBITDA
+(14,024,955)
+(14,841,897)
+ Adjusted net loss
+(15,079,906)
+(16,009,634)
+
+
+Meituan  2025 Annual Report
+21   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Revenues
+Our revenues decreased by 3.1% to RMB92.1 billion for the fourth quarter of 2025 from RMB95.1 billion for the 
+third quarter of 2025. The decrease was primarily due to seasonality.
+The following table sets forth our revenues by segment and type for the fourth quarter of 2025 and the third quarter 
+of 2025:
+Unaudited
+Three Months Ended December 31, 2025
+Core Local
+Commerce
+New
+Initiatives
+Total
+(RMB in thousands)
+Revenues
+ Delivery services
+23,594,886
+–
+23,594,886
+ Commission
+23,778,171
+1,939,056
+25,717,227
+ Online marketing services
+13,136,940
+138,186
+13,275,126
+ Other services and sales
+  (including interest revenue)
+4,324,636
+25,184,554
+29,509,190
+Total
+64,834,633
+27,261,796
+92,096,429
+ 
+ 
+ 
+Unaudited
+Three Months Ended September 30, 2025
+Core Local
+Commerce
+New
+Initiatives
+Total
+(RMB in thousands)
+Revenues
+ Delivery services
+23,038,435
+–
+23,038,435
+ Commission
+26,398,931
+1,627,723
+28,026,654
+ Online marketing services
+13,726,869
+133,193
+13,860,062
+ Other services and sales
+  (including interest revenue)
+3,856,473
+26,280,331
+30,136,804
+Total
+67,020,708
+28,041,247
+95,061,955
+ 
+ 
+ 
+
+
+Meituan  2025 Annual Report
+22 
+MANAGEMENT DISCUSSION AND ANALYSIS
+Our revenues from the Core Local Commerce segment decreased by 3.3% to RMB64.8 billion for the fourth 
+quarter of 2025 from RMB67.0 billion for the third quarter of 2025. The revenue decrease was primarily as a result 
+of seasonality, reflecting in the decreased number of transactions, as well as the reduced marketing spending by 
+merchants. However, the delivery services revenue increased, primarily driven by the reduction in user incentives 
+deducted from revenues, as we focused on quality growth through our dynamic optimization of marketing strategy.
+Our revenues from the New Initiatives segment decreased by 2.8% to RMB27.3 billion for the fourth quarter of 
+2025 from RMB28.0 billion for the third quarter of 2025, mainly due to the seasonality of our certain new initiatives, 
+partially offset by the revenue growth in our overseas businesses.
+Costs and Expenses
+The following table sets forth a breakdown of our costs and expenses by function for the periods indicated:
+Unaudited
+Three Months Ended
+December 31, 2025
+September 30, 2025
+Amount
+As a
+percentage
+of revenues
+Amount
+As a
+percentage
+of revenues
+(RMB in thousands, except for percentages)
+Costs and Expenses:
+ Cost of revenues
+67,969,156
+73.8%
+70,307,050
+74.0%
+ Selling and marketing expenses
+31,725,691
+34.4%
+33,840,668
+35.6%
+ Research and development expenses
+7,029,303
+7.6%
+6,936,845
+7.3%
+ General and administrative expenses
+3,652,661
+4.0%
+2,957,804
+3.1%
+
+
+Meituan  2025 Annual Report
+23   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Cost of Revenues
+Our cost of revenues decreased by 3.3% to RMB68.0 billion for the fourth quarter of 2025 from RMB70.3 billion for 
+the third quarter of 2025, and the percentage of revenues was 73.8%, remaining stable on a quarter-over-quarter 
+basis. The decrease in amount was primarily due to the decreased transactions resulting from seasonality, partially 
+offset by the expansion of our overseas businesses.
+Selling and Marketing Expenses
+Our selling and marketing expenses decreased by 6.2% to RMB31.7 billion for the fourth quarter of 2025 from 
+RMB33.8 billion for the third quarter of 2025, and decreased by 1.2 percentage points to 34.4% from 35.6% as 
+a percentage of revenues on a quarter-over-quarter basis. Both the decreases in amount and as a percentage of 
+revenues were primarily due to the reduction in promotion, advertising and user incentives through our dynamic 
+optimization of marketing strategy.
+Research and Development Expenses
+Our research and development expenses was RMB7.0 billion for the fourth quarter of 2025, and the percentage of 
+revenues was 7.6%, both of which remained stable on a quarter-over-quarter basis.
+General and Administrative Expenses
+Our general and administrative expenses increased by 23.5% to RMB3.7 billion for the fourth quarter of 2025 
+from RMB3.0 billion for the third quarter of 2025, and increased by 0.9 percentage points to 4.0% from 3.1% as 
+a percentage of revenues on a quarter-over-quarter basis. Both the increases in amount and as a percentage of 
+revenues were primarily driven by the increases in tax surcharge expenses commensurate with business scale, as 
+well as increased overseas operational expenses.
+
+
+Meituan  2025 Annual Report
+24 
+MANAGEMENT DISCUSSION AND ANALYSIS
+Net Provisions for Impairment Losses on Financial and Contract Assets
+Our net provisions for impairment losses on financial and contract assets increased to RMB438.6 million for the 
+fourth quarter of 2025 from RMB292.8 million for the third quarter of 2025, which reflected the changes in expected 
+credit losses for financial assets.
+Fair Value Changes of Other Financial Investments at Fair Value Through Profit or Loss
+Our fair value changes of other financial investments at fair value through profit or loss changed to a gain of RMB1.5 
+billion for the fourth quarter of 2025 from a loss of RMB389.9 million for the third quarter of 2025, which was driven 
+by the fluctuation in the fair value of our investment portfolios.
+Other Gains/(Losses), Net
+Our other gains/(losses), net changed to a gain of RMB1.1 billion for the fourth quarter of 2025 from a loss of 
+RMB96.2 million for the third quarter of 2025, which was primarily due to the fluctuation in foreign exchange gains/
+(losses).
+Operating Loss
+As a result of the foregoing, our operating loss and operating margin for the fourth quarter of 2025 were RMB16.1 
+billion and negative 17.5% respectively, compared to operating loss of RMB19.8 billion and operating margin of 
+negative 20.8% for the third quarter of 2025.
+Operating loss and operating margin by segment are set forth in the table below:
+Unaudited
+Three Months Ended
+December 31, 2025
+September 30, 2025
+Amount
+As a
+percentage
+of revenues
+Amount
+As a
+percentage
+of revenues
+(RMB in thousands, except for percentages)
+Core Local Commerce
+(10,045,683)
+(15.5%)
+(14,071,010)
+(21.0%)
+New Initiatives
+(4,649,846)
+(17.1%)
+(1,277,909)
+(4.6%)
+Unallocated items
+(1,378,718)
+NA
+(4,410,431)
+NA
+ Including: Share-based compensation expenses
+(1,348,299)
+NA
+(1,558,306)
+NA
+Total operating loss
+(16,074,247)
+(17.5%)
+(19,759,350)
+(20.8%)
+ 
+ 
+
+
+Meituan  2025 Annual Report
+25   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Our operating loss from the Core Local Commerce segment narrowed to RMB10.0 billion for the fourth quarter of 
+2025 from RMB14.1 billion for the third quarter of 2025, and the operating margin for this segment improved by 
+5.5 percentage points to negative 15.5% from negative 21.0% on a quarter-over-quarter basis. The improvements 
+in both operating loss and operating margin were primarily attributable to the improved gross profit margin and 
+the reduction in promotion, advertising and user incentives as we focused on quality growth through our dynamic 
+optimization of marketing strategy.
+Our operating loss from the New Initiatives segment increased to RMB4.6 billion for the fourth quarter of 2025 from 
+a loss of RMB1.3 billion for the third quarter of 2025, and the operating margin for this segment decreased by 12.5 
+percentage points to negative 17.1% from negative 4.6% on a quarter-over-quarter basis. The increases in both 
+operating loss and operating loss ratio were primarily due to more investments in our overseas businesses, and 
+the adverse impact of operating leverage due to lower revenues resulting from the seasonality of our certain new 
+initiatives.
+Our operating loss from the unallocated items decreased to RMB1.4 billion for the fourth quarter of 2025 from 
+RMB4.4 billion for the third quarter of 2025, which was primarily due to the favorable shift in foreign exchange 
+gains/(losses) from loss to gain and the fair value appreciation of our investment portfolios.
+Share of (Losses)/Profits of Investments Accounted for Using the Equity Method
+Our share of (losses)/profits of investments accounted for using the equity method changed to a loss of RMB38.3 
+million for the fourth quarter of 2025 from a profit of RMB9.5 million for the third quarter of 2025, as a result of the 
+fluctuation in financial results of our investees.
+Income Tax Credits
+Our income tax credits was RMB1.0 billion for the fourth quarter of 2025, remaining stable on a quarter-over-
+quarter basis.
+Loss for the Period
+As a result of the foregoing, we recorded a loss of RMB15.1 billion for the fourth quarter of 2025, compared to a 
+loss of RMB18.6 billion for the third quarter of 2025.
+
+
+Meituan  2025 Annual Report
+26 
+MANAGEMENT DISCUSSION AND ANALYSIS
+The Year ended December 31, 2025 Compared to the Year ended December 31, 2024
+The following table sets forth the comparative figures for the years ended December 31, 2025 and 2024:
+Year Ended
+December 31,
+2025
+December 31,
+2024
+(RMB in thousands)
+Revenues
+364,854,746
+337,591,576
+ Including: Interest revenue
+1,746,150
+1,964,341
+ Cost of revenues
+(253,846,120)
+(207,806,982)
+Gross profit
+111,008,626
+129,784,594
+ Selling and marketing expenses
+(102,934,044)
+(63,975,235)
+ Research and development expenses
+(25,998,265)
+(21,053,601)
+ General and administrative expenses
+(11,916,432)
+(10,729,203)
+ Net provisions for impairment losses on financial
+  and contract assets
+(872,035)
+(897,505)
+ Fair value changes of other financial investments
+  at fair value through profit or loss
+2,393,393
+140,921
+ Other gains, net
+3,277,620
+3,574,985
+Operating (loss)/profit
+(25,041,137)
+36,844,956
+ Finance income
+2,011,535
+1,291,807
+ Finance costs
+(1,886,802)
+(1,337,038)
+ Share of profits of investments accounted for using
+  the equity method
+78,892
+1,185,704
+(Loss)/profit before income tax
+(24,837,512)
+37,985,429
+ Income tax credits/(expenses)
+1,483,318
+(2,177,107)
+(Loss)/profit for the year
+(23,354,194)
+35,808,322
+Non-IFRS Accounting Standards measures:
+ Adjusted EBITDA
+(13,783,205)
+49,119,400
+ Adjusted net (loss)/profit
+(18,648,001)
+43,772,449
+
+
+Meituan  2025 Annual Report
+27   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Revenues
+Our revenues increased by 8.1% to RMB364.9 billion in 2025 from RMB337.6 billion in 2024.
+The following table sets forth our revenues by segment and type in 2025 and 2024:
+Year Ended December 31, 2025
+Core Local
+Commerce
+New
+Initiatives
+Total
+(RMB in thousands)
+Revenues
+ Delivery services
+96,067,515
+–
+96,067,515
+ Commission
+99,233,887
+6,242,900
+105,476,787
+ Online marketing services
+51,461,974
+458,405
+51,920,379
+ Other services and sales
+  (including interest revenue)
+14,062,718
+97,327,347
+111,390,065
+Total
+260,826,094
+104,028,652
+364,854,746
+ 
+ 
+ 
+Year Ended December 31, 2024
+Core Local
+Commerce
+New
+Initiatives
+Total
+(RMB in thousands)
+Revenues
+ Delivery services
+98,065,260
+–
+98,065,260
+ Commission
+92,288,620
+3,052,336
+95,340,956
+ Online marketing services
+48,836,066
+404,326
+49,240,392
+ Other services and sales
+  (including interest revenue)
+11,057,550
+83,887,418
+94,944,968
+Total
+250,247,496
+87,344,080
+337,591,576
+ 
+ 
+ 
+Our revenues from the Core Local Commerce segment increased by 4.2% to RMB260.8 billion in 2025 from 
+RMB250.2 billion in 2024. The solid growth in number of transactions and GTV, which was driven by a growth 
+in annual purchase frequency and cross-selling among our different services, together with the steady growth 
+in the number of online marketing Active Merchants, led to the resilient growth in our revenue in 2025. While the 
+modest decline in revenues from our delivery services was primarily as a result of the elevated incentives deducted 
+from revenues, as we enhanced marketing and promotional efforts to strengthen brand awareness and price 
+competitiveness, thereby continuously improving user transaction activity and engagement in response to the 
+intensified competition.
+
+
+Meituan  2025 Annual Report
+28 
+MANAGEMENT DISCUSSION AND ANALYSIS
+Our revenues from the New initiatives segment increased by 19.1% to RMB104.0 billion in 2025 from RMB87.3 
+billion in 2024, despite the impact of discontinuation for Meituan Select (“美团優選”).
+Costs and Expenses
+The following table sets forth a breakdown of our costs and expenses by function for the years indicated:
+Year Ended
+December 31, 2025
+December 31, 2024
+Amount
+As a
+percentage
+of revenues
+Amount
+As a
+percentage
+of revenues
+(RMB in thousands, except for percentages)
+Costs and Expenses:
+ Cost of revenues
+253,846,120
+69.6%
+207,806,982
+61.6%
+ Selling and marketing expenses
+102,934,044
+28.2%
+63,975,235
+19.0%
+ Research and development expenses
+25,998,265
+7.1%
+21,053,601
+6.2%
+ General and administrative expenses
+11,916,432
+3.3%
+10,729,203
+3.2%
+
+
+Meituan  2025 Annual Report
+29   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Cost of Revenues
+Our cost of revenues increased by 22.2% to RMB253.8 billion in 2025 from RMB207.8 billion in 2024, and 
+increased by 8.0 percentage points to 69.6% from 61.6% as a percentage of revenues on a year-over-year basis. 
+The increase in amount was primarily due to the increased Number of On-demand Delivery transactions, higher 
+courier incentives, expansion of our grocery retail businesses and overseas businesses. The increase in cost of 
+revenues as a percentage of revenues was mainly due to more incentives deducted from revenues, the increased 
+incentives and enriched benefits for couriers to ensure service quality amid the intensified competition, together 
+with the more investments in overseas businesses, partially offset by the improved operating efficiency of grocery 
+retail businesses.
+Selling and Marketing Expenses
+Our selling and marketing expenses increased by 60.9% to RMB102.9 billion in 2025 from RMB64.0 billion in 
+2024, and increased by 9.2 percentage points to 28.2% from 19.0% as a percentage of revenues on a year-over-
+year basis. Both the increases in amount and as a percentage of revenues were primarily driven by our enhancing 
+marketing and promotional efforts to strengthen brand awareness and price competitiveness, thereby continuously 
+improving user transaction activity and engagement in response to the intensified industry competition.
+Research and Development Expenses
+Our research and development expenses increased by 23.5% to RMB26.0 billion in 2025 from RMB21.1 billion in 
+2024, and increased by 0.9 percentage points to 7.1% from 6.2% as a percentage of revenues on a year-over-
+year basis. Both the increases in amount and as a percentage of revenues were primarily due to the increased 
+corporate-level investments in AI and the increased employee benefits expenses.
+General and Administrative Expenses
+Our general and administrative expenses increased by 11.1% to RMB11.9 billion in 2025 from RMB10.7 billion in 
+2024, which was primarily driven by the increases in tax surcharge expenses commensurate with business scale, as 
+well as increased overseas operational expenses. The percentage of revenues was 3.3% in 2025, remaining stable 
+on a year-over-year basis.
+Net Provisions for Impairment Losses on Financial and Contract Assets
+Our net provisions for impairment losses on financial and contract assets decreased to RMB872.0 million in 2025 
+from RMB897.5 million in 2024, which reflected the changes in expected credit losses for financial assets.
+
+
+Meituan  2025 Annual Report
+30 
+MANAGEMENT DISCUSSION AND ANALYSIS
+Fair Value Changes of Other Financial Investments at Fair Value through Profit or Loss
+Our fair value changes of other financial investments at fair value through profit or loss increased to a gain of 
+RMB2.4 billion in 2025 from a gain of RMB140.9 million in 2024, which was driven by the fluctuation in the fair value 
+of our investment portfolios.
+Other Gains, Net
+Our other gains, net in 2025 was RMB3.3 billion, compared to RMB3.6 billion in 2024, which was primarily due 
+to the decreased fair value changes and gains from treasury investments, partially offset by the shift in foreign 
+exchange from a loss to a gain.
+Operating (Loss)/Profit
+As a result of the foregoing, our operating loss and operating margin in 2025 were RMB25.0 billion and negative 6.9% 
+respectively, compared to operating profit of RMB36.8 billion and operating margin of 10.9% in 2024.
+Operating (loss)/profit and operating margin by segment are set forth in the table below:
+Year Ended
+December 31, 2025
+December 31, 2024
+Amount
+As a
+percentage
+of revenues
+Amount
+As a
+percentage
+of revenues
+(RMB in thousands, except for percentages)
+Core Local Commerce
+(6,904,083)
+(2.6%)
+52,415,162
+20.9%
+New Initiatives
+(10,082,340)
+(9.7%)
+(7,273,314)
+(8.3%)
+Unallocated items
+(8,054,714)
+NA
+(8,296,892)
+NA
+ Including: Share-based compensation expenses
+(6,001,867)
+NA
+(7,582,693)
+NA
+Total operating (loss)/profit
+(25,041,137)
+(6.9%)
+36,844,956
+10.9%
+ 
+ 
+Our operating loss from the Core Local Commerce segment was RMB6.9 billion in 2025, compared to operating 
+profit of RMB52.4 billion in 2024. The operating margin for this segment was negative 2.6% in 2025 and positive 
+20.9% in 2024. The operating profit and operating margin turned to negative, mainly due to the decreased gross 
+profit margin as well as the increased spending related to user incentives, promotion and advertising as a result 
+of our evolving business strategies to improve user transaction activity and engagement and strengthen brand 
+awareness amid the intensified competition.
+Our operating loss from the New Initiatives segment increased to RMB10.1 billion in 2025 from RMB7.3 billion 
+in 2024, and the operating margin for this segment decreased by 1.4 percentage points to negative 9.7% from 
+negative 8.3% on a year-over-year basis. The increases in both operating loss and operating loss ratio were 
+primarily driven by more investments in our overseas businesses, partially offset by our efforts in improving 
+operating efficiency in our grocery retail businesses.
+
+
+Meituan  2025 Annual Report
+31   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Our operating loss from the unallocated items decreased to RMB8.1 billion in 2025 from RMB8.3 billion in 2024. 
+The change was primarily attributable to the favorable shift in foreign exchange gains/(losses) from loss to gain, the 
+fair value appreciation of our investment portfolios, and the decreased share-based compensation expenses. These 
+gains were partially offset by lower incremental gains from fair value changes of treasury investments on a year-
+over-year basis, as well as more investments at corporate level for AI and others.
+Share of Profits of Investments Accounted for Using the Equity Method
+Our share of profits of investments accounted for using the equity method decreased to RMB78.9 million in 2025 
+from RMB1.2 billion in 2024, as a result of the fluctuation in financial results of our investees.
+Income Tax Credits/(Expenses)
+We had income tax credits of RMB1.5 billion for 2025, compared to income tax expenses of RMB2.2 billion for 
+2024. The change was primarily attributable to the increase of deferred income tax credit recognized on tax losses.
+(Loss)/Profit for the Year
+As a result of the foregoing, we recorded a loss of RMB23.4 billion in 2025, compared to a profit of RMB35.8 billion 
+in 2024.
+Reconciliation of Non-IFRS Accounting Standards Measures to the Nearest IFRS Accounting Standards 
+Measures
+To supplement our consolidated results which are prepared and presented in accordance with IFRS Accounting 
+Standards, we also use adjusted EBITDA and adjusted net profit as additional financial measures, which are 
+not required by, or presented in accordance with IFRS Accounting Standards. We believe that these non-
+IFRS Accounting Standards measures facilitate comparisons of operating performance from period to period 
+and company to company by eliminating potential impacts of items that our management does not consider to 
+be indicative of our operating performance such as certain non-cash or one-off items and certain investment 
+transactions. The use of these non-IFRS Accounting Standards measures has limitations as an analytical tool, 
+and one should not consider them in isolation from, or as a substitute for analysis of, our results of operations 
+or financial conditions as reported under IFRS Accounting Standards. In addition, these non-IFRS Accounting 
+Standards measures may be defined differently from similar terms used by other companies.
+Adjusted EBITDA represents profit/(loss) for the year/period adjusted for (i) fair value changes of other financial 
+investments at fair value through profit or loss, certain items in other gains/(losses), net, finance income, finance 
+costs, share of profits/(losses) of investments accounted for using the equity method and income tax credits/
+(expenses); and (ii) certain non-cash or one-off items, consisting of share-based compensation expenses, 
+amortisation of intangible assets, depreciation of property, plant and equipment, and certain impairment and 
+expense reversal/(provision).
+Adjusted net profit represents profit/(loss) for the year/period adjusted for (i) certain non-cash or one-off items, 
+consisting of share-based compensation expenses, foreign exchange gains/(losses) from intercompany balances, 
+amortisation of intangible assets resulting from acquisitions, and certain impairment and expense reversal/(provision); 
+(ii) net gains/(losses) from certain investments; and (iii) related income tax effects.
+
+
+Meituan  2025 Annual Report
+32 
+MANAGEMENT DISCUSSION AND ANALYSIS
+The following tables set forth the reconciliations of our non-IFRS Accounting Standards measures for the three 
+months ended December 31, 2025 and 2024, the three months ended September 30, 2025, and the years ended 
+December 31, 2025 and 2024 to the nearest measures prepared in accordance with IFRS Accounting Standards.
+Unaudited
+Three Months Ended
+December 31,
+2025
+December 31,
+2024
+September 30,
+2025
+(RMB in thousands)
+(Loss)/Profit for the period
+(15,144,282)
+6,222,051
+(18,632,088)
+Adjusted for:
+ Share-based compensation expenses
+1,348,299
+1,772,332
+1,558,306
+ Foreign exchange (gains)/losses from
+  intercompany balances
+(628,212)
+1,668,043
+(153,975)
+ Net (gains)/losses from investments (Note (i))
+(1,537,272)
+78,069
+335,243
+ Impairment and expense provision
+614,719
+73,327
+1,017,919
+ Amortisation of intangible assets resulting
+  from acquisitions
+51,693
+42,605
+51,504
+ Tax effects (Note (ii))
+215,149
+(7,889)
+(186,543)
+Adjusted net (loss)/profit
+(15,079,906)
+9,848,538
+(16,009,634)
+Adjusted for:
+ Income tax (credits)/expenses not adjusted for
+  adjusted net  (loss)/profit
+(1,252,422)
+682,138
+(831,793)
+ Share of losses/(profits) of investments 
+  accounted for using the equity method not 
+  adjusted for adjusted net  (loss)/profit
+139,666
+(311,725)
+45,935
+ Finance income
+(498,498)
+(354,470)
+(513,372)
+ Finance costs
+567,481
+468,151
+413,987
+ Certain items in other gains, net
+(703,425)
+(1,046,580)
+(577,598)
+ Amortisation of software and others
+16,636
+18,124
+16,116
+ Depreciation of property, plant and equipment
+2,785,513
+2,218,416
+2,614,462
+Adjusted EBITDA
+(14,024,955)
+11,522,592
+(14,841,897)
+ 
+ 
+ 
+Note (i) 
+Mainly include fair value changes related to certain investments, gains or losses on disposal of investees or 
+subsidiaries, dilution gains or losses, and certain share of profits or losses of investments accounted for using the 
+equity method.
+Note (ii) 
+Tax effects primarily comprise tax effects relating to share-based compensation expenses, foreign exchange gains/
+(losses) from intercompany balances, net gains/(losses) from investments, impairment and expense reversal/(provision), 
+and amortisation of intangible assets resulting from acquisitions.
+
+
+Meituan  2025 Annual Report
+33   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Unaudited
+Year Ended
+December 31,
+2025
+December 31,
+2024
+(RMB in thousands)
+(Loss)/Profit for the year
+(23,354,194)
+35,808,322
+Adjusted for:
+ Share-based compensation expenses
+6,001,867
+7,582,693
+ Foreign exchange (gains)/losses from 
+  intercompany balances
+(1,512,297)
+119,455
+ Net gains from investments
+(2,334,922)
+(192,795)
+ Impairment and expense provision
+2,060,775
+202,480
+ Amortisation of intangible assets resulting from 
+  acquisitions
+199,888
+171,127
+ Tax effects
+290,882
+81,167
+Adjusted net (loss)/profit
+(18,648,001)
+43,772,449
+Adjusted for:
+ Income tax (credits)/expenses not adjusted for
+  adjusted net (loss)/profit
+(1,774,200)
+2,095,940
+ Share of losses/(profits) of investments accounted for using
+  the equity method not adjusted for adjusted net 
+  (loss)/profit
+13,070
+(934,361)
+ Finance income
+(2,011,535)
+(1,291,807)
+ Finance costs
+1,886,802
+1,337,038
+ Certain items in other gains, net
+(3,248,492)
+(4,110,082)
+ Amortisation of software and others
+62,520
+68,522
+ Depreciation of property, plant and equipment
+9,936,631
+8,181,701
+Adjusted EBITDA
+(13,783,205)
+49,119,400
+ 
+ 
+
+
+Meituan  2025 Annual Report
+34 
+MANAGEMENT DISCUSSION AND ANALYSIS
+Liquidity and Capital Resources
+Historically, our demand for cash was principally funded by capital contribution from Shareholders, financing 
+through bank borrowings, issuance and sale of equity and debt securities. We held cash and cash equivalents of 
+RMB106.8 billion and short-term treasury investments of RMB60.1 billion as of December 31, 2025.
+The following table sets forth our cash flows for the years indicated:
+Year Ended
+December 31,
+2025
+December 31,
+2024
+(RMB in thousands)
+Net cash flows (used in)/generated from operating activities
+(13,815,001)
+57,146,784
+Net cash flows generated from investing activities
+29,772,868
+10,205,252
+Net cash flows generated from/(used in) financing activities
+21,242,677
+(30,414,660)
+Net increase in cash and cash equivalents
+37,200,544
+36,937,376
+Cash and cash equivalents at the beginning of the year
+70,834,097
+33,339,754
+Exchange (losses)/gains on cash and cash equivalents
+(1,263,275)
+556,967
+Cash and cash equivalents at the end of the year
+106,771,366
+70,834,097
+ 
+ 
+Net Cash Flows Used in Operating Activities
+Net cash flows used in operating activities represents the cash used in our operations minus the income tax paid. 
+Cash used in our operations primarily consisted of our loss before income tax, as adjusted by non-cash items and 
+changes in working capital.
+For the year ended December 31, 2025, net cash flows used in operating activities was RMB13.8 billion, which was 
+primarily attributable to our loss before income tax, as adjusted for (i) depreciation and amortisation, share-based 
+compensation expenses and fair value changes and gains on treasury investments and other investments; and (ii) 
+the net decrease in working capital commensurate with the business development.
+
+
+Meituan  2025 Annual Report
+35   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Net Cash Flows Generated from Investing Activities
+For the year ended December 31, 2025, net cash flows generated from investing activities was RMB29.8 billion, 
+which was principally attributable to net cash inflows from treasury investments, partially offset by capital 
+expenditures and certain other investments.
+Net Cash Flows Generated from Financing Activities
+For the year ended December 31, 2025, net cash flows generated from financing activities was RMB21.2 billion, 
+which was mainly attributable to the issuance of notes payable and proceeds from borrowings, partially offset by 
+repayments of principal and interests on senior notes, redemption of convertible bonds and the payments of lease 
+liabilities.
+Gearing Ratio
+As of December 31, 2025, our gearing ratio, calculated as total borrowings and notes payable divided by total 
+equity attributable to equity holders of the Company, was approximately 53%. As of December 31, 2025, around 
+55% of our interest bearing debts and borrowings mature in three years or more. All of our interest bearing debts 
+and borrowings have no financial covenant.
+Contingent Liabilities
+The Group did not have any material contingent liabilities as of December 31, 2025.
+Investments Held
+As of December 31, 2025, our investment portfolio amounted to approximately RMB45,612 million (December 31, 
+2024: RMB41,309 million) as recorded in the consolidated statement of financial position under various categories 
+including:
+– 
+investments accounted for using the equity method;
+– 
+other financial investments at fair value through profit or loss; and
+– 
+other financial investments at fair value through other comprehensive income.
+Changes in respective items in the consolidated statement of financial position have been disclosed in the Note 12, 
+Note 19 and Note 20 to the consolidated financial statements in this annual report.
+
+
+Meituan  2025 Annual Report
+36 
+MANAGEMENT DISCUSSION AND ANALYSIS
+We manage our investment portfolio with the primary objective to continue to implement the “Retail + Technology” 
+strategy. We focus on investments that can broaden our consumer and merchant base, improve our product 
+and service offerings, enhance our delivery network, or participate in the development of frontier technology. Our 
+investments include cutting-edge technology, such as AI, semi-conductor, and robotics, mobility technology that 
+enables future synergies with our platform, merchant-enabling solutions that improve the overall efficiency of the 
+service industry, such as payment systems and supply chain management systems, and hotel chains that would 
+bring additional supply to our platform, to help us strengthen our business and improve efficiency.
+The fair value of our stakes in listed investee entities amounted to RMB20,632 million as of December 31, 2025 
+(December 31, 2024: RMB27,194 million). There was no investment of which the carrying amount individually 
+constituted 5% or more of our total assets as of December 31, 2025.
+Save as disclosed herein, there are no material changes in our investment portfolio affecting the Company’s 
+performance that need to be disclosed under paragraph 32 of Appendix D2 to the Listing Rules.
+Material Acquisitions and Disposals of Subsidiaries and Affiliated Companies
+For the year ended December 31, 2025, we did not have any material acquisitions or disposals of subsidiaries, 
+associates, joint ventures and affiliated companies.
+Foreign Exchange Risk
+Foreign exchange risk arises when future commercial transactions or recognised assets and liabilities are 
+denominated in a currency that is not the Group entities’ functional currency or from certain net investments in 
+foreign operations. The functional currency of the Company is US dollars whereas the functional currency of its 
+subsidiaries operating in various countries and regions is primarily their local legal currencies. We manage foreign 
+exchange risk by performing periodic reviews of our net foreign exchange exposures and try to minimise these 
+exposures through natural hedges, wherever possible. We operate mainly in the PRC with most of the transactions 
+settled in Renminbi. The management considers that the business is not exposed to any significant foreign 
+exchange risk, as there are no significant financial assets or liabilities denominated in the currencies other than the 
+respective functional currencies of our entities. In order to better manage the foreign exchange risk of certain net 
+investments in major foreign operations in the PRC, we enter into fixed-fixed cross currency interest rate swaps (the 
+“CCIRSs”), which are disclosed in Note 3.1.1(a) to the consolidated financial statements.
+As of December 31, 2025, we did not have significant foreign currency exposure from our operations.
+Charges on Assets
+As of December 31, 2025, we did not pledge any assets for fund raising and we had some charges on our assets 
+which are disclosed in Note 31 to the consolidated financial statements.
+
+
+Meituan  2025 Annual Report
+37   
+MANAGEMENT DISCUSSION AND ANALYSIS
+Future Plans for Material Investments and Capital Assets
+Save as disclosed in this annual report, as of December 31, 2025, we did not have other plans for material 
+investments and capital assets.
+Employees
+As of December 31, 2025, we had a total of approximately 111,298 full-time employees. Substantially all of our 
+employees are based in China, primarily at our headquarters in Beijing and Shanghai, with the rest in Chengdu, 
+Shijiazhuang, Wuhan, Shenzhen and other cities.
+As part of our recruiting and retention strategy, we offer employees competitive salaries, performance-based cash 
+bonuses, and other incentives. We have adopted a training program, pursuant to which employees regularly receive 
+trainings from management, technology, regulatory and other internal speakers and external consultants.
+As required under the PRC regulations, we participate in housing fund and various employee social security plans 
+that are organised by applicable local municipal and provincial governments, including housing, pension, medical, 
+maternity, work-related injury and unemployment benefit plans, under which we make contributions at specified 
+percentages of the salaries of our employees. We also purchase commercial health and accidental insurance for 
+our employees. Bonuses are generally discretionary and based in part on employee performance and in part on the 
+overall performance of our business. We have granted and plan to continue to grant share-based incentive awards 
+to our employees in the future to incentivise their contributions to our growth and development.
+More details of the remuneration of employees, remuneration policies, bonus and stock incentive schemes are set 
+out in Note 8 and Note 33 to the consolidated financial statements.

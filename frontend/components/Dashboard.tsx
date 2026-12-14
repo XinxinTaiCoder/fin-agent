@@ -69,7 +69,7 @@ export default function Dashboard({ data }: { data: Comparison }) {
     <>
       <div className="title-row">
         <div>
-          <h1>三家公司指标对比</h1>
+          <h1>公司指标对比</h1>
           <p className="muted">金额按年均汇率（资产负债表用期末汇率）折算为美元；同比按原币种计算。</p>
         </div>
         <div className="segmented" role="group" aria-label="财年">

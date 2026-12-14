@@ -57,6 +57,8 @@ def compute_ratios(facts: dict[str, float]) -> dict[str, Optional[float]]:
         "debt_to_assets": safe_div(total_liabilities, total_assets),
         "current_ratio": safe_div(current_assets, current_liabilities),
         "quick_ratio": safe_div(quick_assets, current_liabilities),
-        "cfo_to_net_income": safe_div(cfo, net_income),
+        # Earnings-quality ratio: meaningless for a loss (a negative CFO over
+        # a negative profit would read as a healthy positive ratio).
+        "cfo_to_net_income": safe_div(cfo, net_income) if net_income is not None and net_income > 0 else None,
         "free_cash_flow": free_cash_flow,
     }

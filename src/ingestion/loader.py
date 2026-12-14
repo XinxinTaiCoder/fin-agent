@@ -18,9 +18,21 @@ def get_company(company_id: str) -> dict:
     return companies[company_id]
 
 
-def get_raw_report_path(company_id: str) -> Path:
+def report_sources(company_id: str) -> list[tuple[str, dict]]:
+    """[(suffix, report)] for the primary filing (suffix "") followed by any
+    `supplementary_reports` (suffix ".<id>"). A supplementary report is an
+    older filing used only for fiscal years the primary one doesn't cover,
+    e.g. FY2023 from the FY2024 annual report's comparative column."""
     company = get_company(company_id)
-    path = PROJECT_ROOT / company["raw_path"]
+    sources = [("", company)]
+    for report_id, report in (company.get("supplementary_reports") or {}).items():
+        sources.append((f".{report_id}", report))
+    return sources
+
+
+def get_raw_report_path(company_id: str, report: dict | None = None) -> Path:
+    company = get_company(company_id)
+    path = PROJECT_ROOT / (report or company)["raw_path"]
     if not path.exists():
         raise FileNotFoundError(
             f"Report for '{company_id}' not found at {path}. "

@@ -4282,5 +4282,2015 @@
    "section": "financial_risk_note",
    "severity": "low"
   }
+ },
+ {
+  "id": "meituan_facts_2025",
+  "text": "美团 (Meituan), FY2025 财务数据摘要：\n  accounts_payable: 34571567.0\n  accounts_receivable: 3322730.0\n  accrued_liabilities: 24057160.0\n  admin_expense: 11916432.0\n  capex: -13270708.0\n  capital_reserve: 317415082.0\n  cash_and_equivalents: 106771366.0\n  cash_beginning_of_period: 70834097.0\n  cash_end_of_period: 106771366.0\n  cff: 21242677.0\n  cfi: 29772868.0\n  cfo: -13815001.0\n  contract_liabilities: 12031200.0\n  cost_of_revenue: 253846120.0\n  deferred_tax_assets: 4275800.0\n  deferred_tax_liabilities: 2288494.0\n  effect_of_exchange_rate_changes: -1263275.0\n  eps_basic: -3.84\n  eps_diluted: -3.92\n  gross_profit: 111008626.0\n  income_before_tax: -24837512.0\n  income_tax_expense: 1483318.0\n  intangible_assets: 30220639.0\n  interest_expense: -1886802.0\n  interest_income: 2011535.0\n  inventories: 3012552.0\n  investment_income: 78892.0\n  long_term_borrowings: 18789267.0\n  long_term_investments: 332181.0\n  net_change_in_cash: 37200544.0\n  net_income: -23354194.0\n  net_income_attributable_to_nci: 821.0\n  net_income_attributable_to_parent: -23355015.0\n  noncontrolling_interest: -58061.0\n  notes_payable: 47114754.0\n  operating_income: -25041137.0\n  other_comprehensive_income: -3567055.0\n  other_current_assets: 30256801.0\n  other_non_current_liabilities: 589924.0\n  other_operating_income: 3277620.0\n  ppe_net: 38705474.0\n  prepaid_expenses: 2706425.0\n  proceeds_from_borrowings: 42232270.0\n  rd_expense: 25998265.0\n  repayment_of_borrowings: -5344353.0\n  retained_earnings: -163218253.0\n  revenue: 364854746.0\n  selling_expense: 102934044.0\n  share_capital: 409.0\n  share_repurchase: -364843.0\n  short_term_borrowings: 3467861.0\n  short_term_investments: 60062338.0\n  total_assets: 346910280.0\n  total_comprehensive_income: -26921249.0\n  total_current_assets: 225057362.0\n  total_current_liabilities: 123541771.0\n  total_equity: 150987852.0\n  total_equity_attributable_to_parent: 151045913.0\n  total_liabilities: 195922428.0\n  total_liabilities_and_equity: 346910280.0\n  total_non_current_assets: 121852918.0\n  total_non_current_liabilities: 72380657.0\n  treasury_shares: -364843.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "facts_summary",
+   "fiscal_year": 2025,
+   "currency": "CNY"
+  }
+ },
+ {
+  "id": "meituan_facts_2024",
+  "text": "美团 (Meituan), FY2024 财务数据摘要：\n  accounts_payable: 25193149.0\n  accounts_receivable: 2653046.0\n  accrued_liabilities: 21340998.0\n  admin_expense: 10729203.0\n  capex: -10999490.0\n  capital_reserve: 308861196.0\n  cash_and_equivalents: 70834097.0\n  cash_beginning_of_period: 33339754.0\n  cash_end_of_period: 70834097.0\n  cff: -30414660.0\n  cfi: 10205252.0\n  cfo: 57146784.0\n  contract_liabilities: 11147206.0\n  cost_of_revenue: 207806982.0\n  deferred_tax_assets: 1925046.0\n  deferred_tax_liabilities: 1480825.0\n  effect_of_exchange_rate_changes: 556967.0\n  eps_basic: 5.85\n  eps_diluted: 5.66\n  gross_profit: 129784594.0\n  income_before_tax: 37985429.0\n  income_tax_expense: -2177107.0\n  intangible_assets: 30230342.0\n  interest_expense: -1337038.0\n  interest_income: 1291807.0\n  inventories: 1734124.0\n  investment_income: 1185704.0\n  long_term_borrowings: 1175045.0\n  long_term_investments: 7528508.0\n  net_change_in_cash: 36937376.0\n  net_income: 35808322.0\n  net_income_attributable_to_nci: 1143.0\n  net_income_attributable_to_parent: 35807179.0\n  noncontrolling_interest: -58882.0\n  notes_payable: 38009069.0\n  operating_income: 36844956.0\n  other_comprehensive_income: 1859808.0\n  other_current_assets: 17554813.0\n  other_non_current_liabilities: 15484.0\n  other_operating_income: 3574985.0\n  ppe_net: 30238782.0\n  prepaid_expenses: 3388578.0\n  proceeds_from_borrowings: 20262380.0\n  rd_expense: 21053601.0\n  repayment_of_borrowings: -21491985.0\n  retained_earnings: -139801785.0\n  revenue: 337591576.0\n  selling_expense: 63975235.0\n  share_capital: 404.0\n  share_repurchase: -26089621.0\n  short_term_borrowings: 1079.0\n  short_term_investments: 97409161.0\n  total_assets: 324354917.0\n  total_comprehensive_income: 37668130.0\n  total_current_assets: 209734861.0\n  total_current_liabilities: 107935640.0\n  total_equity: 172604078.0\n  total_equity_attributable_to_parent: 172662960.0\n  total_liabilities: 151750839.0\n  total_liabilities_and_equity: 324354917.0\n  total_non_current_assets: 114620056.0\n  total_non_current_liabilities: 43815199.0\n  treasury_shares: 0.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "facts_summary",
+   "fiscal_year": 2024,
+   "currency": "CNY"
+  }
+ },
+ {
+  "id": "meituan_facts_2023",
+  "text": "美团 (Meituan), FY2023 财务数据摘要：\n  accounts_payable: 22980506.0\n  accounts_receivable: 2742999.0\n  admin_expense: 9372067.0\n  capex: -6879551.0\n  capital_reserve: 325578612.0\n  cash_and_equivalents: 33339754.0\n  cash_beginning_of_period: 20158606.0\n  cash_end_of_period: 33339754.0\n  cff: -2781303.0\n  cfi: -24663844.0\n  cfo: 40521850.0\n  contract_liabilities: 8547635.0\n  cost_of_revenue: 179553793.0\n  deferred_tax_assets: 1914449.0\n  deferred_tax_liabilities: 968230.0\n  dividends_paid: -2450.0\n  effect_of_exchange_rate_changes: 104445.0\n  eps_basic: 2.23\n  eps_diluted: 2.11\n  gross_profit: 97191161.0\n  income_before_tax: 14021868.0\n  income_tax_expense: -164537.0\n  intangible_assets: 30397947.0\n  interest_expense: -1425157.0\n  interest_income: 818986.0\n  inventories: 1304595.0\n  investment_income: 1212652.0\n  long_term_borrowings: 610103.0\n  long_term_investments: 8527142.0\n  net_change_in_cash: 13076703.0\n  net_income: 13857331.0\n  net_income_attributable_to_nci: 1503.0\n  net_income_attributable_to_parent: 13855828.0\n  noncontrolling_interest: -56840.0\n  notes_payable: 34610966.0\n  operating_income: 13415387.0\n  other_comprehensive_income: 367355.0\n  other_current_assets: 14534923.0\n  other_current_liabilities: 17942215.0\n  other_non_current_liabilities: 32899.0\n  other_operating_income: 6315473.0\n  ppe_net: 25977845.0\n  prepaid_expenses: 4011247.0\n  proceeds_from_borrowings: 42809865.0\n  rd_expense: 21201005.0\n  repayment_of_borrowings: -42146859.0\n  retained_earnings: -175616885.0\n  revenue: 276744954.0\n  selling_expense: 58616997.0\n  share_capital: 418.0\n  share_repurchase: 0.0\n  short_term_borrowings: 19321793.0\n  short_term_investments: 111820679.0\n  total_assets: 293029632.0\n  total_comprehensive_income: 14224686.0\n  total_current_assets: 183116179.0\n  total_current_liabilities: 100874095.0\n  total_equity: 151956367.0\n  total_equity_attributable_to_parent: 152013207.0\n  total_liabilities: 141073265.0\n  total_liabilities_and_equity: 293029632.0\n  total_non_current_assets: 109913453.0\n  total_non_current_liabilities: 40199170.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "facts_summary",
+   "fiscal_year": 2023,
+   "currency": "CNY"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_0",
+  "text": "美团 (Meituan) income_statement — revenue (原文: \"Revenues\"): FY2025: 364854746.0, FY2024: 337591576.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "revenue"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_1",
+  "text": "美团 (Meituan) income_statement — interest_income (原文: \"Including: Interest revenue\"): FY2025: 1746150.0, FY2024: 1964341.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "interest_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_2",
+  "text": "美团 (Meituan) income_statement — cost_of_revenue (原文: \"Cost of revenues\"): FY2025: -253846120.0, FY2024: -207806982.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "cost_of_revenue"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_3",
+  "text": "美团 (Meituan) income_statement — gross_profit (原文: \"Gross profit\"): FY2025: 111008626.0, FY2024: 129784594.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "gross_profit"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_4",
+  "text": "美团 (Meituan) income_statement — selling_expense (原文: \"Selling and marketing expenses\"): FY2025: -102934044.0, FY2024: -63975235.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "selling_expense"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_5",
+  "text": "美团 (Meituan) income_statement — rd_expense (原文: \"Research and development expenses\"): FY2025: -25998265.0, FY2024: -21053601.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "rd_expense"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_6",
+  "text": "美团 (Meituan) income_statement — admin_expense (原文: \"General and administrative expenses\"): FY2025: -11916432.0, FY2024: -10729203.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "admin_expense"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_9",
+  "text": "美团 (Meituan) income_statement — other_operating_income (原文: \"Other gains, net\"): FY2025: 3277620.0, FY2024: 3574985.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "other_operating_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_10",
+  "text": "美团 (Meituan) income_statement — operating_income (原文: \"Operating (loss)/profit\"): FY2025: -25041137.0, FY2024: 36844956.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "operating_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_11",
+  "text": "美团 (Meituan) income_statement — interest_income (原文: \"Finance income\"): FY2025: 2011535.0, FY2024: 1291807.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "interest_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_12",
+  "text": "美团 (Meituan) income_statement — interest_expense (原文: \"Finance costs\"): FY2025: -1886802.0, FY2024: -1337038.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "interest_expense"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_13",
+  "text": "美团 (Meituan) income_statement — investment_income (原文: \"Share of profits of investments accounted for using the equity method\"): FY2025: 78892.0, FY2024: 1185704.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "investment_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_14",
+  "text": "美团 (Meituan) income_statement — income_before_tax (原文: \"(Loss)/profit before income tax\"): FY2025: -24837512.0, FY2024: 37985429.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "income_before_tax"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_15",
+  "text": "美团 (Meituan) income_statement — income_tax_expense (原文: \"Income tax credits/(expenses)\"): FY2025: 1483318.0, FY2024: -2177107.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "income_tax_expense"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_16",
+  "text": "美团 (Meituan) income_statement — net_income (原文: \"(Loss)/profit for the year\"): FY2025: -23354194.0, FY2024: 35808322.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "net_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_17",
+  "text": "美团 (Meituan) income_statement — net_income_attributable_to_parent (原文: \"Equity holders of the Company\"): FY2025: -23355015.0, FY2024: 35807179.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "net_income_attributable_to_parent"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_18",
+  "text": "美团 (Meituan) income_statement — net_income_attributable_to_nci (原文: \"Non-controlling interests\"): FY2025: 821.0, FY2024: 1143.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "net_income_attributable_to_nci"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_19",
+  "text": "美团 (Meituan) income_statement — eps_basic (原文: \"Basic (loss)/earnings per share (RMB)\"): FY2025: -3.84, FY2024: 5.85",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "eps_basic"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_20",
+  "text": "美团 (Meituan) income_statement — eps_diluted (原文: \"Diluted (loss)/earnings per share (RMB)\"): FY2025: -3.92, FY2024: 5.66",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "eps_diluted"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_21",
+  "text": "美团 (Meituan) income_statement — other_comprehensive_income (原文: \"Share of other comprehensive income/(loss) of investments accounted for using the equity method\"): FY2025: 662.0, FY2024: -4218.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "other_comprehensive_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_22",
+  "text": "美团 (Meituan) income_statement — other_comprehensive_income (原文: \"Fair value changes of debt instruments at fair value through other comprehensive income\"): FY2025: 144927.0, FY2024: 74913.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "other_comprehensive_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_23",
+  "text": "美团 (Meituan) income_statement — other_comprehensive_income (原文: \"Net (reversals)/provisions for impairment losses on debt instruments at fair value through other comprehensive income\"): FY2025: -25317.0, FY2024: 4675.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "other_comprehensive_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_24",
+  "text": "美团 (Meituan) income_statement — other_comprehensive_income (原文: \"Net movement for net investment hedges\"): FY2025: -951752.0, FY2024: 351737.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "other_comprehensive_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_25",
+  "text": "美团 (Meituan) income_statement — other_comprehensive_income (原文: \"Currency translation differences\"): FY2025: 3877943.0, FY2024: -3553277.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "other_comprehensive_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_26",
+  "text": "美团 (Meituan) income_statement — other_comprehensive_income (原文: \"Share of other comprehensive (loss)/income of investments accounted for using the equity method\"): FY2025: -87176.0, FY2024: 2038.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "other_comprehensive_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_27",
+  "text": "美团 (Meituan) income_statement — other_comprehensive_income (原文: \"Fair value changes of other financial investments at fair value through other comprehensive income\"): FY2025: 42633.0, FY2024: 493470.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "other_comprehensive_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_28",
+  "text": "美团 (Meituan) income_statement — other_comprehensive_income (原文: \"Currency translation differences\"): FY2025: -6568975.0, FY2024: 4490470.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "other_comprehensive_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_29",
+  "text": "美团 (Meituan) income_statement — other_comprehensive_income (原文: \"Other comprehensive (loss)/income for the year\"): FY2025: -3567055.0, FY2024: 1859808.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "other_comprehensive_income"
+  }
+ },
+ {
+  "id": "meituan_income_statement_item_30",
+  "text": "美团 (Meituan) income_statement — total_comprehensive_income (原文: \"Total comprehensive (loss)/income for the year\"): FY2025: -26921249.0, FY2024: 37668130.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "income_statement",
+   "label_standard": "total_comprehensive_income"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_0",
+  "text": "美团 (Meituan) balance_sheet — ppe_net (原文: \"Property, plant and equipment\"): FY2025: 38705474.0, FY2024: 30238782.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "ppe_net"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_1",
+  "text": "美团 (Meituan) balance_sheet — intangible_assets (原文: \"Intangible assets\"): FY2025: 30220639.0, FY2024: 30230342.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "intangible_assets"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_2",
+  "text": "美团 (Meituan) balance_sheet — deferred_tax_assets (原文: \"Deferred tax assets\"): FY2025: 4275800.0, FY2024: 1925046.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "deferred_tax_assets"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_3",
+  "text": "美团 (Meituan) balance_sheet — long_term_investments (原文: \"Long-term treasury investments\"): FY2025: 332181.0, FY2024: 7528508.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "long_term_investments"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_7",
+  "text": "美团 (Meituan) balance_sheet — prepaid_expenses (原文: \"Prepayments, deposits and other assets\"): FY2025: 2706425.0, FY2024: 3388578.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "prepaid_expenses"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_8",
+  "text": "美团 (Meituan) balance_sheet — total_non_current_assets (原文: \"(subtotal) Non-current assets\"): FY2025: 121852918.0, FY2024: 114620056.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "total_non_current_assets"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_9",
+  "text": "美团 (Meituan) balance_sheet — inventories (原文: \"Inventories\"): FY2025: 3012552.0, FY2024: 1734124.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "inventories"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_10",
+  "text": "美团 (Meituan) balance_sheet — accounts_receivable (原文: \"Trade receivables\"): FY2025: 3322730.0, FY2024: 2653046.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "accounts_receivable"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_11",
+  "text": "美团 (Meituan) balance_sheet — other_current_assets (原文: \"Prepayments, deposits and other assets\"): FY2025: 30256801.0, FY2024: 17554813.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "other_current_assets"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_12",
+  "text": "美团 (Meituan) balance_sheet — short_term_investments (原文: \"Short-term treasury investments\"): FY2025: 60062338.0, FY2024: 97409161.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "short_term_investments"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_14",
+  "text": "美团 (Meituan) balance_sheet — cash_and_equivalents (原文: \"Cash and cash equivalents\"): FY2025: 106771366.0, FY2024: 70834097.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "cash_and_equivalents"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_15",
+  "text": "美团 (Meituan) balance_sheet — total_current_assets (原文: \"(subtotal) Current assets\"): FY2025: 225057362.0, FY2024: 209734861.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "total_current_assets"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_16",
+  "text": "美团 (Meituan) balance_sheet — total_assets (原文: \"Total assets\"): FY2025: 346910280.0, FY2024: 324354917.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "total_assets"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_17",
+  "text": "美团 (Meituan) balance_sheet — share_capital (原文: \"Share capital\"): FY2025: 409.0, FY2024: 404.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "share_capital"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_18",
+  "text": "美团 (Meituan) balance_sheet — capital_reserve (原文: \"Share premium\"): FY2025: 317415082.0, FY2024: 308861196.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "capital_reserve"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_19",
+  "text": "美团 (Meituan) balance_sheet — treasury_shares (原文: \"Treasury shares\"): FY2025: -364843.0, FY2024: 0.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "treasury_shares"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_22",
+  "text": "美团 (Meituan) balance_sheet — retained_earnings (原文: \"Accumulated losses\"): FY2025: -163218253.0, FY2024: -139801785.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "retained_earnings"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_23",
+  "text": "美团 (Meituan) balance_sheet — total_equity_attributable_to_parent (原文: \"Equity attributable to equity holders of the Company\"): FY2025: 151045913.0, FY2024: 172662960.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "total_equity_attributable_to_parent"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_24",
+  "text": "美团 (Meituan) balance_sheet — noncontrolling_interest (原文: \"Non-controlling interests\"): FY2025: -58061.0, FY2024: -58882.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "noncontrolling_interest"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_25",
+  "text": "美团 (Meituan) balance_sheet — total_equity (原文: \"Total equity\"): FY2025: 150987852.0, FY2024: 172604078.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "total_equity"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_26",
+  "text": "美团 (Meituan) balance_sheet — deferred_tax_liabilities (原文: \"Deferred tax liabilities\"): FY2025: 2288494.0, FY2024: 1480825.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "deferred_tax_liabilities"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_27",
+  "text": "美团 (Meituan) balance_sheet — long_term_borrowings (原文: \"Borrowings\"): FY2025: 18789267.0, FY2024: 1175045.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "long_term_borrowings"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_28",
+  "text": "美团 (Meituan) balance_sheet — notes_payable (原文: \"Notes payable\"): FY2025: 47114754.0, FY2024: 38009069.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "notes_payable"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_30",
+  "text": "美团 (Meituan) balance_sheet — other_non_current_liabilities (原文: \"Other non-current liabilities\"): FY2025: 589924.0, FY2024: 15484.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "other_non_current_liabilities"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_31",
+  "text": "美团 (Meituan) balance_sheet — total_non_current_liabilities (原文: \"(subtotal) Non-current liabilities\"): FY2025: 72380657.0, FY2024: 43815199.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "total_non_current_liabilities"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_32",
+  "text": "美团 (Meituan) balance_sheet — accounts_payable (原文: \"Trade payables\"): FY2025: 34571567.0, FY2024: 25193149.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "accounts_payable"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_34",
+  "text": "美团 (Meituan) balance_sheet — contract_liabilities (原文: \"Advances from transacting users\"): FY2025: 12031200.0, FY2024: 11147206.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "contract_liabilities"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_35",
+  "text": "美团 (Meituan) balance_sheet — accrued_liabilities (原文: \"Other payables and accruals\"): FY2025: 24057160.0, FY2024: 21340998.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "accrued_liabilities"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_36",
+  "text": "美团 (Meituan) balance_sheet — short_term_borrowings (原文: \"Borrowings\"): FY2025: 3467861.0, FY2024: 1079.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "short_term_borrowings"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_41",
+  "text": "美团 (Meituan) balance_sheet — total_current_liabilities (原文: \"(subtotal) Current liabilities\"): FY2025: 123541771.0, FY2024: 107935640.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "total_current_liabilities"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_42",
+  "text": "美团 (Meituan) balance_sheet — total_liabilities (原文: \"Total liabilities\"): FY2025: 195922428.0, FY2024: 151750839.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "total_liabilities"
+  }
+ },
+ {
+  "id": "meituan_balance_sheet_item_43",
+  "text": "美团 (Meituan) balance_sheet — total_liabilities_and_equity (原文: \"Total equity and liabilities\"): FY2025: 346910280.0, FY2024: 324354917.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "balance_sheet",
+   "label_standard": "total_liabilities_and_equity"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_2",
+  "text": "美团 (Meituan) cash_flow_statement — cfo (原文: \"Net cash flows (used in)/generated from operating activities\"): FY2025: -13815001.0, FY2024: 57146784.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "cfo"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_3",
+  "text": "美团 (Meituan) cash_flow_statement — capex (原文: \"Purchases or prepayments of property, plant and equipment and intangible assets\"): FY2025: -13270708.0, FY2024: -10999490.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "capex"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_15",
+  "text": "美团 (Meituan) cash_flow_statement — cfi (原文: \"Net cash flows generated from investing activities\"): FY2025: 29772868.0, FY2024: 10205252.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "cfi"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_16",
+  "text": "美团 (Meituan) cash_flow_statement — proceeds_from_borrowings (原文: \"Proceeds from borrowings and notes payable\"): FY2025: 42232270.0, FY2024: 20262380.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "proceeds_from_borrowings"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_17",
+  "text": "美团 (Meituan) cash_flow_statement — repayment_of_borrowings (原文: \"Repayments of borrowings and notes payable\"): FY2025: -5344353.0, FY2024: -21491985.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "repayment_of_borrowings"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_24",
+  "text": "美团 (Meituan) cash_flow_statement — share_repurchase (原文: \"Repurchase or cancellation of ordinary shares\"): FY2025: -364843.0, FY2024: -26089621.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "share_repurchase"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_25",
+  "text": "美团 (Meituan) cash_flow_statement — cff (原文: \"Net cash flows generated from/(used in) financing activities\"): FY2025: 21242677.0, FY2024: -30414660.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "cff"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_26",
+  "text": "美团 (Meituan) cash_flow_statement — net_change_in_cash (原文: \"Net increase in cash and cash equivalents\"): FY2025: 37200544.0, FY2024: 36937376.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "net_change_in_cash"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_27",
+  "text": "美团 (Meituan) cash_flow_statement — cash_beginning_of_period (原文: \"Cash and cash equivalents at the beginning of the year\"): FY2025: 70834097.0, FY2024: 33339754.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "cash_beginning_of_period"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_28",
+  "text": "美团 (Meituan) cash_flow_statement — effect_of_exchange_rate_changes (原文: \"Exchange (losses)/gains on cash and cash equivalents\"): FY2025: -1263275.0, FY2024: 556967.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "effect_of_exchange_rate_changes"
+  }
+ },
+ {
+  "id": "meituan_cash_flow_statement_item_29",
+  "text": "美团 (Meituan) cash_flow_statement — cash_end_of_period (原文: \"Cash and cash equivalents at the end of the year\"): FY2025: 106771366.0, FY2024: 70834097.0",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "line_item",
+   "statement": "cash_flow_statement",
+   "label_standard": "cash_end_of_period"
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_0",
+  "text": "Meituan  2025 Annual Report\n203   \nINDEPENDENT AUDITOR’S REPORT\n \nTo the Shareholders of Meituan\n(incorporated in the Cayman Islands with limited liability)\nOPINION\nWhat we have audited\nThe consolidated financial statements of Meituan (the “Company”) and its subsidiaries (the “Group”), which are set \nout on pages 211 to 335, comprise:\n• \nthe consolidated statement of financial position as at December 31, 2025;\n• \nthe consolidated income statement for the year then ended;\n• \nthe consolidated statement of comprehensive income for the year then ended;\n• \nthe consolidated statement of changes in equity for the year then ended;\n• \nthe consolidated statement of cash flows for the year then ended; and\n• \nthe notes to the consolidated financial statements, comprising material accounting policy information and \nother explanatory information.\nOur opinion\nIn our opinion, the consolidated financial statements give a true and fair view of the consolidated financial position \nof the Group as at December 31, 2025, and of its consolidated financial performance and its consolidated cash \nflows for the year then ended in accordance with IFRS Accounting Standards and have been properly prepared in",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_1",
+  "text": "flows for the year then ended in accordance with IFRS Accounting Standards and have been properly prepared in \ncompliance with the disclosure requirements of the Hong Kong Companies Ordinance.\nBASIS FOR OPINION\nWe conducted our audit in accordance with International Standards on Auditing (“ISAs”). Our responsibilities under \nthose standards are further described in the Auditor’s Responsibilities for the Audit of the Consolidated Financial \nStatements section of our report.\nWe believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion.\nIndependence\nWe are independent of the Group in accordance with the Code of Ethics for Professional Accountants as issued by \nthe Hong Kong Institute of Certified Public Accountants (the “Code”), as applicable to audits of financial statements \nof public interest entities. We have also fulfilled our other ethical responsibilities in accordance with the Code.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_2",
+  "text": "Meituan  2025 Annual Report\n204 \nINDEPENDENT AUDITOR’S REPORT\n \nKEY AUDIT MATTERS\nKey audit matters are those matters that, in our professional judgement, were of most significance in our audit \nof the consolidated financial statements of the current period. These matters were addressed in the context of \nour audit of the consolidated financial statements as a whole, and in forming our opinion thereon, and we do not \nprovide a separate opinion on these matters.\nKey audit matters identified in our audit are summarised as follows:\n• \nRevenue recognition\n• \nImpairment assessments of goodwill\n• \nFair value measurement of Level 3 financial investments in unlisted entities\nKey Audit Matter\nHow our audit addressed the Key Audit Matter\n1. \nRevenue recognition\nRefer to Notes 2.1.15, 4.1, 4.2 and 6 to the consolidated \nfinancial statements.\nThe Group provides an e-commerce platform that \noffers diversified daily goods and services in the \nbroader retail by leveraging technology, including on-\ndemand delivery, in-store, hotel and travel booking and \nother services and sales. The Group mainly generates \nrevenue in the way of delivery services, commission,",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_3",
+  "text": "other services and sales. The Group mainly generates \nrevenue in the way of delivery services, commission, \nonline marketing services and other services and sales. \nRevenue of RMB364,855 million was recognised for \nthe current year.\nThe Group applies revenue recognition policies to \nits varied arrangements, which involves significant \nmanagement judgement in areas such as principal \nversus agent assessment and accounting for \nincentives.\nWe focused on this area as significant efforts were \nspent on auditing revenue recognition due to the \nmagnitude of revenue amount and the huge volume \nof revenue transactions recorded in the operating \nsystems which interfaced with the financial system.\nOur procedures in relation to the Group’s revenue \nrecognition included:\nWe understood and tested management’s process and \ncontrols in respect of revenue recognition and related \ncalculations derived from different arrangements.\nWe understood and assessed the revenue recognition \npolicies by different arrangements.\nWe discussed with management and evaluated their \njudgements made in determining the method, timing \nof revenue recognition, accounting for incentives and \nrelevant calculations.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_4",
+  "text": "judgements made in determining the method, timing \nof revenue recognition, accounting for incentives and \nrelevant calculations.\nWe tested the general control environment and automated \ncontrols of the information technology systems used \nin the transaction processes. We tested, on a sample \nbasis, the interface between the operating and financial \nsystems.\nWe conducted analytical procedures on revenues, \nas applicable, at various disaggregated levels to \nassess overall revenue trends, key financial ratios and \nfluctuations.\nWe tested, on a sample basis, revenue transactions by \nreviewing the underlying contracts, identifying the key \nterms and attributes from the contracts, checking them \nagainst the underlying data from the systems used in the \ntransaction processes, checking cash settlement and \ncalculation of the revenue amount.\nBased on the procedures performed, we found that \nthe Group’s revenue recognition was supported by the \nevidences obtained.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_5",
+  "text": "Meituan  2025 Annual Report\n205   \nINDEPENDENT AUDITOR’S REPORT\n \nKey Audit Matter\nHow our audit addressed the Key Audit Matter\n2. \nImpairment assessments of goodwill\nRefer to Notes 2.1.8, 4.3 and 16 to the consolidated \nfinancial statements.\nAs at December 31, 2025, the net carrying amount of \ngoodwill amounted to RMB27,774 million.\nUnder International Accounting Standards (“IAS”) 36 \nImpairment of Assets, the Group is required to perform \ngoodwill impairment assessment both annually and \nwhenever there is an indication that a cash-generating \nunit (“CGU”) to which goodwill has been allocated may \nbe impaired.\nThe Group engaged an independent external valuer to \nassist the preparation of goodwill impairment testing. \nThe recoverable amounts of CGUs were determined \nbased on the value-in-use calculations using cash \nflow projections. The key assumptions used include \nannual revenue growth rate for the 5-year period, \ngross margin, terminal revenue growth rate and pre-\ntax discount rate. We focused on this area due to the \nmagnitude of the carrying amount of goodwill, and \nthe estimation of recoverable amount is subject to \nestimation and management judgement.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_6",
+  "text": "magnitude of the carrying amount of goodwill, and \nthe estimation of recoverable amount is subject to \nestimation and management judgement.\nOur procedures in relation to the Group’s impairment \nassessments of goodwill included:\nWe obtained an understanding of the management’s \ninternal control and assessment process of goodwill \nimpairment and assessed the inherent risk of material \nmisstatement by considering the degree of estimation \nuncertainty and level of other inherent risk factors such \nas complexity, subjectivity, changes and susceptibility to \nmanagement bias or fraud. We evaluated the outcome \nof prior period impairment assessment of the goodwill to \nassess the effectiveness of the management’s estimation \nprocess.\nWe evaluated and tested the key controls over the \nimpairment assessment of goodwill.\nWe evaluated the independent valuer’s objectivity, \ncompetence and capabilities.\nWe assessed the appropriateness of the valuation models \nand significant assumptions with the involvement of our \ninternal valuation experts. We considered whether the \njudgements made in selecting the valuation models, \nsignificant assumptions and data would give rise to",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_7",
+  "text": "judgements made in selecting the valuation models, \nsignificant assumptions and data would give rise to \nindicators of possible management bias.\nWe assessed the key assumptions adopted including \nannual revenue growth rate for the 5-year period and \ngross margin by examining the approved financial/\nbusiness forecast models, and comparing actual results \nfor the year against the previous period’s forecast taking \ninto consideration of market trends and our industry \nknowledge. We assessed terminal revenue growth rate \nand pre-tax discount rate with the involvement of our \ninternal valuation experts.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_8",
+  "text": "Meituan  2025 Annual Report\n206 \nINDEPENDENT AUDITOR’S REPORT\n \nKey Audit Matter\nHow our audit addressed the Key Audit Matter\nWe tested, on a sample basis, the accuracy of the \nmathematical calculation applied in the valuation models \nand the calculation of impairment charges.\nWe evaluated the reasonableness of key assumptions \nadopted in the management’s forecast and assessed \nmanagement’s sensitivity analysis, to ascertain the extent \nto which adverse changes, would result in the goodwill \nbeing impaired.\nWe assessed the adequacy of the disclosures related \nto goodwill impairment in the context of the applicable \nfinancial reporting framework.\nBased on the procedures performed, we considered that \nthe risk assessment of goodwill impairment remained \nappropriate and the key assumptions adopted by \nmanagement in the assessment of goodwill impairment \nare supported by the evidence obtained.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_9",
+  "text": "Meituan  2025 Annual Report\n207   \nINDEPENDENT AUDITOR’S REPORT\n \nKey Audit Matter\nHow our audit addressed the Key Audit Matter\n3. \nFair value measurement of Level 3 financial \ninvestments in unlisted entities\nRefer to Notes 2.1.10, 3.3, 4.5, 19 and 20 to the \nconsolidated financial statements.\nAs at December 31, 2025, the Group held financial \ninvestments in unlisted entities, which were classified \nas Level 3 financial instruments. These consisted \nof other financial investments at fair value through \nprofit or loss of approximately RMB24,120 million \nand other financial investments at fair value through \nother comprehensive income of approximately \nRMB1,267 million. In the absence of open market \nquoted prices, these investments were measured using \nsignificant unobservable inputs , including expected \nvolatility and discount for lack of marketability.\nThe Group engaged external valuers to assist the \ndetermination of the fair value of these Level 3 financial \ninvestments when necessary. \nWe focused on this area due to the fact that significant \njudgements, assumptions and estimations were \napplied by management in determining the fair values",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_10",
+  "text": "judgements, assumptions and estimations were \napplied by management in determining the fair values \nof the investments in unlisted entities including \nselection of appropriate valuation methods, models, \nassumptions and inputs.\nOur procedures in relation to fair value measurement of \nLevel 3 financial instruments in unlisted entities included:\nWe understood management’s measurement policies, \nprocesses and controls, methods, models, assumptions \nand inputs used to determine the fair values of Level \n3 financial instruments and assessed the inherent risk \nof material misstatement by considering the degree of \nestimation uncertainty and level of other inherent risk \nfactors such as complexity, subjectivity, changes and \nsusceptibility to management bias or fraud. We evaluated \nthe outcome of prior-period fair value measurement to \nassess the effectiveness of the management’s estimation \nprocess.\nWe evaluated and tested management’s controls over \npost-investment management, including the fair value \nmeasurement of Level 3 financial instruments.\nWe assessed and tested the valuation of Level 3 financial \ninstruments, on a sample basis, with the involvement of",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_11",
+  "text": "We assessed and tested the valuation of Level 3 financial \ninstruments, on a sample basis, with the involvement of \nour internal valuation experts, as follows:\n• \nWe evaluated the appropriateness and consistency/\nchanges of the measurement basis, methods and \nmodels;\n• \nWe assessed the reasonableness of the assumptions \nand inputs used by management to develop \nestimates, including but not limited to expected \nvolatility and discount for lack of marketability;\n• \nWe considered whether the judgements made in \nselecting the models, significant assumptions and \ninputs indicated possible management bias;\n• \nWe tested the recent transaction prices adopted \n(such as recent fund-raising transactions undertaken \nby the investees) by examining relevant supporting \nevidence, where applicable;\n• \nWe obtained and discussed the information \nprovided by management of certain investments, \nwhere the Group used the net asset value as a basis \nto determine the fair value of the investments;\n• \nWe tested the completeness, mathematical \naccuracy and relevance of key underlying inputs \nused in the valuation; and\n• \nWe assessed the objectivity, independence and",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_12",
+  "text": "accuracy and relevance of key underlying inputs \nused in the valuation; and\n• \nWe assessed the objectivity, independence and \ncompetence of the external valuers engaged by the \nGroup.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_13",
+  "text": "Meituan  2025 Annual Report\n208 \nINDEPENDENT AUDITOR’S REPORT\n \nKey Audit Matter\nHow our audit addressed the Key Audit Matter\nWe assessed the adequacy of disclosures related to Level \n3 financial instruments in the context of the applicable \nfinancial reporting framework.\nBased on the procedures performed, we considered that \nthe fair value measurement of these Level 3 financial \ninstruments remained appropriate, and the judgements, \nassumptions and estimates made by management in \ndetermining their fair values were supported by evidence \nobtained.\nOTHER INFORMATION\nThe directors of the Company are responsible for the other information. The other information comprises all of the \ninformation included in the annual report other than the consolidated financial statements and our auditor’s report \nthereon.\nOur opinion on the consolidated financial statements does not cover the other information and we do not express \nany form of assurance conclusion thereon.\nIn connection with our audit of the consolidated financial statements, our responsibility is to read the other",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_14",
+  "text": "In connection with our audit of the consolidated financial statements, our responsibility is to read the other \ninformation and, in doing so, consider whether the other information is materially inconsistent with the consolidated \nfinancial statements or our knowledge obtained in the audit, or otherwise appears to be materially misstated.\nIf, based on the work we have performed, we conclude that there is a material misstatement of this other \ninformation, we are required to report that fact. We have nothing to report in this regard.\nRESPONSIBILITIES OF DIRECTORS AND THE AUDIT COMMITTEE FOR THE CONSOLIDATED \nFINANCIAL STATEMENTS\nThe directors of the Company are responsible for the preparation of the consolidated financial statements that give \na true and fair view in accordance with IFRS Accounting Standards and the disclosure requirements of the Hong \nKong Companies Ordinance, and for such internal control as the directors determine is necessary to enable the \npreparation of consolidated financial statements that are free from material misstatement, whether due to fraud or \nerror.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_15",
+  "text": "preparation of consolidated financial statements that are free from material misstatement, whether due to fraud or \nerror.\nIn preparing the consolidated financial statements, the directors are responsible for assessing the Group’s ability \nto continue as a going concern, disclosing, as applicable, matters related to going concern and using the going \nconcern basis of accounting unless the directors either intend to liquidate the Group or to cease operations, or have \nno realistic alternative but to do so.\nThe Audit Committee is responsible for overseeing the Group’s financial reporting process.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_16",
+  "text": "Meituan  2025 Annual Report\n209   \nINDEPENDENT AUDITOR’S REPORT\n \nAUDITOR’S RESPONSIBILITIES FOR THE AUDIT OF THE CONSOLIDATED FINANCIAL \nSTATEMENTS\nOur objectives are to obtain reasonable assurance about whether the consolidated financial statements as a whole \nare free from material misstatement, whether due to fraud or error, and to issue an auditor’s report that includes our \nopinion. We report our opinion solely to you, as a body, and for no other purpose. We do not assume responsibility \ntowards or accept liability to any other person for the contents of this report. Reasonable assurance is a high level \nof assurance, but is not a guarantee that an audit conducted in accordance with ISAs will always detect a material \nmisstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually \nor in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the \nbasis of these consolidated financial statements.\nAs part of an audit in accordance with ISAs, we exercise professional judgement and maintain professional \nscepticism throughout the audit. We also:\n•",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_17",
+  "text": "scepticism throughout the audit. We also:\n• \nIdentify and assess the risks of material misstatement of the consolidated financial statements, whether due \nto fraud or error, design and perform audit procedures responsive to those risks, and obtain audit evidence \nthat is sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a material \nmisstatement resulting from fraud is higher than for one resulting from error, as fraud may involve collusion, \nforgery, intentional omissions, misrepresentations, or the override of internal control.\n• \nObtain an understanding of internal control relevant to the audit in order to design audit procedures that are \nappropriate in the circumstances, but not for the purpose of expressing an opinion on the effectiveness of the \nGroup’s internal control.\n• \nEvaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates \nand related disclosures made by the directors.\n• \nConclude on the appropriateness of the directors’ use of the going concern basis of accounting and, based \non the audit evidence obtained, whether a material uncertainty exists related to events or conditions that",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_18",
+  "text": "on the audit evidence obtained, whether a material uncertainty exists related to events or conditions that \nmay cast significant doubt on the Group’s ability to continue as a going concern. If we conclude that a \nmaterial uncertainty exists, we are required to draw attention in our auditor’s report to the related disclosures \nin the consolidated financial statements or, if such disclosures are inadequate, to modify our opinion. Our \nconclusions are based on the audit evidence obtained up to the date of our auditor’s report. However, future \nevents or conditions may cause the Group to cease to continue as a going concern.\n• \nEvaluate the overall presentation, structure and content of the consolidated financial statements, including \nthe disclosures, and whether the consolidated financial statements represent the underlying transactions and \nevents in a manner that achieves fair presentation.\n• \nPlan and perform the group audit to obtain sufficient appropriate audit evidence regarding the financial \ninformation of the entities or business units within the Group as a basis for forming an opinion on the",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_19",
+  "text": "information of the entities or business units within the Group as a basis for forming an opinion on the \nconsolidated financial statements. We are responsible for the direction, supervision and review of the audit \nwork performed for purposes of the group audit. We remain solely responsible for our audit opinion.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_20",
+  "text": "Meituan  2025 Annual Report\n210 \nINDEPENDENT AUDITOR’S REPORT\n \nWe communicate with the Audit Committee regarding, among other matters, the planned scope and timing of the \naudit and significant audit findings, including any significant deficiencies in internal control that we identify during \nour audit.\nWe also provide the Audit Committee with a statement that we have complied with relevant ethical requirements \nregarding independence, and to communicate with them all relationships and other matters that may reasonably \nbe thought to bear on our independence, and where applicable, actions taken to eliminate threats or safeguards \napplied.\nFrom the matters communicated with the Audit Committee, we determine those matters that were of most \nsignificance in the audit of the consolidated financial statements of the current period and are therefore the \nkey audit matters. We describe these matters in our auditor’s report unless law or regulation precludes public \ndisclosure about the matter or when, in extremely rare circumstances, we determine that a matter should not be \ncommunicated in our report because the adverse consequences of doing so would reasonably be expected to",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_auditor_report_chunk_21",
+  "text": "communicated in our report because the adverse consequences of doing so would reasonably be expected to \noutweigh the public interest benefits of such communication.\nThe engagement partner on the audit resulting in this independent auditor’s report is Dou Wang, Angel.\nPricewaterhouseCoopers\nCertified Public Accountants\nHong Kong, March 26, 2026",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "auditor_report",
+   "page_start": 204,
+   "page_end": 211
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_0",
+  "text": "Meituan  2025 Annual Report\n14 \nMANAGEMENT DISCUSSION AND ANALYSIS\nThe Fourth Quarter of 2025 Compared to the Fourth Quarter of 2024\nThe following table sets forth the comparative figures for the fourth quarter of 2025 and 2024:\nUnaudited\nThree Months Ended\nDecember 31,\n2025\nDecember 31,\n2024\n(RMB in thousands)\nRevenues\n92,096,429\n88,487,296\n Including: Interest revenue\n545,331\n394,119\n Cost of revenues\n(67,969,156)\n(55,043,149)\nGross profit\n24,127,273\n33,444,147\n Selling and marketing expenses\n(31,725,691)\n(17,301,322)\n Research and development expenses\n(7,029,303)\n(5,420,285)\n General and administrative expenses\n(3,652,661)\n(2,938,189)\n Net provisions for impairment losses on financial\n  and contract assets\n(438,565)\n(170,390)\n Fair value changes of other financial investments at\n  fair value through profit or loss\n1,496,964\n12,835\n Other gains/(losses), net\n1,147,736\n(933,297)\n \n \nOperating (loss)/profit\n(16,074,247)\n6,693,499\n Finance income\n498,498\n354,470\n Finance costs\n(567,481)\n(468,151)\n Share of (losses)/profits of investments accounted \n  for using the equity method\n(38,325)\n316,482\n \n \n(Loss)/profit before income tax\n(16,181,555)\n6,896,300\n Income tax credits/(expenses)",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_1",
+  "text": "for using the equity method\n(38,325)\n316,482\n \n \n(Loss)/profit before income tax\n(16,181,555)\n6,896,300\n Income tax credits/(expenses)\n1,037,273\n(674,249)\n \n \n(Loss)/profit for the period\n(15,144,282)\n6,222,051\n \n \nNon-IFRS Accounting Standards measures:\n Adjusted EBITDA\n(14,024,955)\n11,522,592\n Adjusted net (loss)/profit\n(15,079,906)\n9,848,538",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_2",
+  "text": "Meituan  2025 Annual Report\n15   \nMANAGEMENT DISCUSSION AND ANALYSIS\nRevenues\nOur revenues increased by 4.1% to RMB92.1 billion for the fourth quarter of 2025 from RMB88.5 billion for the \nsame period of 2024.\nThe following table sets forth our revenues by segment and type for the fourth quarter of 2025 and 2024:\nUnaudited\nThree Months Ended December 31, 2025\nCore Local\nCommerce\nNew\nInitiatives\nTotal\n(RMB in thousands)\nRevenues\n Delivery services\n23,594,886\n–\n23,594,886\n Commission\n23,778,171\n1,939,056\n25,717,227\n Online marketing services\n13,136,940\n138,186\n13,275,126\n Other services and sales\n  (including interest revenue)\n4,324,636\n25,184,554\n29,509,190\n \n \n \nTotal\n64,834,633\n27,261,796\n92,096,429\n \n \n \nUnaudited\nThree Months Ended December 31, 2024\nCore Local\nCommerce\nNew\nInitiatives\nTotal\n \n(RMB in thousands)\nRevenues\n Delivery services\n26,194,820\n–\n26,194,820\n Commission\n24,066,077\n902,420\n24,968,497\n Online marketing services\n12,842,276\n108,230\n12,950,506\n Other services and sales\n  (including interest revenue)\n2,463,659\n21,909,814\n24,373,473\n \n \n \nTotal\n65,566,832\n22,920,464\n88,487,296",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_3",
+  "text": "Meituan  2025 Annual Report\n16 \nMANAGEMENT DISCUSSION AND ANALYSIS\nOur revenues from the Core Local Commerce segment decreased by 1.1% to RMB64.8 billion for the fourth quarter \nof 2025 from RMB65.6 billion for the same period of 2024. The solid growth of number of transactions and GTV \nwas recorded, which was driven by a sequential growth in annual purchase frequency, coupled with cross-selling \namong our different services. The modest decline in our revenues was primarily driven by the elevated incentives \ndeducted from revenues, as we enhanced marketing and promotional efforts to strengthen brand awareness and \nprice competitiveness, thereby continuously improving user transaction activity and engagement in response to the \nintensified competition.\nOur revenues from the New Initiatives segment increased by 18.9% to RMB27.3 billion for the fourth quarter of \n2025 from RMB22.9 billion for the same period of 2024, despite the impact of discontinuation for Meituan Select (“美\n团優選”).\nCosts and Expenses\nThe following table sets forth a breakdown of our costs and expenses by function for the periods indicated:\nUnaudited\nThree Months Ended\nDecember 31, 2025\nDecember 31, 2024\nAmount",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_4",
+  "text": "Unaudited\nThree Months Ended\nDecember 31, 2025\nDecember 31, 2024\nAmount\nAs a\npercentage\nof revenues\nAmount\nAs a\npercentage\nof revenues\n(RMB in thousands, except for percentages)\nCosts and Expenses:\n Cost of revenues\n67,969,156\n73.8%\n55,043,149\n62.2%\n Selling and marketing expenses\n31,725,691\n34.4%\n17,301,322\n19.6%\n Research and development expenses\n7,029,303\n7.6%\n5,420,285\n6.1%\n General and administrative expenses\n3,652,661\n4.0%\n2,938,189\n3.3%",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_5",
+  "text": "Meituan  2025 Annual Report\n17   \nMANAGEMENT DISCUSSION AND ANALYSIS\nCost of Revenues\nOur cost of revenues increased by 23.5% to RMB68.0 billion for the fourth quarter of 2025 from RMB55.0 billion \nfor the same period of 2024, and increased by 11.6 percentage points to 73.8% from 62.2% as a percentage of \nrevenues on a year-over-year basis. The increase in amount was primarily due to the increased Number of On-\ndemand Delivery transactions, higher courier incentives, expansion of our grocery retail businesses and overseas \nbusinesses. The increase in cost of revenues as a percentage of revenues was mainly due to more incentives \ndeducted from revenues, higher courier incentives and enriched benefits for couriers to ensure service quality \namid the intensified competition, together with the more investments in overseas businesses, partially offset by the \nimproved operating efficiency of grocery retail businesses.\nSelling and Marketing Expenses\nOur selling and marketing expenses increased by 83.4% to RMB31.7 billion for the fourth quarter of 2025 from \nRMB17.3 billion for the fourth quarter of 2024, and increased by 14.8 percentage points to 34.4% from 19.6% as a",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_6",
+  "text": "RMB17.3 billion for the fourth quarter of 2024, and increased by 14.8 percentage points to 34.4% from 19.6% as a \npercentage of revenues on a year-over-year basis. Both the increases in amount and as a percentage of revenues \nwere primarily driven by our enhancing marketing and promotional efforts to strengthen brand awareness and price \ncompetitiveness, thereby continuously improving user transaction activity and engagement in response to the \nintensified competition.\nResearch and Development Expenses\nOur research and development expenses increased by 29.7% to RMB7.0 billion for the fourth quarter of 2025 from \nRMB5.4 billion for the fourth quarter of 2024, and increased by 1.5 percentage points to 7.6% from 6.1% as a \npercentage of revenues on a year-over-year basis. Both the increases in amount and as a percentage of revenues \nwere primarily driven by the increased corporate-level investments in AI and the increased employee benefits \nexpenses.\nGeneral and Administrative Expenses\nOur general and administrative expenses increased by 24.3% to RMB3.7 billion for the fourth quarter of 2025",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_7",
+  "text": "General and Administrative Expenses\nOur general and administrative expenses increased by 24.3% to RMB3.7 billion for the fourth quarter of 2025 \nfrom RMB2.9 billion for the same period of 2024, and increased by 0.7 percentage points to 4.0% from 3.3% as a \npercentage of revenues on a year-over-year basis. Both the increases in amount and as a percentage of revenues \nwere primarily driven by the increases in tax surcharge expenses commensurate with business scale, as well as \nincreased overseas operational expenses.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_8",
+  "text": "Meituan  2025 Annual Report\n18 \nMANAGEMENT DISCUSSION AND ANALYSIS\nNet Provisions for Impairment Losses on Financial and Contract Assets\nOur net provisions for impairment losses on financial and contract assets increased to RMB438.6 million for the \nfourth quarter of 2025 from RMB170.4 million for the same period of 2024, which reflected the changes in expected \ncredit losses for financial assets.\nFair Value Changes of Other Financial Investments at Fair Value Through Profit or Loss\nOur fair value changes of other financial investments at fair value through profit or loss increased to a gain of \nRMB1.5 billion for the fourth quarter of 2025 from a gain of RMB12.8 million for the same period of 2024, which was \ndriven by the fluctuation in the fair value of our investment portfolios.\nOther Gains/(Losses), Net\nOur other gains/(losses), net changed to a gain of RMB1.1 billion for the fourth quarter of 2025 from a loss of \nRMB933.3 million for the same period of 2024, which was primarily due to the shift in foreign exchange from a loss \nto a gain.\nOperating (Loss)/Profit",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_9",
+  "text": "to a gain.\nOperating (Loss)/Profit\nAs a result of the foregoing, our operating loss and operating margin for the fourth quarter of 2025 were RMB16.1 \nbillion and negative 17.5% respectively, compared to operating profit of RMB6.7 billion and operating margin of 7.6% \nfor the same period of 2024.\nOperating (loss)/profit and operating margin by segment are set forth in the table below:\nUnaudited\nThree Months Ended\nDecember 31, 2025\nDecember 31, 2024\nAmount\nAs a\npercentage\nof revenues\nAmount\nAs a\npercentage\nof revenues\n(RMB in thousands, except for percentages)\nCore Local Commerce\n(10,045,683)\n(15.5%)\n12,900,327\n19.7%\nNew Initiatives\n(4,649,846)\n(17.1%)\n(2,176,014)\n(9.5%)\nUnallocated items\n(1,378,718)\nNA\n(4,030,814)\nNA\n Including: Share-based compensation expenses\n(1,348,299)\nNA\n(1,772,332)\nNA\nTotal operating (loss)/profit\n(16,074,247)\n(17.5%)\n6,693,499\n7.6%",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_10",
+  "text": "Meituan  2025 Annual Report\n19   \nMANAGEMENT DISCUSSION AND ANALYSIS\nOur operating loss from the Core Local Commerce segment was RMB10.0 billion for the fourth quarter of 2025, \ncompared to operating profit of RMB12.9 billion for the same period of 2024. The operating margin for this segment \nwas negative 15.5% for the fourth quarter of 2025, compared to positive 19.7% for the same period of 2024. \nThe operating profit and operating margin turned to negative, mainly due to the decreased gross profit margin as \nwell as the increased spending related to user incentives, promotion and advertising as a result of our evolving \nbusiness strategies to improve user transaction activity and engagement and strengthen brand awareness amid the \nintensified competition.\nOur operating loss from the New Initiatives segment increased to RMB4.6 billion for the fourth quarter of 2025 from \nRMB2.2 billion for the same period of 2024, and the operating margin for this segment decreased by 7.6 percentage \npoints to negative 17.1% from negative 9.5% on a year-over-year basis. The increases in both operating loss and",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_11",
+  "text": "points to negative 17.1% from negative 9.5% on a year-over-year basis. The increases in both operating loss and \noperating loss ratio were primarily driven by more investments in our overseas businesses, partially offset by our \nefforts in improving operating efficiency in our grocery retail businesses.\nOur operating loss from the unallocated items decreased to RMB1.4 billion for the fourth quarter of 2025 from \nRMB4.0 billion for the same period of 2024, which was primarily due to the favorable shift in foreign exchange \ngains/(losses) from loss to gain and the fair value appreciation of our investment portfolios, partially offset by more \ninvestments at corporate level for AI and others.\nShare of (Losses)/Profits of Investments Accounted for Using the Equity Method\nOur share of (losses)/profits of investments accounted for using the equity method changed to a loss of RMB38.3 \nmillion for the fourth quarter of 2025 from a profit of RMB316.5 million for the same period of 2024, as a result of \nthe fluctuation in financial results of our investees.\nIncome Tax Credits/(Expenses)",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_12",
+  "text": "the fluctuation in financial results of our investees.\nIncome Tax Credits/(Expenses)\nWe had income tax credits of RMB1.0 billion for the fourth quarter of 2025, compared to income tax expenses of \nRMB674.2 million for the same period of 2024. The change was primarily attributable to the increase of deferred \nincome tax credit recognized on tax losses.\n(Loss)/Profit for the Period\nAs a result of the foregoing, we recorded a loss of RMB15.1 billion for the fourth quarter of 2025, compared to a \nprofit of RMB6.2 billion for the same period of 2024.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_13",
+  "text": "Meituan  2025 Annual Report\n20 \nMANAGEMENT DISCUSSION AND ANALYSIS\nThe Fourth Quarter of 2025 Compared to the Third Quarter of 2025\nThe following table sets forth the comparative figures for the fourth quarter of 2025 and the third quarter of 2025:\nUnaudited\nThree Months Ended\nDecember 31,\n2025\nSeptember 30,\n2025\n(RMB in thousands)\nRevenues\n92,096,429\n95,061,955\n Including: Interest revenue\n545,331\n452,134\n Cost of revenues\n(67,969,156)\n(70,307,050)\nGross profit\n24,127,273\n24,754,905\n Selling and marketing expenses\n(31,725,691)\n(33,840,668)\n Research and development expenses\n(7,029,303)\n(6,936,845)\n General and administrative expenses\n(3,652,661)\n(2,957,804)\n Net provisions for impairment losses on financial and\n  contract assets\n(438,565)\n(292,777)\n Fair value changes of other financial investments\n  at fair value through profit or loss\n1,496,964\n(389,928)\n Other gains/(losses), net\n1,147,736\n(96,233)\nOperating loss\n(16,074,247)\n(19,759,350)\n Finance income\n498,498\n513,372\n Finance costs\n(567,481)\n(413,987)\n Share of (losses)/profits of investments accounted \n  for using the equity method\n(38,325)\n9,541\nLoss before income tax\n(16,181,555)\n(19,650,424)\n Income tax credits",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_14",
+  "text": "for using the equity method\n(38,325)\n9,541\nLoss before income tax\n(16,181,555)\n(19,650,424)\n Income tax credits\n1,037,273\n1,018,336\nLoss for the period\n(15,144,282)\n(18,632,088)\nNon-IFRS Accounting Standards measures:\n Adjusted EBITDA\n(14,024,955)\n(14,841,897)\n Adjusted net loss\n(15,079,906)\n(16,009,634)",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_15",
+  "text": "Meituan  2025 Annual Report\n21   \nMANAGEMENT DISCUSSION AND ANALYSIS\nRevenues\nOur revenues decreased by 3.1% to RMB92.1 billion for the fourth quarter of 2025 from RMB95.1 billion for the \nthird quarter of 2025. The decrease was primarily due to seasonality.\nThe following table sets forth our revenues by segment and type for the fourth quarter of 2025 and the third quarter \nof 2025:\nUnaudited\nThree Months Ended December 31, 2025\nCore Local\nCommerce\nNew\nInitiatives\nTotal\n(RMB in thousands)\nRevenues\n Delivery services\n23,594,886\n–\n23,594,886\n Commission\n23,778,171\n1,939,056\n25,717,227\n Online marketing services\n13,136,940\n138,186\n13,275,126\n Other services and sales\n  (including interest revenue)\n4,324,636\n25,184,554\n29,509,190\nTotal\n64,834,633\n27,261,796\n92,096,429\n \n \n \nUnaudited\nThree Months Ended September 30, 2025\nCore Local\nCommerce\nNew\nInitiatives\nTotal\n(RMB in thousands)\nRevenues\n Delivery services\n23,038,435\n–\n23,038,435\n Commission\n26,398,931\n1,627,723\n28,026,654\n Online marketing services\n13,726,869\n133,193\n13,860,062\n Other services and sales\n  (including interest revenue)\n3,856,473\n26,280,331\n30,136,804\nTotal\n67,020,708\n28,041,247\n95,061,955",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_16",
+  "text": "Meituan  2025 Annual Report\n22 \nMANAGEMENT DISCUSSION AND ANALYSIS\nOur revenues from the Core Local Commerce segment decreased by 3.3% to RMB64.8 billion for the fourth \nquarter of 2025 from RMB67.0 billion for the third quarter of 2025. The revenue decrease was primarily as a result \nof seasonality, reflecting in the decreased number of transactions, as well as the reduced marketing spending by \nmerchants. However, the delivery services revenue increased, primarily driven by the reduction in user incentives \ndeducted from revenues, as we focused on quality growth through our dynamic optimization of marketing strategy.\nOur revenues from the New Initiatives segment decreased by 2.8% to RMB27.3 billion for the fourth quarter of \n2025 from RMB28.0 billion for the third quarter of 2025, mainly due to the seasonality of our certain new initiatives, \npartially offset by the revenue growth in our overseas businesses.\nCosts and Expenses\nThe following table sets forth a breakdown of our costs and expenses by function for the periods indicated:\nUnaudited\nThree Months Ended\nDecember 31, 2025\nSeptember 30, 2025\nAmount\nAs a\npercentage\nof revenues\nAmount\nAs a\npercentage\nof revenues",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_17",
+  "text": "Unaudited\nThree Months Ended\nDecember 31, 2025\nSeptember 30, 2025\nAmount\nAs a\npercentage\nof revenues\nAmount\nAs a\npercentage\nof revenues\n(RMB in thousands, except for percentages)\nCosts and Expenses:\n Cost of revenues\n67,969,156\n73.8%\n70,307,050\n74.0%\n Selling and marketing expenses\n31,725,691\n34.4%\n33,840,668\n35.6%\n Research and development expenses\n7,029,303\n7.6%\n6,936,845\n7.3%\n General and administrative expenses\n3,652,661\n4.0%\n2,957,804\n3.1%",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_18",
+  "text": "Meituan  2025 Annual Report\n23   \nMANAGEMENT DISCUSSION AND ANALYSIS\nCost of Revenues\nOur cost of revenues decreased by 3.3% to RMB68.0 billion for the fourth quarter of 2025 from RMB70.3 billion for \nthe third quarter of 2025, and the percentage of revenues was 73.8%, remaining stable on a quarter-over-quarter \nbasis. The decrease in amount was primarily due to the decreased transactions resulting from seasonality, partially \noffset by the expansion of our overseas businesses.\nSelling and Marketing Expenses\nOur selling and marketing expenses decreased by 6.2% to RMB31.7 billion for the fourth quarter of 2025 from \nRMB33.8 billion for the third quarter of 2025, and decreased by 1.2 percentage points to 34.4% from 35.6% as \na percentage of revenues on a quarter-over-quarter basis. Both the decreases in amount and as a percentage of \nrevenues were primarily due to the reduction in promotion, advertising and user incentives through our dynamic \noptimization of marketing strategy.\nResearch and Development Expenses\nOur research and development expenses was RMB7.0 billion for the fourth quarter of 2025, and the percentage of",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_19",
+  "text": "Research and Development Expenses\nOur research and development expenses was RMB7.0 billion for the fourth quarter of 2025, and the percentage of \nrevenues was 7.6%, both of which remained stable on a quarter-over-quarter basis.\nGeneral and Administrative Expenses\nOur general and administrative expenses increased by 23.5% to RMB3.7 billion for the fourth quarter of 2025 \nfrom RMB3.0 billion for the third quarter of 2025, and increased by 0.9 percentage points to 4.0% from 3.1% as \na percentage of revenues on a quarter-over-quarter basis. Both the increases in amount and as a percentage of \nrevenues were primarily driven by the increases in tax surcharge expenses commensurate with business scale, as \nwell as increased overseas operational expenses.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_20",
+  "text": "Meituan  2025 Annual Report\n24 \nMANAGEMENT DISCUSSION AND ANALYSIS\nNet Provisions for Impairment Losses on Financial and Contract Assets\nOur net provisions for impairment losses on financial and contract assets increased to RMB438.6 million for the \nfourth quarter of 2025 from RMB292.8 million for the third quarter of 2025, which reflected the changes in expected \ncredit losses for financial assets.\nFair Value Changes of Other Financial Investments at Fair Value Through Profit or Loss\nOur fair value changes of other financial investments at fair value through profit or loss changed to a gain of RMB1.5 \nbillion for the fourth quarter of 2025 from a loss of RMB389.9 million for the third quarter of 2025, which was driven \nby the fluctuation in the fair value of our investment portfolios.\nOther Gains/(Losses), Net\nOur other gains/(losses), net changed to a gain of RMB1.1 billion for the fourth quarter of 2025 from a loss of \nRMB96.2 million for the third quarter of 2025, which was primarily due to the fluctuation in foreign exchange gains/\n(losses).\nOperating Loss\nAs a result of the foregoing, our operating loss and operating margin for the fourth quarter of 2025 were RMB16.1",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_21",
+  "text": "(losses).\nOperating Loss\nAs a result of the foregoing, our operating loss and operating margin for the fourth quarter of 2025 were RMB16.1 \nbillion and negative 17.5% respectively, compared to operating loss of RMB19.8 billion and operating margin of \nnegative 20.8% for the third quarter of 2025.\nOperating loss and operating margin by segment are set forth in the table below:\nUnaudited\nThree Months Ended\nDecember 31, 2025\nSeptember 30, 2025\nAmount\nAs a\npercentage\nof revenues\nAmount\nAs a\npercentage\nof revenues\n(RMB in thousands, except for percentages)\nCore Local Commerce\n(10,045,683)\n(15.5%)\n(14,071,010)\n(21.0%)\nNew Initiatives\n(4,649,846)\n(17.1%)\n(1,277,909)\n(4.6%)\nUnallocated items\n(1,378,718)\nNA\n(4,410,431)\nNA\n Including: Share-based compensation expenses\n(1,348,299)\nNA\n(1,558,306)\nNA\nTotal operating loss\n(16,074,247)\n(17.5%)\n(19,759,350)\n(20.8%)",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_22",
+  "text": "Meituan  2025 Annual Report\n25   \nMANAGEMENT DISCUSSION AND ANALYSIS\nOur operating loss from the Core Local Commerce segment narrowed to RMB10.0 billion for the fourth quarter of \n2025 from RMB14.1 billion for the third quarter of 2025, and the operating margin for this segment improved by \n5.5 percentage points to negative 15.5% from negative 21.0% on a quarter-over-quarter basis. The improvements \nin both operating loss and operating margin were primarily attributable to the improved gross profit margin and \nthe reduction in promotion, advertising and user incentives as we focused on quality growth through our dynamic \noptimization of marketing strategy.\nOur operating loss from the New Initiatives segment increased to RMB4.6 billion for the fourth quarter of 2025 from \na loss of RMB1.3 billion for the third quarter of 2025, and the operating margin for this segment decreased by 12.5 \npercentage points to negative 17.1% from negative 4.6% on a quarter-over-quarter basis. The increases in both \noperating loss and operating loss ratio were primarily due to more investments in our overseas businesses, and",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_23",
+  "text": "operating loss and operating loss ratio were primarily due to more investments in our overseas businesses, and \nthe adverse impact of operating leverage due to lower revenues resulting from the seasonality of our certain new \ninitiatives.\nOur operating loss from the unallocated items decreased to RMB1.4 billion for the fourth quarter of 2025 from \nRMB4.4 billion for the third quarter of 2025, which was primarily due to the favorable shift in foreign exchange \ngains/(losses) from loss to gain and the fair value appreciation of our investment portfolios.\nShare of (Losses)/Profits of Investments Accounted for Using the Equity Method\nOur share of (losses)/profits of investments accounted for using the equity method changed to a loss of RMB38.3 \nmillion for the fourth quarter of 2025 from a profit of RMB9.5 million for the third quarter of 2025, as a result of the \nfluctuation in financial results of our investees.\nIncome Tax Credits\nOur income tax credits was RMB1.0 billion for the fourth quarter of 2025, remaining stable on a quarter-over-\nquarter basis.\nLoss for the Period",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_24",
+  "text": "Our income tax credits was RMB1.0 billion for the fourth quarter of 2025, remaining stable on a quarter-over-\nquarter basis.\nLoss for the Period\nAs a result of the foregoing, we recorded a loss of RMB15.1 billion for the fourth quarter of 2025, compared to a \nloss of RMB18.6 billion for the third quarter of 2025.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_25",
+  "text": "Meituan  2025 Annual Report\n26 \nMANAGEMENT DISCUSSION AND ANALYSIS\nThe Year ended December 31, 2025 Compared to the Year ended December 31, 2024\nThe following table sets forth the comparative figures for the years ended December 31, 2025 and 2024:\nYear Ended\nDecember 31,\n2025\nDecember 31,\n2024\n(RMB in thousands)\nRevenues\n364,854,746\n337,591,576\n Including: Interest revenue\n1,746,150\n1,964,341\n Cost of revenues\n(253,846,120)\n(207,806,982)\nGross profit\n111,008,626\n129,784,594\n Selling and marketing expenses\n(102,934,044)\n(63,975,235)\n Research and development expenses\n(25,998,265)\n(21,053,601)\n General and administrative expenses\n(11,916,432)\n(10,729,203)\n Net provisions for impairment losses on financial\n  and contract assets\n(872,035)\n(897,505)\n Fair value changes of other financial investments\n  at fair value through profit or loss\n2,393,393\n140,921\n Other gains, net\n3,277,620\n3,574,985\nOperating (loss)/profit\n(25,041,137)\n36,844,956\n Finance income\n2,011,535\n1,291,807\n Finance costs\n(1,886,802)\n(1,337,038)\n Share of profits of investments accounted for using\n  the equity method\n78,892\n1,185,704\n(Loss)/profit before income tax\n(24,837,512)\n37,985,429",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_26",
+  "text": "Share of profits of investments accounted for using\n  the equity method\n78,892\n1,185,704\n(Loss)/profit before income tax\n(24,837,512)\n37,985,429\n Income tax credits/(expenses)\n1,483,318\n(2,177,107)\n(Loss)/profit for the year\n(23,354,194)\n35,808,322\nNon-IFRS Accounting Standards measures:\n Adjusted EBITDA\n(13,783,205)\n49,119,400\n Adjusted net (loss)/profit\n(18,648,001)\n43,772,449",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_27",
+  "text": "Meituan  2025 Annual Report\n27   \nMANAGEMENT DISCUSSION AND ANALYSIS\nRevenues\nOur revenues increased by 8.1% to RMB364.9 billion in 2025 from RMB337.6 billion in 2024.\nThe following table sets forth our revenues by segment and type in 2025 and 2024:\nYear Ended December 31, 2025\nCore Local\nCommerce\nNew\nInitiatives\nTotal\n(RMB in thousands)\nRevenues\n Delivery services\n96,067,515\n–\n96,067,515\n Commission\n99,233,887\n6,242,900\n105,476,787\n Online marketing services\n51,461,974\n458,405\n51,920,379\n Other services and sales\n  (including interest revenue)\n14,062,718\n97,327,347\n111,390,065\nTotal\n260,826,094\n104,028,652\n364,854,746\n \n \n \nYear Ended December 31, 2024\nCore Local\nCommerce\nNew\nInitiatives\nTotal\n(RMB in thousands)\nRevenues\n Delivery services\n98,065,260\n–\n98,065,260\n Commission\n92,288,620\n3,052,336\n95,340,956\n Online marketing services\n48,836,066\n404,326\n49,240,392\n Other services and sales\n  (including interest revenue)\n11,057,550\n83,887,418\n94,944,968\nTotal\n250,247,496\n87,344,080\n337,591,576\n \n \n \nOur revenues from the Core Local Commerce segment increased by 4.2% to RMB260.8 billion in 2025 from",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_28",
+  "text": "Total\n250,247,496\n87,344,080\n337,591,576\n \n \n \nOur revenues from the Core Local Commerce segment increased by 4.2% to RMB260.8 billion in 2025 from \nRMB250.2 billion in 2024. The solid growth in number of transactions and GTV, which was driven by a growth \nin annual purchase frequency and cross-selling among our different services, together with the steady growth \nin the number of online marketing Active Merchants, led to the resilient growth in our revenue in 2025. While the \nmodest decline in revenues from our delivery services was primarily as a result of the elevated incentives deducted \nfrom revenues, as we enhanced marketing and promotional efforts to strengthen brand awareness and price \ncompetitiveness, thereby continuously improving user transaction activity and engagement in response to the \nintensified competition.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_29",
+  "text": "Meituan  2025 Annual Report\n28 \nMANAGEMENT DISCUSSION AND ANALYSIS\nOur revenues from the New initiatives segment increased by 19.1% to RMB104.0 billion in 2025 from RMB87.3 \nbillion in 2024, despite the impact of discontinuation for Meituan Select (“美团優選”).\nCosts and Expenses\nThe following table sets forth a breakdown of our costs and expenses by function for the years indicated:\nYear Ended\nDecember 31, 2025\nDecember 31, 2024\nAmount\nAs a\npercentage\nof revenues\nAmount\nAs a\npercentage\nof revenues\n(RMB in thousands, except for percentages)\nCosts and Expenses:\n Cost of revenues\n253,846,120\n69.6%\n207,806,982\n61.6%\n Selling and marketing expenses\n102,934,044\n28.2%\n63,975,235\n19.0%\n Research and development expenses\n25,998,265\n7.1%\n21,053,601\n6.2%\n General and administrative expenses\n11,916,432\n3.3%\n10,729,203\n3.2%",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_30",
+  "text": "Meituan  2025 Annual Report\n29   \nMANAGEMENT DISCUSSION AND ANALYSIS\nCost of Revenues\nOur cost of revenues increased by 22.2% to RMB253.8 billion in 2025 from RMB207.8 billion in 2024, and \nincreased by 8.0 percentage points to 69.6% from 61.6% as a percentage of revenues on a year-over-year basis. \nThe increase in amount was primarily due to the increased Number of On-demand Delivery transactions, higher \ncourier incentives, expansion of our grocery retail businesses and overseas businesses. The increase in cost of \nrevenues as a percentage of revenues was mainly due to more incentives deducted from revenues, the increased \nincentives and enriched benefits for couriers to ensure service quality amid the intensified competition, together \nwith the more investments in overseas businesses, partially offset by the improved operating efficiency of grocery \nretail businesses.\nSelling and Marketing Expenses\nOur selling and marketing expenses increased by 60.9% to RMB102.9 billion in 2025 from RMB64.0 billion in \n2024, and increased by 9.2 percentage points to 28.2% from 19.0% as a percentage of revenues on a year-over-",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_31",
+  "text": "2024, and increased by 9.2 percentage points to 28.2% from 19.0% as a percentage of revenues on a year-over-\nyear basis. Both the increases in amount and as a percentage of revenues were primarily driven by our enhancing \nmarketing and promotional efforts to strengthen brand awareness and price competitiveness, thereby continuously \nimproving user transaction activity and engagement in response to the intensified industry competition.\nResearch and Development Expenses\nOur research and development expenses increased by 23.5% to RMB26.0 billion in 2025 from RMB21.1 billion in \n2024, and increased by 0.9 percentage points to 7.1% from 6.2% as a percentage of revenues on a year-over-\nyear basis. Both the increases in amount and as a percentage of revenues were primarily due to the increased \ncorporate-level investments in AI and the increased employee benefits expenses.\nGeneral and Administrative Expenses\nOur general and administrative expenses increased by 11.1% to RMB11.9 billion in 2025 from RMB10.7 billion in \n2024, which was primarily driven by the increases in tax surcharge expenses commensurate with business scale, as",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_32",
+  "text": "2024, which was primarily driven by the increases in tax surcharge expenses commensurate with business scale, as \nwell as increased overseas operational expenses. The percentage of revenues was 3.3% in 2025, remaining stable \non a year-over-year basis.\nNet Provisions for Impairment Losses on Financial and Contract Assets\nOur net provisions for impairment losses on financial and contract assets decreased to RMB872.0 million in 2025 \nfrom RMB897.5 million in 2024, which reflected the changes in expected credit losses for financial assets.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_33",
+  "text": "Meituan  2025 Annual Report\n30 \nMANAGEMENT DISCUSSION AND ANALYSIS\nFair Value Changes of Other Financial Investments at Fair Value through Profit or Loss\nOur fair value changes of other financial investments at fair value through profit or loss increased to a gain of \nRMB2.4 billion in 2025 from a gain of RMB140.9 million in 2024, which was driven by the fluctuation in the fair value \nof our investment portfolios.\nOther Gains, Net\nOur other gains, net in 2025 was RMB3.3 billion, compared to RMB3.6 billion in 2024, which was primarily due \nto the decreased fair value changes and gains from treasury investments, partially offset by the shift in foreign \nexchange from a loss to a gain.\nOperating (Loss)/Profit\nAs a result of the foregoing, our operating loss and operating margin in 2025 were RMB25.0 billion and negative 6.9% \nrespectively, compared to operating profit of RMB36.8 billion and operating margin of 10.9% in 2024.\nOperating (loss)/profit and operating margin by segment are set forth in the table below:\nYear Ended\nDecember 31, 2025\nDecember 31, 2024\nAmount\nAs a\npercentage\nof revenues\nAmount\nAs a\npercentage\nof revenues\n(RMB in thousands, except for percentages)",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_34",
+  "text": "December 31, 2025\nDecember 31, 2024\nAmount\nAs a\npercentage\nof revenues\nAmount\nAs a\npercentage\nof revenues\n(RMB in thousands, except for percentages)\nCore Local Commerce\n(6,904,083)\n(2.6%)\n52,415,162\n20.9%\nNew Initiatives\n(10,082,340)\n(9.7%)\n(7,273,314)\n(8.3%)\nUnallocated items\n(8,054,714)\nNA\n(8,296,892)\nNA\n Including: Share-based compensation expenses\n(6,001,867)\nNA\n(7,582,693)\nNA\nTotal operating (loss)/profit\n(25,041,137)\n(6.9%)\n36,844,956\n10.9%\n \n \nOur operating loss from the Core Local Commerce segment was RMB6.9 billion in 2025, compared to operating \nprofit of RMB52.4 billion in 2024. The operating margin for this segment was negative 2.6% in 2025 and positive \n20.9% in 2024. The operating profit and operating margin turned to negative, mainly due to the decreased gross \nprofit margin as well as the increased spending related to user incentives, promotion and advertising as a result \nof our evolving business strategies to improve user transaction activity and engagement and strengthen brand \nawareness amid the intensified competition.\nOur operating loss from the New Initiatives segment increased to RMB10.1 billion in 2025 from RMB7.3 billion",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_35",
+  "text": "Our operating loss from the New Initiatives segment increased to RMB10.1 billion in 2025 from RMB7.3 billion \nin 2024, and the operating margin for this segment decreased by 1.4 percentage points to negative 9.7% from \nnegative 8.3% on a year-over-year basis. The increases in both operating loss and operating loss ratio were \nprimarily driven by more investments in our overseas businesses, partially offset by our efforts in improving \noperating efficiency in our grocery retail businesses.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_36",
+  "text": "Meituan  2025 Annual Report\n31   \nMANAGEMENT DISCUSSION AND ANALYSIS\nOur operating loss from the unallocated items decreased to RMB8.1 billion in 2025 from RMB8.3 billion in 2024. \nThe change was primarily attributable to the favorable shift in foreign exchange gains/(losses) from loss to gain, the \nfair value appreciation of our investment portfolios, and the decreased share-based compensation expenses. These \ngains were partially offset by lower incremental gains from fair value changes of treasury investments on a year-\nover-year basis, as well as more investments at corporate level for AI and others.\nShare of Profits of Investments Accounted for Using the Equity Method\nOur share of profits of investments accounted for using the equity method decreased to RMB78.9 million in 2025 \nfrom RMB1.2 billion in 2024, as a result of the fluctuation in financial results of our investees.\nIncome Tax Credits/(Expenses)\nWe had income tax credits of RMB1.5 billion for 2025, compared to income tax expenses of RMB2.2 billion for \n2024. The change was primarily attributable to the increase of deferred income tax credit recognized on tax losses.\n(Loss)/Profit for the Year",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_37",
+  "text": "2024. The change was primarily attributable to the increase of deferred income tax credit recognized on tax losses.\n(Loss)/Profit for the Year\nAs a result of the foregoing, we recorded a loss of RMB23.4 billion in 2025, compared to a profit of RMB35.8 billion \nin 2024.\nReconciliation of Non-IFRS Accounting Standards Measures to the Nearest IFRS Accounting Standards \nMeasures\nTo supplement our consolidated results which are prepared and presented in accordance with IFRS Accounting \nStandards, we also use adjusted EBITDA and adjusted net profit as additional financial measures, which are \nnot required by, or presented in accordance with IFRS Accounting Standards. We believe that these non-\nIFRS Accounting Standards measures facilitate comparisons of operating performance from period to period \nand company to company by eliminating potential impacts of items that our management does not consider to \nbe indicative of our operating performance such as certain non-cash or one-off items and certain investment \ntransactions. The use of these non-IFRS Accounting Standards measures has limitations as an analytical tool,",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_38",
+  "text": "transactions. The use of these non-IFRS Accounting Standards measures has limitations as an analytical tool, \nand one should not consider them in isolation from, or as a substitute for analysis of, our results of operations \nor financial conditions as reported under IFRS Accounting Standards. In addition, these non-IFRS Accounting \nStandards measures may be defined differently from similar terms used by other companies.\nAdjusted EBITDA represents profit/(loss) for the year/period adjusted for (i) fair value changes of other financial \ninvestments at fair value through profit or loss, certain items in other gains/(losses), net, finance income, finance \ncosts, share of profits/(losses) of investments accounted for using the equity method and income tax credits/\n(expenses); and (ii) certain non-cash or one-off items, consisting of share-based compensation expenses, \namortisation of intangible assets, depreciation of property, plant and equipment, and certain impairment and \nexpense reversal/(provision).\nAdjusted net profit represents profit/(loss) for the year/period adjusted for (i) certain non-cash or one-off items,",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_39",
+  "text": "expense reversal/(provision).\nAdjusted net profit represents profit/(loss) for the year/period adjusted for (i) certain non-cash or one-off items, \nconsisting of share-based compensation expenses, foreign exchange gains/(losses) from intercompany balances, \namortisation of intangible assets resulting from acquisitions, and certain impairment and expense reversal/(provision); \n(ii) net gains/(losses) from certain investments; and (iii) related income tax effects.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_40",
+  "text": "Meituan  2025 Annual Report\n32 \nMANAGEMENT DISCUSSION AND ANALYSIS\nThe following tables set forth the reconciliations of our non-IFRS Accounting Standards measures for the three \nmonths ended December 31, 2025 and 2024, the three months ended September 30, 2025, and the years ended \nDecember 31, 2025 and 2024 to the nearest measures prepared in accordance with IFRS Accounting Standards.\nUnaudited\nThree Months Ended\nDecember 31,\n2025\nDecember 31,\n2024\nSeptember 30,\n2025\n(RMB in thousands)\n(Loss)/Profit for the period\n(15,144,282)\n6,222,051\n(18,632,088)\nAdjusted for:\n Share-based compensation expenses\n1,348,299\n1,772,332\n1,558,306\n Foreign exchange (gains)/losses from\n  intercompany balances\n(628,212)\n1,668,043\n(153,975)\n Net (gains)/losses from investments (Note (i))\n(1,537,272)\n78,069\n335,243\n Impairment and expense provision\n614,719\n73,327\n1,017,919\n Amortisation of intangible assets resulting\n  from acquisitions\n51,693\n42,605\n51,504\n Tax effects (Note (ii))\n215,149\n(7,889)\n(186,543)\nAdjusted net (loss)/profit\n(15,079,906)\n9,848,538\n(16,009,634)\nAdjusted for:\n Income tax (credits)/expenses not adjusted for\n  adjusted net  (loss)/profit\n(1,252,422)\n682,138\n(831,793)",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_41",
+  "text": "9,848,538\n(16,009,634)\nAdjusted for:\n Income tax (credits)/expenses not adjusted for\n  adjusted net  (loss)/profit\n(1,252,422)\n682,138\n(831,793)\n Share of losses/(profits) of investments \n  accounted for using the equity method not \n  adjusted for adjusted net  (loss)/profit\n139,666\n(311,725)\n45,935\n Finance income\n(498,498)\n(354,470)\n(513,372)\n Finance costs\n567,481\n468,151\n413,987\n Certain items in other gains, net\n(703,425)\n(1,046,580)\n(577,598)\n Amortisation of software and others\n16,636\n18,124\n16,116\n Depreciation of property, plant and equipment\n2,785,513\n2,218,416\n2,614,462\nAdjusted EBITDA\n(14,024,955)\n11,522,592\n(14,841,897)\n \n \n \nNote (i) \nMainly include fair value changes related to certain investments, gains or losses on disposal of investees or \nsubsidiaries, dilution gains or losses, and certain share of profits or losses of investments accounted for using the \nequity method.\nNote (ii) \nTax effects primarily comprise tax effects relating to share-based compensation expenses, foreign exchange gains/\n(losses) from intercompany balances, net gains/(losses) from investments, impairment and expense reversal/(provision),",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_42",
+  "text": "(losses) from intercompany balances, net gains/(losses) from investments, impairment and expense reversal/(provision), \nand amortisation of intangible assets resulting from acquisitions.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_43",
+  "text": "Meituan  2025 Annual Report\n33   \nMANAGEMENT DISCUSSION AND ANALYSIS\nUnaudited\nYear Ended\nDecember 31,\n2025\nDecember 31,\n2024\n(RMB in thousands)\n(Loss)/Profit for the year\n(23,354,194)\n35,808,322\nAdjusted for:\n Share-based compensation expenses\n6,001,867\n7,582,693\n Foreign exchange (gains)/losses from \n  intercompany balances\n(1,512,297)\n119,455\n Net gains from investments\n(2,334,922)\n(192,795)\n Impairment and expense provision\n2,060,775\n202,480\n Amortisation of intangible assets resulting from \n  acquisitions\n199,888\n171,127\n Tax effects\n290,882\n81,167\nAdjusted net (loss)/profit\n(18,648,001)\n43,772,449\nAdjusted for:\n Income tax (credits)/expenses not adjusted for\n  adjusted net (loss)/profit\n(1,774,200)\n2,095,940\n Share of losses/(profits) of investments accounted for using\n  the equity method not adjusted for adjusted net \n  (loss)/profit\n13,070\n(934,361)\n Finance income\n(2,011,535)\n(1,291,807)\n Finance costs\n1,886,802\n1,337,038\n Certain items in other gains, net\n(3,248,492)\n(4,110,082)\n Amortisation of software and others\n62,520\n68,522\n Depreciation of property, plant and equipment\n9,936,631\n8,181,701\nAdjusted EBITDA\n(13,783,205)\n49,119,400",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_44",
+  "text": "Meituan  2025 Annual Report\n34 \nMANAGEMENT DISCUSSION AND ANALYSIS\nLiquidity and Capital Resources\nHistorically, our demand for cash was principally funded by capital contribution from Shareholders, financing \nthrough bank borrowings, issuance and sale of equity and debt securities. We held cash and cash equivalents of \nRMB106.8 billion and short-term treasury investments of RMB60.1 billion as of December 31, 2025.\nThe following table sets forth our cash flows for the years indicated:\nYear Ended\nDecember 31,\n2025\nDecember 31,\n2024\n(RMB in thousands)\nNet cash flows (used in)/generated from operating activities\n(13,815,001)\n57,146,784\nNet cash flows generated from investing activities\n29,772,868\n10,205,252\nNet cash flows generated from/(used in) financing activities\n21,242,677\n(30,414,660)\nNet increase in cash and cash equivalents\n37,200,544\n36,937,376\nCash and cash equivalents at the beginning of the year\n70,834,097\n33,339,754\nExchange (losses)/gains on cash and cash equivalents\n(1,263,275)\n556,967\nCash and cash equivalents at the end of the year\n106,771,366\n70,834,097\n \n \nNet Cash Flows Used in Operating Activities",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_45",
+  "text": "(1,263,275)\n556,967\nCash and cash equivalents at the end of the year\n106,771,366\n70,834,097\n \n \nNet Cash Flows Used in Operating Activities\nNet cash flows used in operating activities represents the cash used in our operations minus the income tax paid. \nCash used in our operations primarily consisted of our loss before income tax, as adjusted by non-cash items and \nchanges in working capital.\nFor the year ended December 31, 2025, net cash flows used in operating activities was RMB13.8 billion, which was \nprimarily attributable to our loss before income tax, as adjusted for (i) depreciation and amortisation, share-based \ncompensation expenses and fair value changes and gains on treasury investments and other investments; and (ii) \nthe net decrease in working capital commensurate with the business development.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_46",
+  "text": "Meituan  2025 Annual Report\n35   \nMANAGEMENT DISCUSSION AND ANALYSIS\nNet Cash Flows Generated from Investing Activities\nFor the year ended December 31, 2025, net cash flows generated from investing activities was RMB29.8 billion, \nwhich was principally attributable to net cash inflows from treasury investments, partially offset by capital \nexpenditures and certain other investments.\nNet Cash Flows Generated from Financing Activities\nFor the year ended December 31, 2025, net cash flows generated from financing activities was RMB21.2 billion, \nwhich was mainly attributable to the issuance of notes payable and proceeds from borrowings, partially offset by \nrepayments of principal and interests on senior notes, redemption of convertible bonds and the payments of lease \nliabilities.\nGearing Ratio\nAs of December 31, 2025, our gearing ratio, calculated as total borrowings and notes payable divided by total \nequity attributable to equity holders of the Company, was approximately 53%. As of December 31, 2025, around \n55% of our interest bearing debts and borrowings mature in three years or more. All of our interest bearing debts \nand borrowings have no financial covenant.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_47",
+  "text": "and borrowings have no financial covenant.\nContingent Liabilities\nThe Group did not have any material contingent liabilities as of December 31, 2025.\nInvestments Held\nAs of December 31, 2025, our investment portfolio amounted to approximately RMB45,612 million (December 31, \n2024: RMB41,309 million) as recorded in the consolidated statement of financial position under various categories \nincluding:\n– \ninvestments accounted for using the equity method;\n– \nother financial investments at fair value through profit or loss; and\n– \nother financial investments at fair value through other comprehensive income.\nChanges in respective items in the consolidated statement of financial position have been disclosed in the Note 12, \nNote 19 and Note 20 to the consolidated financial statements in this annual report.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_48",
+  "text": "Meituan  2025 Annual Report\n36 \nMANAGEMENT DISCUSSION AND ANALYSIS\nWe manage our investment portfolio with the primary objective to continue to implement the “Retail + Technology” \nstrategy. We focus on investments that can broaden our consumer and merchant base, improve our product \nand service offerings, enhance our delivery network, or participate in the development of frontier technology. Our \ninvestments include cutting-edge technology, such as AI, semi-conductor, and robotics, mobility technology that \nenables future synergies with our platform, merchant-enabling solutions that improve the overall efficiency of the \nservice industry, such as payment systems and supply chain management systems, and hotel chains that would \nbring additional supply to our platform, to help us strengthen our business and improve efficiency.\nThe fair value of our stakes in listed investee entities amounted to RMB20,632 million as of December 31, 2025 \n(December 31, 2024: RMB27,194 million). There was no investment of which the carrying amount individually \nconstituted 5% or more of our total assets as of December 31, 2025.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_49",
+  "text": "constituted 5% or more of our total assets as of December 31, 2025.\nSave as disclosed herein, there are no material changes in our investment portfolio affecting the Company’s \nperformance that need to be disclosed under paragraph 32 of Appendix D2 to the Listing Rules.\nMaterial Acquisitions and Disposals of Subsidiaries and Affiliated Companies\nFor the year ended December 31, 2025, we did not have any material acquisitions or disposals of subsidiaries, \nassociates, joint ventures and affiliated companies.\nForeign Exchange Risk\nForeign exchange risk arises when future commercial transactions or recognised assets and liabilities are \ndenominated in a currency that is not the Group entities’ functional currency or from certain net investments in \nforeign operations. The functional currency of the Company is US dollars whereas the functional currency of its \nsubsidiaries operating in various countries and regions is primarily their local legal currencies. We manage foreign \nexchange risk by performing periodic reviews of our net foreign exchange exposures and try to minimise these",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_50",
+  "text": "exchange risk by performing periodic reviews of our net foreign exchange exposures and try to minimise these \nexposures through natural hedges, wherever possible. We operate mainly in the PRC with most of the transactions \nsettled in Renminbi. The management considers that the business is not exposed to any significant foreign \nexchange risk, as there are no significant financial assets or liabilities denominated in the currencies other than the \nrespective functional currencies of our entities. In order to better manage the foreign exchange risk of certain net \ninvestments in major foreign operations in the PRC, we enter into fixed-fixed cross currency interest rate swaps (the \n“CCIRSs”), which are disclosed in Note 3.1.1(a) to the consolidated financial statements.\nAs of December 31, 2025, we did not have significant foreign currency exposure from our operations.\nCharges on Assets\nAs of December 31, 2025, we did not pledge any assets for fund raising and we had some charges on our assets \nwhich are disclosed in Note 31 to the consolidated financial statements.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_51",
+  "text": "Meituan  2025 Annual Report\n37   \nMANAGEMENT DISCUSSION AND ANALYSIS\nFuture Plans for Material Investments and Capital Assets\nSave as disclosed in this annual report, as of December 31, 2025, we did not have other plans for material \ninvestments and capital assets.\nEmployees\nAs of December 31, 2025, we had a total of approximately 111,298 full-time employees. Substantially all of our \nemployees are based in China, primarily at our headquarters in Beijing and Shanghai, with the rest in Chengdu, \nShijiazhuang, Wuhan, Shenzhen and other cities.\nAs part of our recruiting and retention strategy, we offer employees competitive salaries, performance-based cash \nbonuses, and other incentives. We have adopted a training program, pursuant to which employees regularly receive \ntrainings from management, technology, regulatory and other internal speakers and external consultants.\nAs required under the PRC regulations, we participate in housing fund and various employee social security plans \nthat are organised by applicable local municipal and provincial governments, including housing, pension, medical,",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_mdna_chunk_52",
+  "text": "that are organised by applicable local municipal and provincial governments, including housing, pension, medical, \nmaternity, work-related injury and unemployment benefit plans, under which we make contributions at specified \npercentages of the salaries of our employees. We also purchase commercial health and accidental insurance for \nour employees. Bonuses are generally discretionary and based in part on employee performance and in part on the \noverall performance of our business. We have granted and plan to continue to grant share-based incentive awards \nto our employees in the future to incentivise their contributions to our growth and development.\nMore details of the remuneration of employees, remuneration policies, bonus and stock incentive schemes are set \nout in Note 8 and Note 33 to the consolidated financial statements.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "mdna",
+   "page_start": 15,
+   "page_end": 38
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_0",
+  "text": "Meituan  2025 Annual Report\n252 \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n2 \nSUMMARY OF ACCOUNTING POLICIES (Continued)\n2.2 Summary of other accounting policies (Continued)\n2.2.14 Government subsidies\nSubsidies from the government are recognised at their fair value where there is a reasonable \nassurance that the subsidies will be received and the Group will comply with all attached \nconditions. Under these circumstances, the subsidies are recognised as income or matched with \nthe associated costs which the subsidies are intended to compensate.\n3 \nFINANCIAL RISK MANAGEMENT\nThe Group’s activities expose it to a variety of financial risks: market risk (including foreign exchange risk, \ncash flow and fair value interest rate risk, and price risk), credit risk and liquidity risk. The Group’s overall \nrisk management programme focuses on the unpredictability of financial markets and seeks to minimise \npotential adverse effects on the Group’s financial performance. Risk management is carried out by the senior \nmanagement of the Group.\n3.1 Financial risk factors\n3.1.1 Market risk\n(a) \nForeign exchange risk",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_1",
+  "text": "management of the Group.\n3.1 Financial risk factors\n3.1.1 Market risk\n(a) \nForeign exchange risk\nForeign exchange risk arises when future commercial transactions or recognised assets and \nliabilities are denominated in a currency that is not the Group entities’ functional currency or \nfrom certain net investments in foreign operations. The functional currency of the Company \nis USD whereas the functional currency of its subsidiaries operating in various countries and \nregions is primarily their local legal currencies.\nThe Group manages its foreign exchange risk by performing regular reviews of the Group’s \nnet foreign exchange exposures and tries to minimise these exposures through natural \nhedges, wherever possible. The Group operates mainly in the PRC with most of the \ntransactions settled in RMB. The management considers that the business is not exposed to \nany significant foreign exchange risk as there are no significant financial assets or liabilities of \nthe Group denominated in the currencies other than the respective functional currencies of \nthe Group’s entities.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_2",
+  "text": "Meituan  2025 Annual Report\n253   \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.1 Market risk (Continued)\n(a) \nForeign exchange risk (Continued)\nIn order to better manage the foreign exchange risk of certain net investments in major \nforeign operations in the PRC, the Group enters into fixed-fixed cross currency interest \nrate swaps (the “CCIRSs”) to buy USD for RMB and applies hedge accounting. There is an \neconomic relationship between the hedged items and the hedging instruments as the net \ninvestment’s translation risk will be mitigated by the forward foreign exchange risk of the \nCCIRSs. The Group does not hedge 100% of its net investments in foreign operations, and \nso the hedged items are identified as a portion of the outstanding net investments in foreign \noperations up to the notional and interest amount of the CCIRSs.\nNo ineffectiveness is expected unless changes in circumstances affect the foreign operations \nsuch that the critical terms of the hedging instruments no longer match exactly with the",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_3",
+  "text": "such that the critical terms of the hedging instruments no longer match exactly with the \nhedged items, the Group uses the hypothetical derivative method to assess effectiveness. \nHedge ineffectiveness in relation to the CCIRSs was negligible for 2025.\nThe effects of the foreign currency-related hedging instruments on the Group’s financial \nposition and performance are as follows:\n2025\n2024\nRMB’000\nRMB’000\n \n \n \nCarrying amount included in \n Other non-current liabilities\n530,735\n–\nCarrying amount included in \n non-current portion of Prepayments, \n deposits and other assets (Note 22)\n–\n420,579\nNotional amount\n27,010,119\n17,645,090\nMaturity date\nApril 2, 2028-\nNovember 5, 2032\nApril 2, 2028,\nOctober 2, 2029\nHedge ratio\n1:1\n1:1\nChange in fair value of forward foreign \n exchange rate of hedging \n instruments recognised in OCI for \n the year (Note 27)\n(1,497,573)\n228,087\nChange in value of hedged items \n used to determine hedge \n effectiveness for the year\n1,497,573\n(228,087)\nWeighted average hedged foreign \n exchange rate for the outstanding \n hedge instruments (including \n forward points)\nRMB7.0645:USD1.0000\nRMB7.0580:USD1.0000",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_4",
+  "text": "exchange rate for the outstanding \n hedge instruments (including \n forward points)\nRMB7.0645:USD1.0000\nRMB7.0580:USD1.0000\nAs of December 31, 2025, the Group considered that any reasonable changes in foreign \nexchange rates between currencies other than RMB and USD would not result in a significant \nchange in the Group’s results. Accordingly, no sensitivity analysis is presented for such \nforeign exchange risk.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_5",
+  "text": "Meituan  2025 Annual Report\n254 \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.1 Market risk (Continued)\n(b) \nCash flow and fair value interest rate risk\nThe Group’s income and operating cash flows are substantially independent of changes in \nmarket interest rates and the Group has no significant interest-bearing assets except for \ncash and cash equivalents, restricted cash, loan receivables and treasury investments at \namortised cost, and details of which have been disclosed in Note 25, Note 22(a) and Note \n21.\nThe Group’s exposure to changes in interest rates is also attributable to its borrowings and \nnotes payable, details of which have been disclosed in Note 31 and Note 32. Borrowings \nand notes payable carried at floating rates expose the Group to cash flow interest rate risk \nwhereas those carried at fixed rates expose the Group to fair value interest rate risk.\nAs of December 31, 2025, the Group’s notes payable were carried at fixed rates, and the \nGroup’s borrowings were partially carried at floating rates, based on a downward adjustment",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_6",
+  "text": "Group’s borrowings were partially carried at floating rates, based on a downward adjustment \nfrom the Loan Prime Rate (“LPR”).\n(c) \nPrice risk\nThe Group is exposed to price risk in respect of financial assets measured at fair value \nheld by the Group. The Group is not exposed to commodity price risk. To manage its price \nrisk arising from the financial assets, the Group diversifies its portfolio. Each investment \nis managed by senior management on a case by case basis. The sensitivity analysis is \nperformed by management (Note 3.3.4).\n3.1.2 Credit risk\nThe Group is exposed to credit risk in relation to certain financial and contract assets, of which \nthe carrying amounts represent the Group’s maximum exposure to the credit risk. The ECL arising \nfrom the credit risk are presented as “Net provisions for impairment losses on financial and \ncontract assets” in the consolidated income statement.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_7",
+  "text": "Meituan  2025 Annual Report\n255   \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.2 Credit risk (Continued)\n(a) \nCash and cash equivalents, restricted cash and treasury investments\nTo manage credit risk arising from cash and cash equivalents, restricted cash and treasury \ninvestments, the Group only transacts with state-owned or reputable financial institutions. \nThere has been no recent history of default in relation to these institutions. These instruments \nare considered to have a low credit risk and the counterparty has a strong capacity to \nmeet its contractual cash flows obligations in the near term. The identified credit losses are \nimmaterial.\n(b) \nTrade receivables and contract assets\nTo manage credit risk arising from trade receivables and contract assets, the Group has \npolicies in place to ensure that credit terms are made to counterparties with an appropriate \ncredit history and the management performs ongoing credit evaluations of its counterparties. \nThe credit period granted to the customers is usually no more than 180 days considering",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_8",
+  "text": "The credit period granted to the customers is usually no more than 180 days considering \ntheir financial position, past experience and other factors.\nThe contract assets relate to unbilled work in progress and have substantially the same risk \ncharacteristics as the trade receivables for the same types of contracts. To measure the \nECL, trade receivables and contract assets have been grouped based on shared credit risk \ncharacteristics and the days past due.\nThe Group applies the IFRS 9 simplified approach to measure ECL which uses lifetime \nexpected loss allowance for all trade receivables and contract assets. The expected loss \nrates are based on the payment profiles of sales over a period of 36 months or enough \ncredit cycle for those new lines of business and the corresponding historical credit losses \nexperienced within this period. The Group identifies the per capita disposable income of \nurban residents and the total retail sales of consumer goods of the countries to be the most \nrelevant factors, and accordingly adjusts the historical loss rates based on expected changes \nin these factors to reflect current and forward-looking information on macroeconomic factors",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_9",
+  "text": "in these factors to reflect current and forward-looking information on macroeconomic factors \naffecting the ability of the customers to settle the financial assets.\nTrade receivables are written off when there is no reasonable expectation of recovery with \nindicators including, amongst others, the failure of a debtor to engage in a repayment plan \nwith the Group, and a failure to make contractual payments after exhausting all practical \nrecovery efforts. Subsequent recoveries of amounts previously written off are credited \nagainst the same line item. Details of the allowance for impairment of trade receivables are \ndisclosed in Note 24.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_10",
+  "text": "Meituan  2025 Annual Report\n256 \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.2 Credit risk (Continued)\n(c) \nLoan receivables\nTo manage credit risk arising from loan receivables, standardised credit management \nprocedures are performed. For pre-approval investigation, the Group optimises the review \nprocess using big data technology through its platform and system, including credit analysis, \nassessment of collectability of borrowers, monitoring the cash flows status of the merchants, \npossibility of misconduct and fraudulent activities. In terms of credit examining management, \nspecific policies and procedures are established to assess loans offering. For subsequent \nmonitoring, the Group monitors the cash flows and operation status of each borrower. Once \nthe loan is issued, all borrowers will be assessed by fraud examination model to prevent \nfraudulent behaviours. In post-loan supervision, the Group establishes risk monitoring alert \nsystem through periodical monitoring. The estimation of credit exposure for risk management",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_11",
+  "text": "system through periodical monitoring. The estimation of credit exposure for risk management \npurposes is complex and requires use of models as the exposure varies with changes in \nmarket conditions, expected cash flows and passage of time. The assessment of credit risk \nof a portfolio of assets entails further estimations as to the likelihood of defaults occurring, \nand to the associated loss ratios once defaulted. The Group measures credit risk using \nProbability of Default (“PD”), Exposure at Default (“EAD”) and Loss Given Default (“LGD”). \nThis is consistent with the general approach used for the purpose of measuring ECL under \nIFRS 9.\n(i) \nECL model for loan receivables:\nThe impairment of loan receivables was provided based on the “three-stages” model \nby referring to the changes in credit quality since initial recognition.\n• \nThe loan receivables that are not credit-impaired on initial recognition are \nclassified in “Stage 1” and have its credit risk continuously monitored by the \nGroup. The ECL is measured on a 12-month basis.\n• \nIf an SICR (as defined below) since initial recognition is identified, the loan",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_12",
+  "text": "Group. The ECL is measured on a 12-month basis.\n• \nIf an SICR (as defined below) since initial recognition is identified, the loan \nreceivables are moved to “Stage 2” but are not yet deemed to be credit-impaired. \nThe ECL is measured on lifetime basis.\n• \nIf the loan receivables are credit-impaired (as defined below), then they are moved \nto “Stage 3”. The ECL is measured on lifetime basis.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_13",
+  "text": "Meituan  2025 Annual Report\n257   \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.2 Credit risk (Continued)\n(c) \nLoan receivables (Continued)\n(i) \nECL model for loan receivables: (Continued)\n• \nIn Stages 1 and 2, interest revenue is calculated on the gross carrying amount \n(without deducting the loss allowance). If in Stage 3, the Group is required to \ncalculate the interest revenue by applying the effective interest rate method \nin subsequent reporting periods to the amortised cost of the loan receivables \n(the gross carrying amount net of loss allowance) other than the gross carrying \namount.\nThe key judgements and assumptions adopted by the Group in addressing the \nrequirements of the standard are discussed below:\n• \nSignificant increase in credit risk (SICR)\nThe Group considers loan receivables to have experienced an SICR if the \nborrower is past due more than 1 day on its contractual payments.\n• \nDefinition of default and credit-impaired assets\nThe Group defines a financial instrument as in default and credit-impaired, when",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_14",
+  "text": "• \nDefinition of default and credit-impaired assets\nThe Group defines a financial instrument as in default and credit-impaired, when \nthe borrower is more than 90 days past due on its contractual payments. This has \nbeen applied to all loan receivables held by the Group.\n• \nMeasuring ECL – Explanation of inputs, assumptions and estimation techniques\nThe ECL is measured on either a 12-month or lifetime basis depending on \nwhether an SICR has occurred since initial recognition or whether an asset is \nconsidered to be credit-impaired. ECL are the discounted product of the PD, \nEAD, and LGD.\nThe ECL is determined by projecting the PD, EAD and LGD for each future month \nand for each portfolio and these three components are multiplied together. This \neffectively calculates an ECL for each future month, which is then discounted \nback to the reporting period end and summarised. The discount rate used in the \nECL calculation is the original effective interest rate or an approximation thereof.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_15",
+  "text": "Meituan  2025 Annual Report\n258 \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.2 Credit risk (Continued)\n(c) \nLoan receivables (Continued)\n(i) \nECL model for loan receivables: (Continued)\n• \nForward-looking information incorporated in the ECL models\nThe calculation of ECL incorporates forward-looking information. The Group has \nperformed historical analysis and identified the per capita disposable income of \nurban residents as the key economic variables impacting credit risk and ECL.\nAs with any economic forecasts, the projections and likelihoods of occurrence \nare subject to a high degree of inherent uncertainty and therefore the actual \noutcomes may be significantly different to those projected. The Group considers \nthese forecasts to represent its best estimate of the possible outcomes and \nhas analysed the non-linearities and asymmetries within the Group’s different \nportfolios to establish that the chosen scenarios are appropriately representative \nof the range of possible scenarios.\n• \nGrouping of instruments for losses measured on a collective basis",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_16",
+  "text": "of the range of possible scenarios.\n• \nGrouping of instruments for losses measured on a collective basis\nFor ECL provisions modeled on a collective basis, a grouping of exposures is \nperformed on the basis of shared risk characteristics, such that risk exposures \nwithin a group are homogeneous.\n(ii) \nLoss allowance\nThe loss allowance recognised in the reporting period is impacted by a variety of \nfactors, as described below:\n• \nTransfers between Stage 1, Stage 2 or Stage 3 due to loan receivables \nexperiencing significant increases (or decreases) of credit risk in the reporting \nperiod, and the subsequent “step up” (or “step down”) between 12-month and \nlifetime ECL;",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_17",
+  "text": "Meituan  2025 Annual Report\n259   \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.2 Credit risk (Continued)\n(c) \nLoan receivables (Continued)\n(ii) \nLoss allowance (Continued)\n• \nIncreases of loss allowance for new financial instruments recognised, as well as \ndecreases due to loan receivables derecognition in the reporting period;\n• \nLoan receivables derecognised and write-offs of loss allowance related to assets \nthat were written off during the reporting period, and the subsequent recovery; \nand\n• \nChanges in the inputs, assumptions and estimation techniques of ECL calculation \nduring the reporting period.\nThe gross carrying amount of the loan receivables explains their significance to the \nchanges in the loss allowance as discussed above:\nStage 1\nStage 2\nStage 3\nTotal\n12-month ECL\nLifetime ECL\nLifetime ECL\nRMB’000\nRMB’000\nRMB’000\nRMB’000\n \n \n \n \n \nGross carrying amount as of \n January 1, 2025\n9,721,105\n93,717\n57,315\n9,872,137\nTransfers:\n Transfer from Stage 1 to Stage 2\n(255,190)\n255,190\n–\n–\n Transfer from Stage 1 to Stage 3\n(400,443)\n–\n400,443\n–",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_18",
+  "text": "93,717\n57,315\n9,872,137\nTransfers:\n Transfer from Stage 1 to Stage 2\n(255,190)\n255,190\n–\n–\n Transfer from Stage 1 to Stage 3\n(400,443)\n–\n400,443\n–\n Transfer from Stage 2 to Stage 1\n136\n(136)\n–\n–\n Transfer from Stage 2 to Stage 3\n–\n(98,742)\n98,742\n–\nNet increases/(decreases)\n10,106,885\n(18,913)\n(76,802)\n10,011,170\nWrite-offs\n–\n–\n(457,495)\n(457,495)\nRecovered after written off\n–\n–\n73,727\n73,727\nGross carrying amount as of \n December 31, 2025\n19,172,493\n231,116\n95,930\n19,499,539",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_19",
+  "text": "Meituan  2025 Annual Report\n260 \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.2 Credit risk (Continued)\n(c) \nLoan receivables (Continued)\n(ii) \nLoss allowance (Continued)\nStage 1\nStage 2\nStage 3\nTotal\n12-month ECL\nLifetime ECL\nLifetime ECL\nRMB’000\nRMB’000\nRMB’000\nRMB’000\n \n \n \n \n \nGross carrying amount as of \n January 1, 2024\n8,372,567\n49,109\n17,698\n8,439,374\nTransfers:\n Transfer from Stage 1 to Stage 2\n(183,141)\n183,141\n–\n–\n Transfer from Stage 1 to Stage 3\n(420,861)\n–\n420,861\n–\n Transfer from Stage 2 to Stage 1\n235\n(235)\n–\n–\n Transfer from Stage 2 to Stage 3\n–\n(223,944)\n223,944\n–\nNet increases/(decreases)\n1,952,305\n85,646\n(20,335)\n2,017,616\nWrite-offs\n–\n–\n(650,485)\n(650,485)\nRecovered after written off\n–\n–\n65,632\n65,632\nGross carrying amount as of \n December 31, 2024\n9,721,105\n93,717\n57,315\n9,872,137",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_20",
+  "text": "Meituan  2025 Annual Report\n261   \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.2 Credit risk (Continued)\n(c) \nLoan receivables (Continued)\n(ii) \nLoss allowance (Continued)\nThe following table explains the changes in the loss allowance for loan receivables \nbetween the beginning and the end of the reporting period due to these factors:\nStage 1\nStage 2\nStage 3\nTotal\n12-month ECL\nLifetime ECL\nLifetime ECL\nRMB’000\nRMB’000\nRMB’000\nRMB’000\n \n \n \n \n \nLoss allowance as of \n January 1, 2025\n(334,637)\n(51,336)\n(31,329)\n(417,302)\nTransfers:\n Transfer from Stage 1 to Stage 2\n6,941\n(126,141)\n–\n(119,200)\n Transfer from Stage 1 to Stage 3\n10,892\n–\n(208,571)\n(197,679)\n Transfer from Stage 2 to Stage 1\n(4)\n67\n–\n63\n Transfer from Stage 2 to Stage 3\n–\n48,808\n(51,430)\n(2,622)\nNet (increases)/decreases\n(274,907)\n9,349\n40,001\n(225,557)\nWrite-offs\n–\n–\n457,495\n457,495\nRecovered after written off\n–\n–\n(73,727)\n(73,727)\nChanges in ECL measurement\n209,099\n17,386\n(179,930)\n46,555\nLoss allowance as of \n December 31, 2025\n(382,616)\n(101,867)\n(47,491)\n(531,974)",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_21",
+  "text": "Meituan  2025 Annual Report\n262 \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.2 Credit risk (Continued)\n(c) \nLoan receivables (Continued)\n(ii) \nLoss allowance (Continued)\nStage 1\nStage 2\nStage 3\nTotal\n12-month ECL\nLifetime ECL\nLifetime ECL\nRMB’000\nRMB’000\nRMB’000\nRMB’000\n \n \n \n \n \nLoss allowance as of \n January 1, 2024\n(275,143)\n(103,043)\n(54,066)\n(432,252)\nTransfers:\n Transfer from Stage 1 to Stage 2\n6,161\n(116,518)\n–\n(110,357)\n Transfer from Stage 1 to Stage 3\n14,159\n–\n(288,309)\n(274,150)\n Transfer from Stage 2 to Stage 1\n(8)\n150\n–\n142\n Transfer from Stage 2 to Stage 3\n–\n142,476\n(153,412)\n(10,936)\nNet (increases)/decreases\n(65,682)\n4,734\n46,784\n(14,164)\nWrite-offs\n–\n–\n650,485\n650,485\nRecovered after written off\n–\n–\n(65,632)\n(65,632)\nChanges in ECL measurement\n(14,124)\n20,865\n(167,179)\n(160,438)\nLoss allowance as of \n December 31, 2024\n(334,637)\n(51,336)\n(31,329)\n(417,302)\n(iii) \nWrite-off policy\nThe Group writes off loan receivables, in whole or in part, when it has exhausted all",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_22",
+  "text": "(334,637)\n(51,336)\n(31,329)\n(417,302)\n(iii) \nWrite-off policy\nThe Group writes off loan receivables, in whole or in part, when it has exhausted all \npractical recovery efforts and has concluded there is no reasonable expectation of \nrecovery. Indicators that there is no reasonable expectation of recovery include ceasing \nenforcement activity.\nThe Group may write off loan receivables that are still subject to enforcement activity.\n(iv) \nModification\nThe Group rarely modifies the terms of loans provided to customers due to commercial \nrenegotiations, or for distressed loans, with a view to maximising recovery. The Group \nconsiders the impact from such modification is not significant.",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_23",
+  "text": "Meituan  2025 Annual Report\n263   \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.1 Financial risk factors (Continued)\n3.1.3 Liquidity risk\nThe Group aims to maintain sufficient cash and cash equivalents. Due to the dynamic nature of the \nunderlying businesses, the policy of the Group is to regularly monitor the Group’s liquidity risk and \nto maintain adequate cash and cash equivalents or to adjust financing arrangements to meet the \nGroup’s liquidity requirements.\nThe Group analyses its non-derivative financial liabilities into relevant maturity grouping based \non the remaining year at each reporting period end to the contractual maturity date. The amount \ndisclosed in the table is the contractual undiscounted cash flows.\nLess than\n1 year\nBetween 1 \nand 2 years\nBetween 2 \nand 5 years\nOver \n5 years\nTotal\nRMB’000\nRMB’000\nRMB’000\nRMB’000\nRMB’000\n \n \n \n \n \n \nAs of December 31, 2025\nTrade payables\n34,571,567\n–\n–\n–\n34,571,567\nPayables to merchants\n29,197,500\n–\n–\n–\n29,197,500\nAdvances from transacting users\n12,031,200\n–\n–\n–\n12,031,200\nOther payables and accruals (excluding",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_24",
+  "text": "Payables to merchants\n29,197,500\n–\n–\n–\n29,197,500\nAdvances from transacting users\n12,031,200\n–\n–\n–\n12,031,200\nOther payables and accruals (excluding \n non-financial liabilities items)\n14,036,248\n–\n–\n–\n14,036,248\nBorrowings\n3,975,886\n673,842\n17,696,586\n1,625,273\n23,971,587\nNotes payable\n12,555,756\n2,087,139\n32,744,607\n21,667,972\n69,055,474\nLease liabilities\n2,860,453\n1,462,642\n2,008,972\n268,497\n6,600,564\n109,228,610\n4,223,623\n52,450,165\n23,561,742\n189,464,140\nLess than\n1 year\nBetween 1 \nand 2 years\nBetween 2 \nand 5 years\nOver \n5 years\nTotal\nRMB’000\nRMB’000\nRMB’000\nRMB’000\nRMB’000\n \n \n \n \n \n \nAs of December 31, 2024\nTrade payables\n25,193,149\n–\n–\n–\n25,193,149\nPayables to merchants\n25,131,850\n–\n–\n–\n25,131,850\nAdvances from transacting users\n11,147,206\n–\n–\n–\n11,147,206\nOther payables and accruals (excluding \n non-financial liabilities items)\n12,458,322\n–\n–\n–\n12,458,322\nBorrowings\n35,865\n37,411\n363,358\n1,017,563\n1,454,197\nNotes payable\n17,596,712\n12,217,965\n21,021,157\n9,415,936\n60,251,770\nLease liabilities\n2,771,887\n1,679,424\n1,562,094\n28,120\n6,041,525\n94,334,991\n13,934,800\n22,946,609\n10,461,619\n141,678,019",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_25",
+  "text": "Meituan  2025 Annual Report\n264 \nNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\nFor the year ended December 31, 2025\n3 \nFINANCIAL RISK MANAGEMENT (Continued)\n3.2 Capital management\nThe Group’s objectives when managing capital are to:\n• \nSafeguard its ability to continue as a going concern, so that it can continue to provide returns for \nshareholders and benefits for other stakeholders; and\n• \nMaintain an optimal capital structure to reduce the cost of capital.\nIn order to maintain or adjust the capital structure, the Group may adjust the amount of dividends paid \nto Shareholders, return capital to Shareholders, issue new shares or sell assets to reduce debt.\nThe Group monitors capital (including share capital, share premium, treasury shares and shares held for \nshares award scheme) by regularly reviewing the capital structure. As a part of this review, the Group \nconsiders the cost of capital and the risks associated with the issued share capital. In the opinion of the \nDirectors of the Company, the Group’s capital risk is low.\n3.3 Fair value estimation\n3.3.1 Fair value hierarchy\nThis section explains the judgements and estimates made in determining the fair values of the",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_financial_risk_note_chunk_26",
+  "text": "3.3 Fair value estimation\n3.3.1 Fair value hierarchy\nThis section explains the judgements and estimates made in determining the fair values of the \nfinancial instruments that are recognised and measured at fair value in the consolidated financial \nstatements. To provide an indication about the reliability of the inputs used in determining the fair \nvalues, the Group has classified its financial instruments into three levels prescribed under the \naccounting standards.\nThe Group analyses its financial instruments carried at fair values by level of the inputs to valuation \ntechniques used to measure the fair values. Such inputs are categorised into three levels within a \nfair value hierarchy as follows:\n• \nLevel 1: unadjusted quoted prices in active markets for identical assets or liabilities\n• \nLevel 2: inputs other than quoted prices included within level 1 that are observable for the \nassets or liabilities, either directly (that is, as prices) or indirectly (that is, derived from prices)\n• \nLevel 3: inputs for the assets or liabilities that are not based on observable market data (that \nis, unobservable inputs)",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "narrative",
+   "section": "financial_risk_note",
+   "page_start": 253,
+   "page_end": 265
+  }
+ },
+ {
+  "id": "meituan_auditor_opinion",
+  "text": "美团 审计意见: unqualified. 持续经营存疑: False. 内控重大缺陷: False. 关键审计事项: 收入确认（Revenue recognition）, 商誉减值评估（Impairment assessments of goodwill）, 未上市实体第三层级金融投资的公允价值计量（Fair value measurement of Level 3 financial investments in unlisted entities）. 值得关注的披露: 无. 摘要: 审计师对美团2025年度合并财务报表出具了无保留意见（Unqualified opinion），认为其真实、公允地反映了集团的财务状况及经营成果。报告中列出的关键审计事项主要集中在收入确认、商誉减值以及第三层级金融资产的公允价值计量上，未发现持续经营重大疑虑或内控重大缺陷。",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_auditor_opinion"
+  }
+ },
+ {
+  "id": "meituan_qsignal_2025_negative_free_cash_flow",
+  "text": "美团 FY2025 量化风险信号 [medium] negative_free_cash_flow: 自由现金流为负（经营现金流不足以覆盖资本开支） 证据: {'free_cash_flow': -27085709.0}",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_quantitative",
+   "fiscal_year": 2025,
+   "severity": "medium"
+  }
+ },
+ {
+  "id": "meituan_qsignal_2025_net_income_decline_yoy",
+  "text": "美团 FY2025 量化风险信号 [high] net_income_decline_yoy: 净利润同比下滑超过20% 证据: {'net_income_yoy_growth': -1.6522439257222692}",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_quantitative",
+   "fiscal_year": 2025,
+   "severity": "high"
+  }
+ },
+ {
+  "id": "meituan_qsignal_2025_gross_margin_drop_yoy",
+  "text": "美团 FY2025 量化风险信号 [medium] gross_margin_drop_yoy: 毛利率同比下降超过3个百分点 证据: {'gross_margin_delta': -0.0801883301525479, 'prior': 0.38444263194529477, 'current': 0.3042543017927469}",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_quantitative",
+   "fiscal_year": 2025,
+   "severity": "medium"
+  }
+ },
+ {
+  "id": "meituan_nsignal_mdna_0",
+  "text": "美团 mdna 语义风险信号 [high] competition: 由于行业竞争加剧，公司增加了营销和推广力度并提高了骑手激励与福利，导致核心本地商业板块营业利润转为负值。 原文依据: \"The operating profit and operating margin turned to negative, mainly due to the decreased gross profit margin as well as the increased spending related to user incentives, promotion and advertising as a result of our evolving business strategies to improve user transaction activity and engagement and strengthen brand awareness amid the intensified competition.\"",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_narrative",
+   "section": "mdna",
+   "severity": "high"
+  }
+ },
+ {
+  "id": "meituan_nsignal_mdna_1",
+  "text": "美团 mdna 语义风险信号 [high] liquidity: 由于经营亏损以及营运资金净减少，公司在2025财年的经营活动现金流转为净流出人民币13,815,001千元。 原文依据: \"For the year ended December 31, 2025, net cash flows used in operating activities was RMB13.8 billion, which was primarily attributable to our loss before income tax, as adjusted for (i) depreciation and amortisation, share-based compensation expenses and fair value changes and gains on treasury investments and other investments; and (ii) the net decrease in working capital commensurate with the business development.\"",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_narrative",
+   "section": "mdna",
+   "severity": "high"
+  }
+ },
+ {
+  "id": "meituan_nsignal_mdna_2",
+  "text": "美团 mdna 语义风险信号 [medium] supply_chain: 为了在激烈的竞争中确保服务质量，即时配送交易数量的增加、更高的骑手激励以及丰富的骑手福利推高了营业成本。 原文依据: \"The increase in amount was primarily due to the increased Number of On-demand Delivery transactions, higher courier incentives, expansion of our grocery retail businesses and overseas businesses.\"",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_narrative",
+   "section": "mdna",
+   "severity": "medium"
+  }
+ },
+ {
+  "id": "meituan_nsignal_mdna_3",
+  "text": "美团 mdna 语义风险信号 [low] credit_risk: 反映金融资产预期信用损失的变化，财务及合同资产减值损失净拨备在2025年第四季度有所上升。 原文依据: \"Our net provisions for impairment losses on financial and contract assets increased to RMB438.6 million for the fourth quarter of 2025 from RMB292.8 million for the third quarter of 2025, which reflected the changes in expected credit losses for financial assets.\"",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_narrative",
+   "section": "mdna",
+   "severity": "low"
+  }
+ },
+ {
+  "id": "meituan_nsignal_mdna_4",
+  "text": "美团 mdna 语义风险信号 [medium] key_person: 由于公司加大对人工智能等企业级领域的投资以及员工福利费用的增加，研发费用出现了上升。 原文依据: \"Both the increases in amount and as a percentage of revenues were primarily driven by the increased corporate-level investments in AI and the increased employee benefits expenses.\"",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_narrative",
+   "section": "mdna",
+   "severity": "medium"
+  }
+ },
+ {
+  "id": "meituan_nsignal_financial_risk_note_0",
+  "text": "美团 financial_risk_note 语义风险信号 [medium] credit_risk: 集团面临贷款 receivables 的信用风险，截至2025年12月31日，贷款 receivables 总账面价值达人民币19,499,539千元，其中已核销金额为人民币457,495千元。 原文依据: \"Gross carrying amount as of December 31, 2025: 19,499,539 RMB’000\"（引文未在原文中逐字核实）",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_narrative",
+   "section": "financial_risk_note",
+   "severity": "medium"
+  }
+ },
+ {
+  "id": "meituan_nsignal_financial_risk_note_1",
+  "text": "美团 financial_risk_note 语义风险信号 [medium] fx_exposure: 为了管理外汇风险，集团签订了名义金额达人民币27,010,119千元的固定对固定交叉货币利率互换协议。 原文依据: \"Notional amount: 27,010,119 RMB’000\"（引文未在原文中逐字核实）",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_narrative",
+   "section": "financial_risk_note",
+   "severity": "medium"
+  }
+ },
+ {
+  "id": "meituan_nsignal_financial_risk_note_2",
+  "text": "美团 financial_risk_note 语义风险信号 [high] liquidity: 集团面临显著的流动性风险，截至2025年12月31日，非衍生金融负债的合同未折现现金流总额高达人民币189,464,140千元。 原文依据: \"Total undiscounted non-derivative financial liabilities of RMB189,464,140 thousand as of December 31, 2025.\"（引文未在原文中逐字核实）",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_narrative",
+   "section": "financial_risk_note",
+   "severity": "high"
+  }
+ },
+ {
+  "id": "meituan_nsignal_financial_risk_note_3",
+  "text": "美团 financial_risk_note 语义风险信号 [high] liquidity: 集团的债务负担较重，截至2025年12月31日，应付票据的合同未折现现金流总额达到人民币69,055,474千元。 原文依据: \"Notes payable total contractual undiscounted cash flows of RMB69,055,474 thousand as of December 31, 2025.\"（引文未在原文中逐字核实）",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_narrative",
+   "section": "financial_risk_note",
+   "severity": "high"
+  }
+ },
+ {
+  "id": "meituan_nsignal_financial_risk_note_4",
+  "text": "美团 financial_risk_note 语义风险信号 [medium] credit_risk: 贷款 receivables 的损失准备金在2025年发生变动，截至2025年12月31日，各项阶段的损失准备金总额为人民币531,974千元。 原文依据: \"Loss allowance as of December 31, 2025: (531,974) RMB’000\"（引文未在原文中逐字核实）",
+  "metadata": {
+   "company_id": "meituan",
+   "doc_type": "risk_narrative",
+   "section": "financial_risk_note",
+   "severity": "medium"
+  }
  }
 ]

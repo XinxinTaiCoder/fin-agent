@@ -6,7 +6,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Fin-Agent 财报分析",
-  description: "特斯拉、小米、比亚迪 2025 年报的指标对比、风险信号与问答",
+  description: "特斯拉、小米、比亚迪、美团年报的指标对比、风险信号与问答",
 };
 
 export default async function RootLayout({ children }: { children: ReactNode }) {

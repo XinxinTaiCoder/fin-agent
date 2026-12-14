@@ -21,3 +21,8 @@ rates:
     2024:
       average: 7.1954
       period_end: 7.2994
+    # Added for Meituan's FY2023 (from its FY2024 annual report). Approximate
+    # onshore market rates; refresh before relying on them beyond the demo.
+    2023:
+      average: 7.0809
+      period_end: 7.0920

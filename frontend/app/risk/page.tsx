@@ -29,6 +29,7 @@ const SECTION_LABELS: Record<string, string> = {
   risk_factors: "风险因素（Item 1A）",
   financial_risk_note: "附注·金融风险管理",
   financial_review: "管理层讨论与分析·财务回顾",
+  mdna: "管理层讨论与分析",
   auditor_report: "审计报告",
 };
 

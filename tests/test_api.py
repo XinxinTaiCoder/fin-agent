@@ -7,6 +7,7 @@ from fastapi.testclient import TestClient
 
 from src.api import main
 from src.api.security import ChatGuard
+from src.ingestion.loader import load_companies
 
 client = TestClient(main.app)
 
@@ -20,7 +21,7 @@ def _ask(content="hi"):
 
 
 def test_data_endpoints():
-    assert len(client.get("/api/comparison").json()["companies"]) == 3
+    assert len(client.get("/api/comparison").json()["companies"]) == len(load_companies())
     assert all(r["report"] for r in client.get("/api/risks").json())
 
 
