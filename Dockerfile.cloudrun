@@ -1,0 +1,35 @@
+# Single-container build for Google Cloud Run: Next.js is the only thing
+# listening publicly (on Cloud Run's $PORT); the FastAPI backend runs in the
+# same container on 127.0.0.1:8000, unreachable from outside — the same
+# split docker-compose gives, without needing a second service.
+FROM node:20-slim AS frontend
+WORKDIR /app
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci
+COPY frontend/ .
+# Baked into routes-manifest.json at build time (see next.config.ts).
+ENV API_BASE=http://127.0.0.1:8000
+RUN npm run build && npm prune --omit=dev
+
+FROM python:3.13-slim
+WORKDIR /app
+COPY --from=node:20-slim /usr/local/bin/node /usr/local/bin/node
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY configs/ configs/
+COPY docs/standards/ docs/standards/
+COPY data/interim/ data/interim/
+COPY data/index/ data/index/
+COPY src/ src/
+COPY deploy/cloudrun-start.sh /app/start.sh
+
+COPY --from=frontend /app/.next frontend/.next
+COPY --from=frontend /app/node_modules frontend/node_modules
+COPY --from=frontend /app/package.json frontend/package.json
+
+ENV PYTHONPATH=/app PYTHONUNBUFFERED=1 NODE_ENV=production
+RUN useradd --create-home app && chmod +x /app/start.sh
+USER app
+CMD ["/app/start.sh"]

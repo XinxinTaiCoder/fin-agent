@@ -137,3 +137,23 @@ curl http://127.0.0.1:8000/api/health   # 在服务器本机直接测后端（�
 - 检索索引是在本地用 Gemini 免费向量接口生成后提交进仓库的，镜像构建时不调用任何 API，不花钱、不占配额；每次问答会额外为问题调用一次向量接口（免费层每分钟 100 次，远高于问答本身的限流）；真正花 Gemini 免费额度的只有用户问问题时的 `/api/chat` 调用。
 - 这套 Nginx+Certbot 手动续期的做法比较"糙"但对个人项目完全够用；如果以后要接多个域名/更自动化的证书管理，可以换成 Caddy（自动签发+续期，配置更简单），但现在没必要为了"更优雅"去换，不影响正确性。
 - 选 Oracle Cloud Always Free 而不是付费的阿里云/腾讯云香港轻量服务器：预算为零是硬约束，Always Free 是少数"真永久免费、配置还不差"的选项，代价是要绑一张能验证的国际卡，以及新加坡区域可能要为抢容量多花点时间。
+
+## Google Cloud Run（当前线上部署）
+
+线上地址：https://fin-agent-1072679643484.us-west1.run.app （项目 `fin-agent-517707`，区域 `us-west1`）
+
+前后端打包在一个容器里（`Dockerfile.cloudrun`）：只有 Next.js 监听 Cloud Run 的 `$PORT` 对外；FastAPI 只监听容器内的 127.0.0.1:8000。`deploy/cloudrun-start.sh` 会等后端就绪后才启动前端——Cloud Run 只在启动探针通过前保证 CPU，若前端先就绪，后端会因拿不到 CPU 永远启动不完。
+
+更新部署（改完代码后）：
+
+```bash
+gcloud builds submit --config deploy/cloudbuild.yaml --region=us-west1 .
+gcloud run deploy fin-agent --region=us-west1 \
+  --image=us-west1-docker.pkg.dev/fin-agent-517707/fin-agent/app:latest
+```
+
+服务配置（首次部署时设置，之后的 deploy 会保留）：1 vCPU / 1GiB、`--min-instances=0 --max-instances=1`（无人访问时缩到 0 不计费；只有 1 个实例，内存里的限流计数才准确）、`--cpu-boost`、`--timeout=300`（流式问答）。环境变量 `GEMINI_BASE_URL`、`GEMINI_MODEL`、`TRUSTED_PROXY_HOPS=1`；`GEMINI_API_KEY` 来自 Secret Manager 的 `gemini-api-key`。
+
+- `TRUSTED_PROXY_HOPS=1` 是实测确定的：Google 前端把真实客户端 IP 追加到 X-Forwarded-For 末尾，Next.js 原样转发；用不同的伪造 X-Forwarded-For 连发请求，仍按真实 IP 触发"提问太频繁"。
+- 冷启动（缩到 0 后的第一次访问）约 11 秒。
+- 新项目首次用 Cloud Build 可能报 PERMISSION_DENIED：需给默认计算服务账号授予源码桶的 `storage.objectViewer`、项目级 `logging.logWriter` 和 `artifactregistry.writer`，并在 `cloudbuild.yaml` 里用 `logging: CLOUD_LOGGING_ONLY`。

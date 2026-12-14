@@ -1,0 +1,7 @@
+# gcloud builds submit --config deploy/cloudbuild.yaml .
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args: ["build", "-f", "Dockerfile.cloudrun", "-t", "us-west1-docker.pkg.dev/$PROJECT_ID/fin-agent/app:latest", "."]
+images: ["us-west1-docker.pkg.dev/$PROJECT_ID/fin-agent/app:latest"]
+options:
+  logging: CLOUD_LOGGING_ONLY

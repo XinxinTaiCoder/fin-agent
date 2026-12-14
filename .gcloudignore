@@ -1,0 +1,18 @@
+# Uploaded to Cloud Build: keep secrets, local envs and big raw files out.
+.git/
+.gitignore
+.env
+.env.*
+.venv/
+venv/
+**/__pycache__/
+**/node_modules/
+frontend/.next/
+data/raw/
+data/vectorstore/
+notebooks/
+evals/
+tests/
+.github/
+*.tsbuildinfo
+.DS_Store
