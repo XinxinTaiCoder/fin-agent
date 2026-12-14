@@ -5,7 +5,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from src.ingestion.loader import PROJECT_ROOT, get_company, load_companies
 from src.metrics.aggregate import load_company_facts_by_fiscal_year
 from src.metrics.schema import StructuredStatement
-from src.rag.vectorstore import get_collection
+from src.rag.index import build_index
 
 FINANCIAL_COLLECTION = "financial_reports"
 STANDARDS_COLLECTION = "accounting_standards"
@@ -166,54 +166,43 @@ def _risk_report_documents(company_id: str, company: dict) -> list[dict]:
     return docs
 
 
-def ingest_company(company_id: str) -> int:
+def company_documents(company_id: str) -> list[dict]:
     company = get_company(company_id)
-    docs = (
+    return (
         _facts_documents(company_id, company)
         + _line_item_documents(company_id, company)
         + _narrative_documents(company_id, company)
         + _risk_report_documents(company_id, company)
     )
-    if not docs:
-        return 0
-
-    collection = get_collection(FINANCIAL_COLLECTION)
-    # Replace, don't merge: a regenerated report can have fewer signals than
-    # before, and stale chunks would otherwise linger in search results.
-    collection.delete(where={"company_id": company_id})
-    collection.upsert(
-        ids=[d["id"] for d in docs],
-        documents=[d["text"] for d in docs],
-        metadatas=[d["metadata"] for d in docs],
-    )
-    return len(docs)
 
 
-def ingest_standards_docs() -> int:
-    standards_dir = PROJECT_ROOT / "docs" / "standards"
-    collection = get_collection(STANDARDS_COLLECTION)
-
-    ids, texts, metadatas = [], [], []
-    for md_path in sorted(standards_dir.glob("*.md")):
+def standards_documents() -> list[dict]:
+    docs = []
+    for md_path in sorted((PROJECT_ROOT / "docs" / "standards").glob("*.md")):
         text = md_path.read_text(encoding="utf-8")
         for i, chunk in enumerate(SPLITTER.split_text(text)):
-            ids.append(f"{md_path.stem}_chunk_{i}")
-            texts.append(chunk)
-            metadatas.append({"doc_type": "standards", "source_file": md_path.name})
-
-    if not ids:
-        return 0
-    collection.upsert(ids=ids, documents=texts, metadatas=metadatas)
-    return len(ids)
+            docs.append(
+                {
+                    "id": f"{md_path.stem}_chunk_{i}",
+                    "text": chunk,
+                    "metadata": {"doc_type": "standards", "source_file": md_path.name},
+                }
+            )
+    return docs
 
 
 if __name__ == "__main__":
-    total = 0
-    for company_id in load_companies():
-        n = ingest_company(company_id)
-        print(f"{company_id}: ingested {n} financial-report chunks")
-        total += n
+    from dotenv import load_dotenv
 
-    n_standards = ingest_standards_docs()
-    print(f"standards: ingested {n_standards} chunks")
-    print(f"total: {total + n_standards} chunks")
+    load_dotenv()
+    # Each index is rebuilt whole from current data, so a regenerated report
+    # with fewer signals leaves no stale chunks; unchanged texts reuse their
+    # stored vectors and cost no embedding calls.
+    financial = []
+    for company_id in load_companies():
+        docs = company_documents(company_id)
+        print(f"{company_id}: {len(docs)} financial-report chunks")
+        financial += docs
+    for name, docs in ((FINANCIAL_COLLECTION, financial), (STANDARDS_COLLECTION, standards_documents())):
+        total, embedded = build_index(name, docs)
+        print(f"{name}: {total} chunks ({embedded} newly embedded)")

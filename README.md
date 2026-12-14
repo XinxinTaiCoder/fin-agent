@@ -21,16 +21,15 @@
 - **后端**：FastAPI
 - **前端**：Next.js
 - **财报解析**：PyMuPDF / pdfplumber
-- **向量检索（RAG）**：Chroma（本地 ONNX embedding，零成本），问答 Agent 用 `langchain-google-genai`（原生 Gemini 工具调用，OpenAI 兼容层不支持多轮 tool call）
+- **向量检索（RAG）**：Gemini `gemini-embedding-001` 向量 + NumPy 文件索引（`data/index/`，已提交，服务器无需向量数据库），问答 Agent 用 `langchain-google-genai`（原生 Gemini 工具调用，OpenAI 兼容层不支持多轮 tool call）
 
 ## 本地运行
 
 需要 Python 3.13、Node 20.9+，以及在 `.env`（参照 `.env.example`）里填好 `GEMINI_API_KEY`。
 
 ```bash
-# 首次：安装依赖、构建向量库
+# 首次：安装依赖（检索索引 data/index/ 已提交，无需构建）
 python -m venv .venv && .venv/bin/pip install -r requirements.txt
-PYTHONPATH=. .venv/bin/python -m src.rag.ingest
 (cd frontend && npm install)
 
 # 后端（终端 1）。用这个入口，不要直接跑 uvicorn：它只监听本机，并关闭了可被伪造的代理头
@@ -50,7 +49,7 @@ cd frontend && npm run dev
 - **单次成本上限**：请求体最大 128KB，对话历史最多 24,000 字；单个问题最多约 5 次工具调用，模型 60 秒超时、输出最多 4096 token。
 - **前端**：每个请求生成随机 nonce 的 CSP，禁止加载外部脚本和远程图片（防止模型输出被用来外传数据），并禁止被嵌入 iframe。
 - **部署注意**：后端只应监听本机，由 Next.js 对外。若部署在会写入真实客户端 IP 的反向代理后面，把 `TRUSTED_PROXY_HOPS` 设为 1，否则所有访客共用一个限流额度。目前没有登录；要限制访问人群，需要在前面再加一层认证。
-- **依赖**：chromadb 有若干只影响其 HTTP 服务端模式的公开漏洞（如 CVE-2026-45829），本项目只以嵌入方式使用，**不要**为本项目运行 `chroma run`。
+- **检索索引**：重新抽取数据后，在本地运行 `PYTHONPATH=. .venv/bin/python -m src.rag.ingest` 更新 `data/index/` 并提交（只为改动过的片段调用向量接口；免费层每分钟 100 条，脚本会自动等待）。
 
 ## 开发状态
 

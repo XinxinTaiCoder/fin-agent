@@ -11,7 +11,7 @@ from langchain_core.tools import tool
 from src.ingestion.loader import PROJECT_ROOT, load_companies
 from src.metrics.overview import METRICS, company_metrics, company_profile
 from src.rag.ingest import FINANCIAL_COLLECTION, STANDARDS_COLLECTION
-from src.rag.vectorstore import get_collection
+from src.rag.index import search
 
 
 def _format_value(value: float | None, unit: str) -> str:
@@ -24,15 +24,13 @@ def _format_value(value: float | None, unit: str) -> str:
     return f"{value:.2f}倍"
 
 
-def _format_results(results) -> str:
-    docs = results["documents"][0]
-    metas = results["metadatas"][0]
-    if not docs:
+def _format_results(results: list[dict]) -> str:
+    if not results:
         return "未找到相关内容。"
     lines = []
-    for doc, meta in zip(docs, metas):
-        source = ", ".join(f"{k}={v}" for k, v in meta.items())
-        lines.append(f"[来源: {source}]\n{doc}")
+    for r in results:
+        source = ", ".join(f"{k}={v}" for k, v in r["metadata"].items())
+        lines.append(f"[来源: {source}]\n{r['text']}")
     return "\n\n".join(lines)
 
 
@@ -84,16 +82,14 @@ def search_financial_data(query: str, company_id: str = "") -> str:
     具体科目或需要引用原文的问题。company_id 可选 'tesla'/'xiaomi'/'byd'，留空搜索全部。"""
     if error := _unknown_company(company_id):
         return error
-    collection = get_collection(FINANCIAL_COLLECTION)
     where = {"company_id": company_id} if company_id else None
-    return _format_results(collection.query(query_texts=[query], n_results=5, where=where))
+    return _format_results(search(FINANCIAL_COLLECTION, query, n_results=5, where=where))
 
 
 @tool
 def search_accounting_standards(query: str) -> str:
     """检索 US GAAP / HKFRS(IFRS) / CAS / SFRS(I) 会计准则对比讲解内容。"""
-    collection = get_collection(STANDARDS_COLLECTION)
-    return _format_results(collection.query(query_texts=[query], n_results=3))
+    return _format_results(search(STANDARDS_COLLECTION, query, n_results=3))
 
 
 TOOLS = [get_metrics, get_risk_signals, search_financial_data, search_accounting_standards]

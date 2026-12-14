@@ -79,7 +79,7 @@ docker compose up -d --build
 
 这一步会：构建后端镜像（过程中自动用已经提交到仓库的 `data/interim/` 数据跑一次本地向量化，不调用任何 LLM，不需要 API key）、构建前端镜像、启动 Nginx。跑完后用浏览器访问 `http://finagent.g-alene.com` 应该能看到页面。
 
-> ARM 兼容性说明：Oracle 免费实例是 ARM 架构（A1.Flex）。`Dockerfile.backend`/`frontend/Dockerfile` 用的 `python:3.13-slim`、`node:20-slim` 官方镜像都发布了 arm64 版本，Docker 会自动按服务器架构拉取对应版本，理论上不需要改 Dockerfile；但这是本项目**第一次**真正在 ARM 服务器上跑，如果 `pip install -r requirements.txt` 这步报找不到某个包的 ARM 预编译 wheel（概率较低，chromadb/onnxruntime 都有 arm64 wheel），把报错发给我，照情况加编译依赖或换包。
+> ARM 兼容性说明：Oracle 免费实例是 ARM 架构（A1.Flex）。`Dockerfile.backend`/`frontend/Dockerfile` 用的 `python:3.13-slim`、`node:20-slim` 官方镜像都发布了 arm64 版本，Docker 会自动按服务器架构拉取对应版本，理论上不需要改 Dockerfile；但这是本项目**第一次**真正在 ARM 服务器上跑，如果 `pip install -r requirements.txt` 这步报找不到某个包的 ARM 预编译 wheel（概率较低，依赖里已没有 chromadb/onnxruntime 这类带原生扩展的大包），把报错发给我，照情况加编译依赖或换包。
 
 ## 7. 签发 HTTPS 证书
 
@@ -119,7 +119,7 @@ git pull
 docker compose up -d --build
 ```
 
-后端镜像会重新跑一次 `src.rag.ingest`，用 `git pull` 拉到的最新 `data/interim/` 数据重建本地向量库——这意味着**如果你在本地重新抽取了某家公司的财报（M1/M2/M3 的脚本），要记得把更新后的 `data/interim/*.json`/`*.txt` commit 并 push，再在服务器上 `git pull`**，否则服务器上跑的还是旧数据。
+后端镜像直接使用仓库里提交好的 `data/interim/` 和 `data/index/`——这意味着**如果你在本地重新抽取了某家公司的财报（M1/M2/M3 的脚本），要先在本地运行 `python -m src.rag.ingest` 更新检索索引，再把 `data/interim/` 和 `data/index/` 一起 commit 并 push，然后在服务器上 `git pull`**，否则服务器上跑的还是旧数据。
 
 ## 11. 常用排查命令
 
@@ -134,6 +134,6 @@ curl http://127.0.0.1:8000/api/health   # 在服务器本机直接测后端（�
 ## 关于这个方案的取舍
 
 - 没有用 Kubernetes/多节点这类重方案——单台免费服务器足够这个访问量级的作品集项目，过度设计没有意义。
-- Chroma 向量库**不是**在构建时从外部下载/调用任何付费 API 生成的，是本地 ONNX 小模型跑出来的，所以镜像构建本身不花钱、不占配额；真正花 Gemini 免费额度的只有用户问问题时的 `/api/chat` 调用。
+- 检索索引是在本地用 Gemini 免费向量接口生成后提交进仓库的，镜像构建时不调用任何 API，不花钱、不占配额；每次问答会额外为问题调用一次向量接口（免费层每分钟 100 次，远高于问答本身的限流）；真正花 Gemini 免费额度的只有用户问问题时的 `/api/chat` 调用。
 - 这套 Nginx+Certbot 手动续期的做法比较"糙"但对个人项目完全够用；如果以后要接多个域名/更自动化的证书管理，可以换成 Caddy（自动签发+续期，配置更简单），但现在没必要为了"更优雅"去换，不影响正确性。
 - 选 Oracle Cloud Always Free 而不是付费的阿里云/腾讯云香港轻量服务器：预算为零是硬约束，Always Free 是少数"真永久免费、配置还不差"的选项，代价是要绑一张能验证的国际卡，以及新加坡区域可能要为抢容量多花点时间。

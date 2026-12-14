@@ -2,7 +2,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from src.agent.tools import get_metrics
 from src.metrics.overview import METRICS, company_metrics, comparison
-from src.rag import vectorstore
+from src.rag import index
 
 
 def test_every_metric_key_present_for_every_company():
@@ -27,11 +27,13 @@ def test_get_metrics_covers_all_companies_and_rejects_unknown():
     assert "未知公司" in get_metrics.invoke({"company_id": "nio"})
 
 
-def test_vectorstore_client_is_safe_under_concurrent_first_use():
-    vectorstore._client = None
+def test_committed_index_loads_consistently_under_concurrent_use():
+    index._load.cache_clear()
     with ThreadPoolExecutor(8) as pool:
-        clients = list(pool.map(lambda _: vectorstore.get_client(), range(8)))
-    assert all(c is clients[0] for c in clients)
+        loaded = list(pool.map(lambda _: index._load("financial_reports"), range(8)))
+    docs, vectors = loaded[0]
+    assert len(docs) == len(vectors) > 0
+    assert {d["metadata"]["company_id"] for d in docs} == {"tesla", "xiaomi", "byd"}
 
 
 if __name__ == "__main__":
@@ -39,5 +41,5 @@ if __name__ == "__main__":
     test_free_cash_flow_is_in_usd_not_native_units()
     test_undisclosed_metric_stays_none()
     test_get_metrics_covers_all_companies_and_rejects_unknown()
-    test_vectorstore_client_is_safe_under_concurrent_first_use()
+    test_committed_index_loads_consistently_under_concurrent_use()
     print("all tests passed")

@@ -149,7 +149,7 @@ fin-agent/
 
 > 历史记录：Claude（被 Anthropic 2026-11-12 新政策排除）→ Qwen+GLM 混合方案（实测均不可靠）→ Gemini（当前，US+SG 范围）。每次切换都只改了 `.env`/`requirements.txt`，没动 Agent 逻辑——这正是"模型层与 LangGraph 编排解耦"这个架构决策的价值所在。
 >
-> 嵌入模型：Gemini 的 OpenAI 兼容接口不支持 `/embeddings`（实测多个模型名均返回 501），RAG 向量化改用 Chroma 内置的本地 ONNX 模型（all-MiniLM-L6-v2），完全离线、零成本、不占用任何 API 配额。
+> 嵌入模型：Gemini 的 OpenAI 兼容接口不支持 `/embeddings`（实测多个模型名均返回 501），最初改用 Chroma 内置的本地 ONNX 模型。M6 部署时为适配 1GB 内存的免费服务器，换成原生 `google-genai` SDK 调用 `gemini-embedding-001`（768 维）+ NumPy 文件索引（`src/rag/index.py`）：向量提交在 `data/index/`，服务端不再需要 chromadb/onnxruntime，每次检索只为问题本身调用一次向量接口。
 
 ## 7. 风险与注意事项
 

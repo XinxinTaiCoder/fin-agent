@@ -28,8 +28,10 @@ pyyaml>=6.0.2
 # Traditional -> Simplified Chinese for LLM-written risk descriptions
 opencc>=1.1
 
-# RAG / vector store
-chromadb>=0.5.0
+# RAG: Gemini embeddings + a NumPy index committed under data/index/
+# (see src/rag/index.py), no vector database
+google-genai>=1.0.0
+numpy>=2.0.0
 langchain-text-splitters>=0.3.0
 
 # HTTP (data source fetchers: SEC EDGAR, cninfo, HKEXnews)

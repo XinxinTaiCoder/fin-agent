@@ -40,12 +40,6 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      # data/vectorstore/ is gitignored (local ONNX embeddings aren't
-      # committed); rebuild it from the committed data/interim/ files, same
-      # as Dockerfile.backend does at image-build time.
-      - name: Build local vectorstore
-        run: PYTHONPATH=. python -m src.rag.ingest
-
       - name: Run eval
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
